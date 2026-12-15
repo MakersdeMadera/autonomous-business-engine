@@ -117,3 +117,16 @@ What this means against the gate:
 
 Under `CLAUDE.md` ("Before anything is built", point 3) the idea as scored is stopped. A Spanish-first version counts as a new idea and needs its own gate, with searches in Spanish in the customer's words, before anything is shown as passed.
 
+
+## Spanish market: first look (15 Dec 2026, 4 searches in Spanish, not a full gate)
+Searches: "juego de misterio y asesinato para cenas sin imprimir cada invitado juega desde su móvil enlace"; "cena con asesinato en casa app web personajes en el móvil sin descargar kit digital precio"; "murder party en casa online desde el móvil juego cluedo en vivo amigos comprar 2026"; "mejores juegos cena del crimen para jugar en casa con amigos descargar kit español opiniones".
+
+| Rival | What the page says | Price | Size signal |
+| --- | --- | --- | --- |
+| Historia de un asesinato (https://juegoresolvercrimen.es/juego-de-misterio-para-8-personas/), Jada Games B.V., Netherlands | In Spanish. Digital game sent by email, each player uses their own smartphone, a "detective virtual" guides the game, each player has a role with secrets, 4 to 20 players, dinner version with a three-course menu. "No hace falta impresora." Game titles are still Dutch, so it is a translated Dutch product | Not shown (price list did not load) | None shown |
+| Partycide (https://play.google.com/store/apps/details?id=com.partycide.app&hl=es), Navritto Solutions, India | Listing in Spanish. One phone runs the night, guests get their character as a PDF on their phone, 6 to 16 players, 9 mysteries | First mystery free; others 9.99 to 12.99 USD or one payment for all | "10+" downloads, no ratings; updated 26 Oct 2026 |
+| La fiesta del difunto: Un juego de Puñales por la espalda (https://help.netflix.com/es-es/node/490369999827556), Netflix | A murder party game for 4 to 8 players on TV or computer browser, in Spanish (Spain and Latin America). The page does not say how phones are used or whether it is included in the subscription | Not stated | Netflix's reach |
+| VISU Network article (https://visu.network/es/articulos/fiesta-de-misterio-navidena/) | Free printable kit in Spanish, 6 characters | Free | None |
+| Taste of Crime, Hotmart kits | Printable kits in Spanish (see sections above; one Hotmart page did not load) | About 12 EUR | Not shown |
+
+Reading: Spanish is thinner than English but not empty. One translated product already runs on each guest's phone, one small app has a free mystery in Spanish, and Netflix offers a murder party game in Spanish. No rival shows proof of Spanish sales, and paid demand in Spanish is still only shown by cheap printable kits. A Spanish-first version does not pass the gate on this evidence; the drop rule for a free option is arguably met by Partycide's free mystery. What stays without a rival in either language: the WhatsApp and calendar invitation flow, the party planner, drop-out repair, and writing that is natively Spanish.
