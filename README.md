@@ -1,0 +1,11 @@
+# Autonomous business engine
+
+A team of cloud agents that finds a digital business idea, builds it, and runs it with under 20 minutes a week of the owner's time.
+
+- `CLAUDE.md`: the rules every agent follows.
+- `agents/`: one instruction file per agent.
+- `config/models.yaml`: which model each agent uses. Edited by the coordinator.
+- `db/schema.sql`: the shared task board.
+- `businesses/`: one folder per business, with its plan, settings and code.
+
+First business: `businesses/tender-alerts`.

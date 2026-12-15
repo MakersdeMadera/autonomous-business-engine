@@ -1,0 +1,19 @@
+# Which model each agent uses. Edited by the coordinator.
+# Rule: cheapest tier that does the job. Two failures move a task up one tier;
+# ten passes in a row try one tier down. Record changes with a date and reason.
+tiers:
+  small: claude-haiku-5-5
+  mid: claude-sonnet-5-5
+  top: claude-opus-5-5
+  max: claude-fable-5-2   # only for tasks that failed on top
+agents:
+  coordinator: top
+  scout: mid          # top for final scoring of the top five
+  builder: mid        # top for architecture and data model
+  tester: small       # mid before a release
+  debugger: mid       # top after one failed fix
+  designer: mid       # top for the first design system
+  marketer: mid
+  support: small
+  finance: small
+changes: []
