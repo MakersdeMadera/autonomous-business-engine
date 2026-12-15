@@ -62,7 +62,9 @@ Proposed model for Velping (proposal, not yet approved by the owner):
 7. The NGO can report a review only on fixed grounds: no verified attendance, not about the project, abusive content, conflict of interest, or retaliation after the NGO reported that volunteer's conduct. These are checked against records, not argued. "We disagree" is not a ground.
 8. Trying to pressure or reward volunteers for ratings is itself a violation that can hide the NGO's score.
 
-Open: the window size and minimum count; whether NGOs also rate volunteers (both Uber and Airbnb are two-way, but that could cut against "power to the volunteer").
+Owner's decision, 15 Dec 2026: **NGOs do not rate volunteers.** Ratings go one way. Reason: rating volunteers would be more work for NGOs and would bring back the volunteer management burden Velping is meant to remove.
+
+Open: the window size and minimum count.
 
 ## Open design questions (for the owner, no hurry)
 1. If the city keeps growing when the user stops volunteering, what does volunteering again add that waiting does not? The pull back needs to be clear without punishing absence.
