@@ -45,6 +45,25 @@ Other points from the paper that shape the design:
 
 Still open after these answers: the report that shows an NGO what its volunteers' hours are worth, and a fair process for NGO rating disputes.
 
+## NGO rating disputes: model borrowed from Uber and Airbnb (owner asked, 15 Dec 2026)
+What the two do, from their own pages opened on 15 Dec 2026:
+- **Uber** (https://www.uber.com/blog/ratings-protection, https://www.uber.com/gr/en/drive/basics/how-ratings-work/): the score is the average of the last 500 ratings. Ratings are anonymous and not tied to a trip. Uber removes two kinds of low rating by itself: those from riders whose ratings are "consistently low", and those whose feedback is about things beyond the driver's control (navigation, traffic, wrong pin, co-rider behaviour, app or price). A low rating "may ask" for a reason. Both sides rate each other. No way for a driver to dispute a single rating is described on these pages.
+- **Airbnb** (https://www.airbnb.com/help/article/2673, https://www.airbnb.com/resources/hosting-homes/a/how-to-handle-a-retaliatory-review-552): a host can report a review with a reason and evidence, but only on fixed grounds: irrelevant, fake (no real reservation), pressure or reward for a review, competitor or affiliated reviewer, retaliation after the reviewer's own rule-breaking was reported, or abusive content. Airbnb "generally doesn't mediate disputes concerning review accuracy", and disagreeing with a star rating is not a ground. The host's remedy for that is a public response. Not confirmed on the pages read: the review time window and whether both reviews stay hidden until both are written.
+
+The shared principle: neither platform judges who is telling the truth. They remove ratings on mechanical grounds and let volume and a public reply handle the rest. That suits Velping because it needs no human judge.
+
+Proposed model for Velping (proposal, not yet approved by the owner):
+1. Only a volunteer with a verified participation can rate that NGO, once per project.
+2. The NGO's score is the average of its most recent ratings (a rolling window), so an NGO that improves can recover. No score is shown until a minimum number of ratings exists, which also protects the anonymity of volunteers at small NGOs.
+3. Ratings are anonymous to the NGO and shown in aggregate.
+4. A low rating asks for a reason from a short list. Reasons outside the NGO's control (weather, event cancelled by authorities, app problem) do not count toward the score.
+5. Ratings from volunteers who rate everything low are excluded automatically.
+6. The NGO can post one public reply to any written review.
+7. The NGO can report a review only on fixed grounds: no verified attendance, not about the project, abusive content, conflict of interest, or retaliation after the NGO reported that volunteer's conduct. These are checked against records, not argued. "We disagree" is not a ground.
+8. Trying to pressure or reward volunteers for ratings is itself a violation that can hide the NGO's score.
+
+Open: the window size and minimum count; whether NGOs also rate volunteers (both Uber and Airbnb are two-way, but that could cut against "power to the volunteer").
+
 ## Open design questions (for the owner, no hurry)
 1. If the city keeps growing when the user stops volunteering, what does volunteering again add that waiting does not? The pull back needs to be clear without punishing absence.
 2. Which city and which first NGOs.
