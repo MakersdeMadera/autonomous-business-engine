@@ -31,3 +31,20 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 **Why it happened.** The rule was written to stop a shallow search, and a number was used as a stand-in for thoroughness.
 
 **Rule.** Measure the search, not the count: keep searching until three different searches in a row find nothing new, and record every search. With few paid rivals, show other proof that people pay for the problem. See `agents/scout.md`, "Competitor gate", point 4.
+
+## 15 Dec 2026: the scout passed an idea whose rivals it had not found
+
+**What happened.** The scout passed "Many Murders" (phone-run murder mystery dinner) after nine searches, saying the only phone-run rival of note was one native app. The tester's first search found seven or more browser-based products doing the same thing in English, two of them free. Nothing had been built, so the cost was a few hours and one wrong "promising" message to the owner.
+
+**Why it happened.**
+1. The scout searched by product category and in the app stores ("murder mystery app", "murder mystery game phone"). The rivals are web apps that are not in any app store and describe themselves by the benefit ("no printing", "everyone plays from their phone").
+2. The scout wrote the "reason to choose us" sentence but never searched for that sentence. Rivals with the same reason use the same words.
+3. Three searches in a row finding nothing new was treated as proof, although the three were variations of the same kind of search.
+4. The rivals were months old. Searches that favour established pages do not show them.
+
+**Rules.**
+- Search for your own selling sentence. Take the "reason to choose us" and search it as a customer would phrase it, in several wordings, before the gate can pass. See `agents/scout.md`, "Competitor gate", point 8.
+- The three searches that end the hunt must be of three different kinds (category, benefit, and place such as stores or directories). See `agents/scout.md`, point 4.
+- For software ideas, always search for web apps as well as app-store apps, and run at least one search limited to the last 12 months. See `agents/scout.md`, point 7.
+- The tester's challenge is not optional and comes before any word such as "passed" or "promising" reaches the owner. See `agents/coordinator.md`.
+

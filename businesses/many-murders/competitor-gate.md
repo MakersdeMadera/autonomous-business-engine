@@ -1,4 +1,4 @@
-# Many Murders: competitor gate (scout: pass, waiting for the tester)
+# Many Murders: competitor gate (scout: pass; TESTER: FAIL for English, Spanish not yet re-checked)
 
 Owner's idea, 15 Dec 2026: a murder mystery dinner event run entirely on the guests' phones. Scout's check finished 15 Dec 2026, 23:00 UTC. **Scout's verdict: pass.** The tester has not yet challenged it, so nothing may be built.
 
@@ -92,3 +92,28 @@ Scout: pass. Next: the tester tries to find rivals the scout missed and records 
 
 ## Tester's challenge
 (empty)
+
+Tester, 15 Dec 2026, about 22:30 UTC. **Result: the scout's pass does not stand for the English-speaking market.**
+
+The scout's claim was that the only phone-run rival of note is Whodunnit, a native app. That is wrong. One search in the customer's words ("murder mystery party web app no printing each guest gets character on their phone invite link host plays too") found a group of browser-based products the scout's nine searches missed. Each rival's own page was opened on 15 Dec 2026.
+
+| Rival | How it runs | Price | Size signal | Spanish |
+| --- | --- | --- | --- | --- |
+| Sleuth Night (https://sleuthnight.com/) | Private link per guest, no install, host plays, 3 rounds, vote, reveal. 8 written mysteries, 2 to 16 players | 29 USD per mystery, next one 14.50; one free mystery | Says it launched September 2026; no counts | Not mentioned |
+| MysteryPartyNow (https://www.mysterypartynow.com/murder-mystery-party-app) | QR or code join in the browser, no guest account, host is a character, AI-generated clues, 4 to 24 players | Free; premium scenarios 5 to 15 USD a session | Launched 2026, first paying users March 2026 | Not mentioned |
+| Guilty Party (https://theguiltyparty.app/) | QR join in browser, written cases, 3 acts, 4 to 6 players, about half an hour | Free prologue; 4.99 USD a case or 29.99 a year | 11 cases; no counts | Not mentioned |
+| Dinner This (https://dinnerthis.com/) | AI-written dinner party, private link per guest, themed menu and grocery list, 4 to 10 guests | 45 USD per event | "2 parties generated since November 2026" | Not mentioned |
+| MysteryForgeAI (https://www.mysteryforgeai.com/murder-mystery-party-online) | Host dashboard, guests join by link or QR, 4 to 20 players | Free to host; custom AI mysteries from 7 USD | None shown | Not mentioned |
+| All That Mystery (https://allthatmystery.com/) | Private character links, staged clues, accusation, awards. 10 games, 8 to 20 players | 40 to 60 USD | 0 reviews on the product page read | Not mentioned |
+| Mystify Mysteries (https://mystifymysteries.com/) | "everyone plays from their phone", 7 to 22 guests (page body did not load; from its description only) | 40 USD | Unknown | Unknown |
+| Killer Guest List, PlotTwisty, StoryPop | Named in Sleuth Night's own comparison guide (a vendor page, so a lead only, not opened): browser game free up to 8 players; free AI game; app at 34.99 to 64.99 USD a game | See left | Not checked | Not checked |
+
+What this means against the gate:
+- **Drop rule "a free option that delivers the core benefit" is met in English.** MysteryPartyNow runs a full phone-based party for nothing, and Sleuth Night gives one mystery free.
+- The scout's "reason to choose us" ("No printing and no preparation. I send a link and the game runs on everyone's phone") is now the standard pitch of at least seven products.
+- Almost all of these appeared in 2026. Many builders had the same idea at the same time, and none shows proof of real sales. The only public number is Dinner This with 2 parties. So the phone format itself is still unproven as something people pay for.
+- None of the pages opened mentions Spanish. The Spanish-language market was not re-searched with customer-style phrases by the tester, so it is open, not passed.
+- Not found in any rival: invitations and replies through WhatsApp with a calendar entry, the host's party planner (who brings what, menu, costumes), repair of the story when a guest drops out, and a prompt for guests to host the next one. These come from the owner's design notes (`design-notes.md`).
+
+Under `CLAUDE.md` ("Before anything is built", point 3) the idea as scored is stopped. A Spanish-first version counts as a new idea and needs its own gate, with searches in Spanish in the customer's words, before anything is shown as passed.
+

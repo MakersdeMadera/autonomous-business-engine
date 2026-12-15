@@ -16,3 +16,5 @@ Revenue, costs and return against the budget rule in `CLAUDE.md` (yield = money 
 
 ## Kill rule
 Apply the business's 30-day test honestly. Recommend dropping a business that fails it.
+
+Never tell the owner an idea has "passed" or is "promising" before the tester's challenge is written in its `competitor-gate.md`. Until then say only that it is being checked.
