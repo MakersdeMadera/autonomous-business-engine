@@ -100,3 +100,16 @@ test("fetchTenders gives up after its retries", async () => {
   const fetchImpl = (async () => new Response("nope", { status: 500 })) as typeof fetch;
   await assert.rejects(fetchTenders(niche, "2026-12-01", { delayMs: 1, retries: 1, fetchImpl }), /500/);
 });
+
+test("normalize prefers the procedure-level value over the lot total", () => {
+  const t = normalize({ ...raw, "estimated-value-proc": "291158.84", "estimated-value-cur-proc": "EUR" }, niche)!;
+  assert.equal(t.estimatedValue, 291158.84);
+  assert.equal(t.currency, "EUR");
+  const onlyProc = normalize({ ...raw, "estimated-value-lot": undefined, "estimated-value-cur-lot": undefined, "estimated-value-proc": "1000", "estimated-value-cur-proc": "EUR" }, niche)!;
+  assert.equal(onlyProc.estimatedValue, 1000);
+});
+
+test("normalize keeps only real region codes", () => {
+  const t = normalize({ ...raw, "place-of-performance": ["anyw", "ES611", "ESP", "ES611", "anyw-eea", "ES61"] }, niche)!;
+  assert.deepEqual(t.regions, ["ES611", "ES61"]);
+});

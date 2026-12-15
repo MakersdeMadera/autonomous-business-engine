@@ -15,6 +15,8 @@ export const TED_FIELDS = [
   "deadline-receipt-tender-date-lot",
   "estimated-value-lot",
   "estimated-value-cur-lot",
+  "estimated-value-proc",
+  "estimated-value-cur-proc",
   "title-lot",
   "description-lot",
   "links",
@@ -85,6 +87,11 @@ export function normalize(raw: Record<string, any>, niche: Niche): Tender | null
   const deadlines: string[] = (raw["deadline-receipt-tender-date-lot"] ?? []).map((d: string) => dateOnly(String(d))).sort();
   const values: number[] = (raw["estimated-value-lot"] ?? []).map(Number).filter((n: number) => Number.isFinite(n) && n > 0);
   const currencies = unique<string>((raw["estimated-value-cur-lot"] ?? []).map(String));
+  // The procedure-level value is the buyer's own total; fall back to adding up lots.
+  const procValue = Number(raw["estimated-value-proc"]);
+  const procCurrency = raw["estimated-value-cur-proc"];
+  const hasProc = Number.isFinite(procValue) && procValue > 0 && typeof procCurrency === "string";
+  const lotsTotal = values.length && currencies.length === 1 ? Math.round(values.reduce((a, b) => a + b, 0) * 100) / 100 : null;
   const lotTitles = pickText(raw["title-lot"], niche.language);
   const title = pickText(raw["notice-title"], niche.language)[0] ?? lotTitles[0] ?? "";
   const places: string[] = (raw["place-of-performance"] ?? []).map(String);
@@ -100,13 +107,14 @@ export function normalize(raw: Record<string, any>, niche: Niche): Tender | null
     buyer: pickText(raw["buyer-name"], niche.language)[0] ?? "",
     buyerCity: pickText(raw["buyer-city"], niche.language)[0] ?? null,
     country: niche.country,
-    regions: unique(places.filter((p) => p !== niche.country && p.length > 3)),
+    // Keep real NUTS region codes only; TED also sends markers such as "anyw".
+    regions: unique(places.filter((p) => p !== niche.country && /^[A-Z]{2}[0-9A-Z]{1,3}$/.test(p))),
     cpvCodes,
     tradeSlugs,
     deadline: deadlines[0] ?? null,
-    // A total is only meaningful when every lot uses the same currency.
-    estimatedValue: values.length && currencies.length <= 1 ? Math.round(values.reduce((a, b) => a + b, 0) * 100) / 100 : null,
-    currency: currencies.length === 1 ? currencies[0] : null,
+    // A lot total is only meaningful when every lot uses the same currency.
+    estimatedValue: hasProc ? procValue : lotsTotal,
+    currency: hasProc ? procCurrency : lotsTotal !== null ? currencies[0] : null,
     lotCount: Math.max(lotTitles.length, deadlines.length, values.length, 1),
     lotTitles,
     officialUrl,
