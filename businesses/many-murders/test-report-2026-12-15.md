@@ -14,15 +14,29 @@ App: repository `MakersdeMadera/social-game-platform` at commit `590e93b` (31 Au
 | Internal references in the game data (characters, clues, phases, actions, answers) | Passed |
 | Simulated play of each game at 6, 7 and 8 players, and with each core character dropping out in act 1 or act 2 (`tests/simulate-games.ts`) | No crashes; three problems below |
 
-Not yet done: a play-through in a real browser on phone sizes, the designer's review, and any test with real people.
+Not yet done at the time of the simulation: a play-through in a real browser on phone sizes (first one now done, see "Browser play-through" below), the designer's review, and any test with real people.
 
 ## Problems found by the simulation
 1. **Clues held by the two optional characters are lost when they are not played.** In all three games the optional characters hold clues marked as critical (Blackwood: `finch-warning`, `poppy-chemist`; Omerta: `franca-message`, `joey-diner`, `franca-deadline`; Midnight Count: `eddie-timing`, `bunny-corridor`). With 6 players none of them reaches anyone; with 7, one character's clues are lost. The engine marks them as delivered, and the app silently drops deliveries for characters nobody plays. Whether each mystery can still be solved without them has to be checked story by story.
 2. **When a guest drops out, their clues for later acts are handed to another player at once**, not when that act opens. Example: Blackwood, a drop-out in act 1 hands over `vivienne-handwriting`, which belongs to act 3.
 3. **Nothing special happens if the culprit drops out.** Their clues move, but the story then has no guilty player in the room.
 
+## Browser play-through (added 23:55 UTC)
+One full night played by a script in a phone-sized browser (iPhone 13 size), in Spanish: Death at Blackwood Manor with the 6 core characters, one host and 5 guests, on the local copy of the app.
+
+What worked: game page, test checkout, planning, host dashboard, adding 5 guests, accepting the invitation, choosing a character (the host is not offered the culprit, so the host can play blind), calendar and contribution screen, private briefing, start, acts I to III with sealed notes, accusation by all 6, reveal, and results with awards and the "host the next one" prompt. The event ended in the state `completed`. No page errors in the browser and no sideways scrolling. The act and results screens look finished (dark theme, parchment notes).
+
+Problems found:
+4. **Server error on the host dashboard.** Whenever the dashboard shows guests with invitation links, the server logs `ReferenceError: window is not defined` and one request returns an error (HTTP 500). Cause: `src/components/invite-share.tsx` builds the WhatsApp link from `window.location.origin` while the page is still being built on the server. The page recovered in the test, but this has to be fixed before real use.
+5. **English label in the Spanish screens.** The sealed note is headed "NOTE · ROMPE EL SELLO".
+6. **Host shown as "sin confirmar"** (unconfirmed) in their own guest list until they choose a character.
+7. **The name a guest types replaces the name the host entered** for them, without telling the host.
+8. **A disabled "Guarda tu historial de casos · soon" button** on the results screen: an unfinished feature shown to players, with an English word.
+
+Still not tested in the browser: English, 7 and 8 players and the optional characters (including whether a game can start when nobody picked the culprit), Omerta and The Midnight Count, the party page, the calendar file, and the designer's full review.
+
 ## Database
 Tables created in the engine's Supabase project in a separate schema `many_murders` (not reachable through the public API). No game data loaded yet: the seed script needs a direct database connection, which the cloud session does not have.
 
 ## Next
-Tasks 27 to 31 on the task board.
+Tasks 27 to 32 on the task board.
