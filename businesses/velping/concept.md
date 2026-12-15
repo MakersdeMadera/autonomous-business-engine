@@ -38,6 +38,13 @@ Other points from the paper that shape the design:
 - The paper's sources of new volunteers: retired people, young people, company staff doing skilled work, and religious groups. Revenue streams 2 and 3 depend on the company group.
 - The paper is written for nonprofit leaders and asks them to change. Velping's bet is the opposite route: change the volunteer's side so NGOs have to follow.
 
+## Owner's design answers to the gaps (15 Dec 2026)
+- **Skills matching**: the volunteer profile lists passions and skills. A match happens when an NGO is looking for that profile. This "might even become a paid service for an NGO" (a possible fourth revenue stream, or part of stream 1).
+- **Recognition**: NGOs can set automated thank-you messages and offer other rewards to volunteers.
+- **Training**: eventually, a place in the city the player can enter to receive specific training that qualifies them for a specific volunteer post. "Perhaps not at the beginning though": a later phase, not the first version.
+
+Still open after these answers: the report that shows an NGO what its volunteers' hours are worth, and a fair process for NGO rating disputes.
+
 ## Open design questions (for the owner, no hurry)
 1. If the city keeps growing when the user stops volunteering, what does volunteering again add that waiting does not? The pull back needs to be clear without punishing absence.
 2. Which city and which first NGOs.
