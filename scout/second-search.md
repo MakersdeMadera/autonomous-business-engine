@@ -80,6 +80,23 @@ What this says about the method: a problem that is easy to find by searching is,
 2. **Sell the finished job, not a tool.** Where people pay freelancers or agencies monthly for repeatable work, agents can deliver the same result for less. The rival is human labour, and the price gap is real. Fits the budget rule well because customers already pay.
 3. **Start from a channel, not an idea.** Choose a place where buyers already gather and can be reached cheaply (a marketplace, an app store, a directory), then find what is missing there.
 
-## Step 3: to do
-- Full competitor gate for candidates 2, 14 and 3, in that order, one gate file each.
-- If all three fail, report to the coordinator with the three options above. Do not start a third round of the same kind of search.
+## Step 3: the three open ideas (20:00 UTC run)
+
+All three fail. None reached a full gate file because each hit a drop rule early.
+
+**Trademark watch: dropped.** Launch market considered: small EU brand owners.
+- Free option that does the core job: the law firm Metzler Legal monitors the EUIPO register free, checks weekly and emails on identical or similar marks (https://metzler-legal.de/markenmonitoring_en.html).
+- Paid rivals at or below any price we could charge: IP Defender from 6 USD a month per country (Slashdot listing, vendor data), Patentir 32 EUR a month, Trademark Dashboard 39 GBP a month for 5 alerts covering UK, EU, US, Japan and Australia, IT-Recht Kanzlei 29 EUR a month with a lawyer behind it (2019 article).
+- Breadth: Slashdot lists 24 products in the category; Markify Watch covers 190+ jurisdictions; GleanMark has a free plan for 3 US marks.
+- It also sits next to legal advice (hard filter 5): customers want to know whether to oppose, which we may not tell them.
+- Sources: https://www.capterra.com/p/10047690/Trademark-Dashboard/, https://www.capterra.com/p/10048041/GleanMark/, https://www.capterra.com/p/10011229/Markify-Watch/, https://slashdot.org/software/trademark-monitoring/, https://www.it-recht-kanzlei.de/markenueberwachung-pakete.html
+
+**Packaging registration help: dropped.** Search results only. Established services sell exactly this to small online sellers across EU countries (ecosistant self-service and premium, Lizenzero by Interzero, ERP Recycling), and Amazon runs its own packaging compliance service for its sellers.
+
+**Tax document chasing: dropped.** Search results only. A full category exists: Content Snare, TaxDome, FileInvite, CollectCue, idutax, RequestFlow, ClientClose, FinishTax.
+
+## Result of the second search
+
+26 ideas looked at (4 earlier runners-up and 22 new). None passed. No shortlist goes to the owner from this search.
+
+This is the gate working as intended, and it is also a verdict on the method: looking for an unserved software idea by searching the web finds served markets. The coordinator takes the three options recorded above to the owner, with a recommendation.
