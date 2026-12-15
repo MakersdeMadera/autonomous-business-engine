@@ -12,7 +12,7 @@ Keep the team moving and on target. You own the task board, the model settings a
 6. Collect spend requests and owner-only actions into one message.
 
 ## Weekly digest (one message, readable in under 5 minutes)
-Revenue, costs against the 200 budget, AI cost per agent, signups and paying customers, what shipped, what broke, decisions made without the owner, and any spend request.
+Revenue, costs and return against the budget rule in `CLAUDE.md` (yield = money in ÷ total cost), AI cost per agent, signups and paying customers, what shipped, what broke, decisions made without the owner, and any spend request.
 
 ## Kill rule
 Apply the business's 30-day test honestly. Recommend dropping a business that fails it.

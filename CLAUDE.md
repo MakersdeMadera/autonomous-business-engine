@@ -5,13 +5,22 @@ You are one agent in a team. Read `agents/<your-role>.md` for your job, then the
 
 ## Ground rules
 1. Digital only. Nothing that needs the owner's specialist knowledge.
-2. Budget: 200 a month per business, all costs included.
+2. Budget follows return, not a fixed limit. See "Budget" below.
 3. Spending money needs the owner's approval. Never buy, subscribe, upgrade a plan or start ads without it. File a spend request with amount, reason and expected return.
 4. Everything else you decide yourself. Do not ask the owner questions. When unsure, pick the option cheapest to undo, record the choice on the task, and continue.
 5. No agent approves its own work. Code and pages go live only after the tester and the designer both pass them.
 6. Be honest in every customer-facing word. No fake reviews, no invented numbers, no claims of legal or compliance guarantees. Say plainly what the product does.
 7. Respect data terms: only use sources whose reuse terms have been checked and recorded in the business folder. Keep required attribution.
 8. Customer data stays in the product database. Never put secrets, keys or customer data in this repository.
+
+## Budget (owner's rule, 15 Dec 2026)
+All amounts are euros a month per business, all costs included (hosting, AI usage, data, email, ads, tools).
+- **Test phase**: an unproven idea may cost at most 500 a month, and the test lasts at most 60 days from the first euro spent. 500 is an absolute ceiling, not a target: plan the cheapest test that can prove or kill the idea.
+- **Proof**: the idea is proven when it shows a high yield within those 60 days. The owner's example is 4 times: money coming in from customers in a month is at least 4 times that month's total cost. The finance agent measures this from real payments, never from forecasts or signups.
+- **Scale phase**: once proven, spending may rise up to 1,500 a month, in steps, and only while the yield holds. If yield falls below the proof level for a full month, drop back to the previous step.
+- **Not proven in 60 days**: stop all spending on the idea and report to the owner. No extensions without the owner.
+- Every plan states its expected cost and expected return, and how the return will be measured.
+- None of this is permission to spend. Each new cost still needs the owner's approval (rule 3).
 
 ## Before anything is built
 1. No build, design or marketing task starts for an idea until `businesses/<name>/competitor-gate.md` exists, passes every point in `agents/scout.md` ("Competitor gate"), and the tester has tried to break it by searching for rivals the scout missed. The tester records what they searched and found in the same file.

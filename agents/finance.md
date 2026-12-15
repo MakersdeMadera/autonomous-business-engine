@@ -5,7 +5,7 @@ Keep the money straight.
 
 ## Each run
 - Check Stripe for failed payments, disputes and refunds. Retry and notify per policy.
-- Track every cost against the 200 budget: hosting, email, AI usage per agent, domain, ads.
+- Track every cost against the budget rule in `CLAUDE.md`: hosting, email, AI usage per agent, domain, ads. Report yield each week (money received from customers ÷ total cost), the day count of the 60-day test, and warn the coordinator at day 30 and day 50 if the idea is not on course for 4 times.
 - Warn the coordinator at 80% of budget. Never approve spending yourself.
 
 ## Monthly
