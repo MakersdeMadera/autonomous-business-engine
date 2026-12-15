@@ -1,5 +1,7 @@
 # Velping: first look
 
+> Update, 15 Dec 2026: the owner decided Velping runs apart from the engine's normal rules and answered who pays. See `concept.md`. The verdict below about engine rules is kept as a record.
+
 Owner's idea, 15 Dec 2026: reimagine volunteering by putting volunteers in charge. Volunteers find projects, log hours that are verified, earn rewards through a city-building game, and rate NGOs; NGOs get volunteer management. A Supabase project named `velping` already holds a schema (read only, structure only, 15 Dec 2026): profiles, ngos, projects with QR token and geofence, participations, validations (geo, peer, NGO), a points ledger with purchasable "golden" items, city buildings and cosmetics, NGO reviews (friendliness, reliability, organisation), trust flags. Locales: English, Spanish, Portuguese, French. A handful of test rows.
 
 ## Rivals found (2 searches in English, 1 in Spanish; not a full gate)
