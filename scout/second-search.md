@@ -15,7 +15,7 @@ A quick look before spending a full gate on each. Prices below come from one rou
 
 Sources: https://demandsage.com/ai-visibility-tools/, https://grantsights.com/blog/grantwatch-pricing, https://www.accessibilitychecker.org/blog/best-accessibility-testing-tools/, https://www.werockyourweb.com/trademark-monitoring/
 
-## Step 2: new candidates (in progress, 16 of 20 or more)
+## Step 2: new candidates (22 collected, collection closed)
 
 Collected 15 Dec 2026, 17:00 UTC run. "Signal" says who described the problem: a real customer or survey counts; a blogger, vendor or developer guessing does not, and such rows need real evidence before they can go further.
 
@@ -54,7 +54,32 @@ Pattern so far: where a rule creates demand, either vendors and free official to
 
 Sources opened this run: https://community.shopify.com/t/eu-ni-general-product-safety-regulations-gpsd-gpsr-total-nightmare/338849/11, https://euverify.com/resource/gpsr-compliance-for-etsy-listings/, https://www.printful.com/blog/germany-epr-registration
 
+### Added in the 19:00 UTC run (places where customers speak, and Spanish-language niches)
+
+Search results only this run; pages not opened, so these rows can drop an idea but not pass one.
+
+| # | Candidate | Who has the problem | What the search showed |
+| --- | --- | --- | --- |
+| 17 | Guest registration with the Spanish police system (SES.Hospedajes) for holiday-let owners | Spanish holiday-let owners | Crowded: Chekin, Smoobu, Minut, Holidu all publish guides and sell it |
+| 18 | Replying to Google reviews for local businesses | Local shops, clinics, trades | Crowded on both sides: agencies and freelancers from about 149 USD a month, and many software tools (ReviewInstant, Review Voice, Paige, GMB Helper AI, Cloutly) |
+| 19 | Self-management tool for small Spanish owners' associations | Small buildings without an administrator | Crowded: Capterra Spain lists a whole category with free options; Fincfy, Comunix, Plusvecinos, ComunicAPP |
+| 20 | Time-savers for Etsy sellers (bulk listing, renewals, reports) | Etsy sellers | Crowded: Crosslist, List Perfectly, Craftybase, BulkListingPro |
+| 21 | "Simple version" of a heavy tool (CRM, accounting) for very small firms | Micro businesses | Crowded: Less Annoying CRM, OnePageCRM, SimpleCRM and many more |
+| 22 | Operations reporting clean-up for agencies | Small agencies | Carried from the vendor blog in the first run; no customer voice found |
+
+## Where the search stands
+
+22 candidates, plus the 4 earlier runners-up. Result after hard filters and a first look at rivals:
+
+- **Dropped or failing, 21:** every general-purpose idea found by searching already has several sellers, usually including a free one.
+- **Still open, 3:** trademark watch (2), packaging registration help across EU countries (14), chasing clients for tax documents (3). None has strong evidence yet. They go through the full competitor gate next.
+
+What this says about the method: a problem that is easy to find by searching is, for the same reason, already served. Collecting ideas from search results and idea lists will keep producing crowded markets. If the three open ideas fail the gate, the scout should stop collecting this way and report to the coordinator with these options for the owner:
+
+1. **Narrow and specific beats new.** Pick a proven, paid category and serve one small group it serves badly (one trade, one country, one language), where rivals' own reviews show the complaint. This accepts rivals and needs evidence of the complaint, which the gate already asks for.
+2. **Sell the finished job, not a tool.** Where people pay freelancers or agencies monthly for repeatable work, agents can deliver the same result for less. The rival is human labour, and the price gap is real. Fits the budget rule well because customers already pay.
+3. **Start from a channel, not an idea.** Choose a place where buyers already gather and can be reached cheaply (a marketplace, an app store, a directory), then find what is missing there.
+
 ## Step 3: to do
-- Reach 20 or more candidates. Regulation-driven ideas are mostly taken; next look where customers speak for themselves: one-star and three-star reviews of popular small-business tools, marketplace seller forums, app-store review complaints, and jobs repeatedly posted on freelance sites.
-- Apply the hard filters and the budget test (500 euros a month at most, proof within 60 days).
-- Full competitor gate for the best ones, starting with numbers 1 and 2.
+- Full competitor gate for candidates 2, 14 and 3, in that order, one gate file each.
+- If all three fail, report to the coordinator with the three options above. Do not start a third round of the same kind of search.
