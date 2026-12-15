@@ -2,6 +2,36 @@
 
 Based on the owner's design notes (`design-notes.md`). Status and rules: `STATUS.md`.
 
+## What already exists (found 15 Dec 2026)
+The owner's earlier work is the repository `MakersdeMadera/social-game-platform` (working name "Nightshade"), last changed 31 Aug 2026, deployed on Vercel as project `social-game-platform`. Read from its README, `docs/CONTEXT.md` and file list; the code has not been run or tested by the agents yet.
+
+Built, according to its own notes:
+- A game engine where "games are data, not code": characters, phases, information with a dependency graph, triggers, player actions, accusations, scoring, and redistribution of clues when a guest drops out.
+- Three games as data, each about 1,400 lines, in English and Spanish: *Death at Blackwood Manor* (murder mystery, 6 to 8 players with two optional characters), *Omerta* (hidden traitor) and *The Midnight Count* (heist).
+- The whole guest flow: shop page, game page, create the event, host dashboard with WhatsApp invitations, join link with no account, character choice, calendar file with reminders, the player's screen for preparation, live play, accusation, reveal and results, and sharing results.
+- The host plays and is kept blind to the solution.
+- Its own design system and a language switch.
+
+Not built, according to its own notes:
+- Real payment (checkout is a mock; Stripe is meant to go behind it).
+- Reliable live updates on Vercel (it falls back to polling; its notes say to move to Supabase Realtime).
+- Timed reminders by message, guest accounts and play history.
+- No automated tests were seen in the file list.
+
+Where it runs:
+- Its database is a Supabase project in a separate organisation called "Nightshade", which the agents cannot see. Whether it is still running or paused is unknown.
+- The Vercel deployment is in state "ready" but sits behind Vercel sign-in, so the public cannot open it.
+
+**Consequence: the first version is mostly a matter of testing, finishing and launching this code, not building from zero.** The sections below describe the target; the order of work changes to:
+1. Get the existing app running against a database the agents can reach (owner's choice below), and run all three games end to end.
+2. Add automated tests for the engine and simulate each game many times at every player count, with drop-outs.
+3. Tester and designer review of every screen in both languages; fix what they find.
+4. Replace polling with proper live updates.
+5. Real payment.
+6. Real playtests, then launch.
+
+Owner's choice needed for step 1: give the agents access to the "Nightshade" Supabase organisation, or let them load the app's tables into the engine's existing Supabase project (no new cost; the old data is only seed content).
+
 ## What the first version must prove
 The owner's own test from the design notes: a group of strangers can buy, invite, prepare, play and enjoy the evening with nobody explaining anything, and afterwards say they would pay to host another one.
 
@@ -37,7 +67,7 @@ A catalogue of many stories, the spy game and other types, the in-character AI h
 - How many guests go on to host.
 
 ## What it needs from the owner
-1. Where the earlier Many Murders work is (repository or database), so it is reused and not rebuilt.
+1. The database choice described under "What already exists".
 2. A Stripe account, when step 5 is reached.
 3. A domain name and its purchase, before public launch. Not needed to start building.
 4. One evening to host the first playtest.
