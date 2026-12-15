@@ -1,0 +1,9 @@
+{
+  "country": "ESP",
+  "language": "spa",
+  "trades": [
+    { "slug": "limpieza", "name": "Limpieza y servicios de instalaciones", "cpvPrefixes": ["9091"] },
+    { "slug": "jardineria", "name": "Jardinería y mantenimiento de zonas verdes", "cpvPrefixes": ["7731"] }
+  ],
+  "noticeTypes": ["cn-standard"]
+}
