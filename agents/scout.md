@@ -29,14 +29,17 @@ An idea reaches the shortlist only if all of this is written in `businesses/<nam
 1. **Name the launch market first**: one country, one language, one customer type. All checks are for that market. Prices from another country prove nothing.
 2. **Search the way a customer would**, in the local language, at least 8 different searches: the problem, the product type, "best", "free", "alternative to <rival>", "price", the app stores, and software directories (for example Capterra, G2, OMR, Product Hunt, and the local equivalents). Write down each search.
 3. **Search wider than the idea.** Look for bigger products that include ours as one feature (platforms, suites, AI assistants), and for the source of our data offering the same thing itself (official portals, the API provider).
-4. **Find at least 10 rivals**, or record the searches that show fewer exist. For each: what it does, price, free plan and exactly what the free plan includes, countries and languages, signs of size (customers claimed, reviews, age), and when it was last updated.
+4. **List every rival the searches turn up.** There is no target number: the test is whether the search was thorough, not how many were found. Some good ideas have two rivals or none. Keep searching until three different searches in a row turn up nothing new, and write down every search so the tester can see what was tried. For each rival: what it does, price, free plan and exactly what the free plan includes, countries and languages, signs of size (customers claimed, reviews, age), and when it was last updated.
 5. **Open each rival's own pricing page.** A comparison page written by another vendor is a lead, never a source.
 6. **Test the free options yourself where no payment is needed**: can a customer get our core benefit for nothing today? If yes, the idea is dropped unless point 8 is answered with evidence.
 7. **Check newcomers**: launches in the last 12 months in this market (Product Hunt, news, "new" searches). A fast-moving, well-funded entrant counts double.
 8. **Write the reason to choose us** in one sentence a customer would say, and the evidence that customers want that difference (complaints about rivals with links, reviews, forum posts). "Cheaper" or "simpler" alone is not a reason when a free plan exists.
 9. **Write the strongest case against the idea**: which rival a customer should pick instead of us, and why. If that case is stronger than point 8, drop the idea.
 
-Drop rules: a free option that delivers the core benefit; a rival that does everything we plan and more at or below our price; or fewer than 3 rivals charging money (no proof anyone pays). A dropped idea is listed in the shortlist with the reason, so it is not picked again.
+Drop rules: a free option that delivers the core benefit; a rival that does everything we plan and more at or below our price; or no evidence that anyone would pay. 
+Few or no rivals is not a reason to drop, and not proof of an opening either. It means one of two things: nobody has built it yet, or nobody wants it. So when fewer than 3 rivals charge money, the gate file must also show that people pay for the problem today in some other way, with links: hiring freelancers or agencies for it, paying for a clumsy workaround, buying a broader tool mainly for this, or asking for it repeatedly in forums and reviews. Also look for anyone who tried it and shut down, and why.
+
+A dropped idea is listed in the shortlist with the reason, so it is not picked again.
 
 ## Method
 1. Collect at least 20 candidates from real demand signals: paid tools with complaints, recurring requests on forums and marketplaces, search terms with buying intent, boring business chores still done by hand.

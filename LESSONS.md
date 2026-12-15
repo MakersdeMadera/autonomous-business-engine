@@ -23,3 +23,11 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 - No build task starts until the gate file exists in the business folder and the tester has challenged it. See `CLAUDE.md`, "Before anything is built".
 - When new evidence breaks the reason an idea was chosen, stop and re-score it. Do not change country, trade or price to keep it alive without re-running the gate. See `CLAUDE.md`.
 - A claim in a document shown to the owner must be true for the exact market it is made about, with a link. See `CLAUDE.md`.
+
+## 15 Dec 2026: a fixed competitor count is the wrong test
+
+**What happened.** The first version of the competitor gate required at least 10 rivals and dropped ideas with fewer than 3 paid rivals. The owner pointed out that good ideas may have few or no rivals.
+
+**Why it happened.** The rule was written to stop a shallow search, and a number was used as a stand-in for thoroughness.
+
+**Rule.** Measure the search, not the count: keep searching until three different searches in a row find nothing new, and record every search. With few paid rivals, show other proof that people pay for the problem. See `agents/scout.md`, "Competitor gate", point 4.
