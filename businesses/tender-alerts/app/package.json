@@ -5,6 +5,7 @@
   "engines": { "node": ">=22.18" },
   "scripts": {
     "test": "node --test \"src/**/*.test.ts\"",
-    "fetch:sample": "node scripts/fetch-sample.ts"
+    "fetch:sample": "node scripts/fetch-sample.ts",
+    "ingest": "node scripts/ingest.ts"
   }
 }
