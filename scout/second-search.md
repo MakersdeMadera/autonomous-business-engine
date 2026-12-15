@@ -15,7 +15,7 @@ A quick look before spending a full gate on each. Prices below come from one rou
 
 Sources: https://demandsage.com/ai-visibility-tools/, https://grantsights.com/blog/grantwatch-pricing, https://www.accessibilitychecker.org/blog/best-accessibility-testing-tools/, https://www.werockyourweb.com/trademark-monitoring/
 
-## Step 2: new candidates (in progress, 11 of 20 or more)
+## Step 2: new candidates (in progress, 16 of 20 or more)
 
 Collected 15 Dec 2026, 17:00 UTC run. "Signal" says who described the problem: a real customer or survey counts; a blogger, vendor or developer guessing does not, and such rows need real evidence before they can go further.
 
@@ -38,7 +38,23 @@ Notes for the next run:
 - The strongest signal so far is number 1: a dated legal obligation, a named survey with real respondents, and a stated request (templates). New rules with deadlines look like a better source of candidates than idea lists. Look for more: packaging rules, e-invoicing mandates by country, accessibility law for online shops, product safety rules for marketplace sellers.
 - Sources opened: https://martel-innovate.com/?p=363037, https://dev.to/the_nortern_dev/the-i-would-pay-50month-to-never-do-this-again-list-3kfb, https://bigideasdb.com/small-business-software-pain-points-2026, https://community.shopify.com/t/what-is-the-100-month-problem-that-no-app-has-solved-yet/577348, https://community.shopify.com/t/what-shopify-apps-features-do-you-wish-existed/607819
 
+### Added in the 18:00 UTC run (regulation-driven candidates)
+
+| # | Candidate | Who has the problem | Signal | What a first look at rivals showed |
+| --- | --- | --- | --- | --- |
+| 12 | EU responsible person for non-EU sellers (product safety rule, GPSR) | Small UK and US sellers on Etsy, Shopify, eBay | Real: a merchant with 1 to 2 EU sales a month calls a 139 EUR yearly fee not worth it (Shopify community, Oct 2024); freelancers sell it from 100 to 200 USD; Euverify charges 490 GBP a year | **Fails hard filter 2.** The seller of this service becomes the legally named responsible person in the EU. That puts the owner's company and liability at the centre |
+| 13 | GPSR paperwork kit only (risk file, label text, listing wording), no representative role | Same sellers | Same pain, but the thing they must buy is the EU address, which a kit does not give | Weak: solves the cheaper half of the problem |
+| 14 | Packaging registration help across EU countries (Germany's LUCID and equivalents) | Small cross-border online sellers | Real obligation with fines; freelancers sell registration help; marketplaces block unregistered sellers | Unchecked. Licensing itself must be bought from approved schemes; a helper would be a guide plus reminders. Rivals not yet searched |
+| 15 | Accessibility law (EAA) help for small online shops | EU online shops above the micro-business threshold | Real obligation since June 2025; many law-firm and vendor articles | Crowded: accessiBe, Level Access, Siteimprove, iubenda, Trusted Shops and Shopify apps all sell this. Same market as the dropped accessibility idea |
+| 16 | E-invoicing mandate readiness by country | Small firms in Germany, France, Belgium, Poland, Spain | Real obligations with dates | Crowded: every invoicing vendor sells it as a feature |
+
+Update on number 1 (Cyber Resilience Act kit): weaker than it looked. The EU-funded OCCTET project released a free open-source toolkit for small firms in September 2026, including a free guided self-assessment (Eclipse Foundation announcement). A paid tool, CRA-Ready, lists from 49 USD a month with no reviews yet. A free, EU-backed option that covers the core job is a drop reason under the gate unless customers can be shown to want something it lacks. Sources: https://newsroom.eclipse.org/node/44033, https://www.capterra.com/p/10045966/CRA-Ready/
+
+Pattern so far: where a rule creates demand, either vendors and free official tools arrive quickly (1, 15, 16), or the thing customers must buy is a legal role, not software (12). The gaps left are small.
+
+Sources opened this run: https://community.shopify.com/t/eu-ni-general-product-safety-regulations-gpsd-gpsr-total-nightmare/338849/11, https://euverify.com/resource/gpsr-compliance-for-etsy-listings/, https://www.printful.com/blog/germany-epr-registration
+
 ## Step 3: to do
-- Reach 20 or more candidates, mainly from dated obligations and from places where customers speak for themselves (reviews, forums, marketplaces).
+- Reach 20 or more candidates. Regulation-driven ideas are mostly taken; next look where customers speak for themselves: one-star and three-star reviews of popular small-business tools, marketplace seller forums, app-store review complaints, and jobs repeatedly posted on freelance sites.
 - Apply the hard filters and the budget test (500 euros a month at most, proof within 60 days).
 - Full competitor gate for the best ones, starting with numbers 1 and 2.
