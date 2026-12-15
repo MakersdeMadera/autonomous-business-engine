@@ -1,0 +1,50 @@
+# Velping: concept and status
+
+## Status (owner's decision, 15 Dec 2026)
+Velping runs **apart from the engine's normal rules**. The 60-day proof, the 4 times yield test and the "no two-sided businesses" filter do not apply to it. Spending still needs the owner's approval, and the engine's honesty, data and learning rules still apply. The idea was developed by the owner over several years; agents treat the owner's design as the starting point, not as something to re-score.
+
+Nothing is built by agents until the owner approves a plan for it.
+
+## The core idea, in the owner's words
+- "Like Airbnb was to hotels and what Uber is to taxis. A way to reimagine volunteering."
+- "The key to the concept is that we must give the volunteers the power": volunteers rank NGOs, and the app does volunteer management for the NGOs.
+- "Key to this is the development of a sims type world where people build a city based on their volunteer contribution. This city continues to grow and thrive even if the user stops volunteering. This city is key to volunteer and user retention."
+
+## How it pays for itself (owner, 15 Dec 2026)
+1. NGOs pay for volunteer management, which is expensive and slow for them today. With wide adoption Velping becomes the source of volunteer data.
+2. Volunteers say who they work for. Velping builds league tables of companies whose people really volunteer and sells that data to companies for their social responsibility reports. (The owner typed "car reports"; read as CSR reports, not confirmed.)
+3. Companies pay to offer perks to volunteers, as a marketing cost.
+
+All three depend on a large base of active volunteers, so volunteers come first, then NGOs, then companies.
+
+## The problem to overcome: "The New Volunteer Workforce"
+Eisner, Grimm, Maynard, Washburn, Stanford Social Innovation Review, Winter 2009. Read in full on 15 Dec 2026 at https://ssir.org/articles/entry/the_new_volunteer_workforce. All figures are for the United States, 2005 to 2007, and are not evidence about Spain or today.
+
+Headline: of 61.2 million people who volunteered in 2006, 21.7 million (more than a third) gave no time to any cause the next year. That was about 1.9 billion hours, valued at about 38 billion US dollars. The drop-out share rose from 32% to 36% in one year. The authors say people do not lack time, they lack interesting opportunities, and that fewer than half of nonprofits that manage volunteers use a significant number of good volunteer management practices.
+
+The paper names five reasons volunteers leave. Each is a failure by the organisation, not by the volunteer, which is the case for moving power to the volunteer.
+
+| Reason in the paper | What the paper says | What Velping has (from the existing database structure) | Gap |
+| --- | --- | --- | --- |
+| Not matching volunteers' skills with assignments | Skilled people get manual work. Volunteers in professional or management roles returned at 74%, general labour at 53% | Volunteers choose their own projects | No skills on the profile and no skill needs on projects were seen. Matching by skill is missing |
+| Failing to recognise volunteers' contributions | Donors are listed by amount, volunteers almost never by hours | The city: every verified hour becomes something visible and lasting | The city recognises the volunteer privately. Public recognition by the NGO is not covered |
+| Not measuring the value of volunteers | Without a money value, leaders do not invest. One charity showed a return of more than 15 times on one volunteer organiser | Verified hours (QR, location, peer and NGO validation) and a ledger | No report to the NGO that turns hours into value. This report is also what revenue stream 1 sells |
+| Failing to train and invest in volunteers and staff | A third of paid staff who manage volunteers had no training in it | Nothing seen | Onboarding and training content per project is missing |
+| Failing to provide strong leadership | "90 percent of our labor is performed by volunteers, yet our strategic plan makes no mention of them" | Public NGO ratings (friendliness, reliability, organisation) make poor management visible | Ratings need a fair process for disputes, or NGOs will not join |
+
+Other points from the paper that shape the design:
+- The word "volunteer" itself signals "free" and "nice, but not necessary". The paper suggests real role titles. The city and profile can show roles, not just hours.
+- "Creating bonding experiences": growing responsibility over time keeps people. The game's progression can mirror this (new roles unlock, not only new buildings).
+- The paper's sources of new volunteers: retired people, young people, company staff doing skilled work, and religious groups. Revenue streams 2 and 3 depend on the company group.
+- The paper is written for nonprofit leaders and asks them to change. Velping's bet is the opposite route: change the volunteer's side so NGOs have to follow.
+
+## Open design questions (for the owner, no hurry)
+1. If the city keeps growing when the user stops volunteering, what does volunteering again add that waiting does not? The pull back needs to be clear without punishing absence.
+2. Which city and which first NGOs.
+3. How rating disputes from NGOs are handled without a person judging each one.
+4. What consent volunteers give before their employer appears in a company league table.
+
+## Not yet done
+- A full competitor search (only three searches so far, see `first-look.md`).
+- Any check of prices or demand for revenue streams 2 and 3.
+- A review of the owner's earlier work on the idea; the agents have only seen the database structure. The "gap" column is based on a structure-only look on 15 Dec and may miss things the owner already designed.
