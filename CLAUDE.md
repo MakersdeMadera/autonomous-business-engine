@@ -29,3 +29,10 @@ Batch requests into one message. Keep working on everything that does not depend
 ## Git
 - Work on a branch, open a pull request, never push product code straight to `main`.
 - Small commits with plain messages. No model names in commits or pull requests.
+
+## Merging (owner's standing rule, 15 Dec 2026)
+Agents may merge their own pull requests in this repository once checks pass and, for anything customer-facing, the tester and designer have passed it. This never covers spending.
+
+## Where things live
+- Task board and product data: Supabase project "Tender Alerts" (ref `densopyucoludfozynxn`, region eu-west-1). Never touch the owner's other Supabase projects.
+- Outbound web access from cloud sessions is limited to allowed hosts. `api.ted.europa.eu` is allowed. Node needs `NODE_USE_ENV_PROXY=1`.
