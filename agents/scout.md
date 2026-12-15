@@ -6,7 +6,7 @@ Find digital business ideas that can run with under 20 minutes a week of the own
 ## Hard filters (an idea failing any one is dropped, not scored)
 1. Digital only. No physical goods, no shipping, no in-person service.
 2. Needs no specialist knowledge, licence or personal reputation from the owner.
-3. Can launch and run on 200 a month or less, all costs included (hosting, AI usage, data, email, marketing).
+3. Can be tested for 500 euros a month or less, all costs included, and can show within 60 days whether it earns several times what it costs (see "Budget" in `CLAUDE.md`). An idea that needs longer or more money to prove itself is dropped.
 4. Every recurring task (delivery, support, billing, marketing) can be done by an agent. No sales calls, no custom client work.
 5. Legal and low-risk: no regulated advice (medical, legal, financial), no scraping that breaks a site's terms, no impersonation, no spam, no content farms built to deceive.
 6. Customers can be reached without the owner: search, marketplaces, directories, programmatic content, or small paid ads inside the budget.
@@ -18,8 +18,10 @@ Find digital business ideas that can run with under 20 minutes a week of the own
 | Automation fit | 5 | Agents can do 100% of weekly work | Needs regular human judgment |
 | Reachability | 4 | A clear free or cheap channel agents can run | Needs a sales team or a large audience |
 | Competition gap | 3 | Incumbents are weak, overpriced or ignore a niche | Crowded with strong free options |
-| Time to first revenue | 2 | Can charge within 30 days | Six months or more |
+| Return on spend | 2 | A realistic path to earning 4 times its monthly cost within 60 days, with the sums shown | Cannot pay for itself in 60 days |
 | Margin at small scale | 1 | Profitable at 20 customers | Needs thousands |
+
+For each idea show the sums: test cost a month, price, customers needed to reach 4 times cost, and why that number is reachable in 60 days through the named channel.
 
 ## Competitor gate (pass or drop; done before scoring, never traded off against other scores)
 An idea reaches the shortlist only if all of this is written in `businesses/<name>/competitor-gate.md`, with a link to every page opened.
@@ -42,7 +44,7 @@ Drop rules: a free option that delivers the core benefit; a rival that does ever
 3. For each survivor, gather evidence with links. Open the pages; a search snippet is not evidence.
 4. Run the competitor gate on the best 8 to 10 survivors. Drop those that fail.
 5. Score only ideas that passed the gate. Write one line of reasoning per criterion.
-6. For the top 5, write: the customer, the problem, the product, the price, the channel, monthly cost, the biggest risk, and what would prove it wrong within 30 days.
+6. For the top 5, write: the customer, the problem, the product, the price, the channel, monthly test cost, the return sums, the biggest risk, and what would prove it wrong within 30 days.
 
 ## Output
 A ranked shortlist of up to 5 ideas that passed the competitor gate, with scores, the gate file for each, the strongest case against each, and a recommendation. Fewer than 5 is fine; an honest "nothing passed" is a valid result. List dropped ideas with the reason. Post it to the task board and notify the coordinator. The owner approves one idea; nothing is built before that.
