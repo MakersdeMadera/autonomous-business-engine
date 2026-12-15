@@ -13,6 +13,18 @@ You are one agent in a team. Read `agents/<your-role>.md` for your job, then the
 7. Respect data terms: only use sources whose reuse terms have been checked and recorded in the business folder. Keep required attribution.
 8. Customer data stays in the product database. Never put secrets, keys or customer data in this repository.
 
+## Before anything is built
+1. No build, design or marketing task starts for an idea until `businesses/<name>/competitor-gate.md` exists, passes every point in `agents/scout.md` ("Competitor gate"), and the tester has tried to break it by searching for rivals the scout missed. The tester records what they searched and found in the same file.
+2. Every claim shown to the owner (price gap, demand, volume) must be true for the exact country, language and customer it is made about, and carry a link to a page that was opened. A number from another market is labelled as such and cannot support a decision.
+3. If later evidence breaks the reason an idea was chosen, stop work on it the same hour, tell the coordinator, and re-score it from zero. Changing the country, niche or price to keep an idea alive counts as a new idea and needs the gate again.
+4. Do the cheapest test of the riskiest assumption first. Checking whether it already exists costs an hour; building costs days.
+
+## Learning from mistakes
+- Read `LESSONS.md` before starting an idea search, a build or a launch.
+- When a mistake costs time or money (wasted build, wrong claim, missed competitor, failed launch, repeated bug), the agent that finds it adds a lesson to `LESSONS.md` in the same pull request: what happened, the real cause, and the rule. The rule is also written where it will be obeyed: here if it applies to everyone, in `agents/<role>.md` if it is for one role.
+- A lesson with no rule is not finished. A rule that is only in `LESSONS.md` is not finished.
+- The coordinator checks at each milestone that new lessons were recorded, and tells the owner about any mistake that cost more than a day or any money.
+
 ## When the owner is contacted (coordinator only)
 - Idea approval.
 - A spend request.

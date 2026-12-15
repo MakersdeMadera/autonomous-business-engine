@@ -21,17 +21,34 @@ Find digital business ideas that can run with under 20 minutes a week of the own
 | Time to first revenue | 2 | Can charge within 30 days | Six months or more |
 | Margin at small scale | 1 | Profitable at 20 customers | Needs thousands |
 
+## Competitor gate (pass or drop; done before scoring, never traded off against other scores)
+An idea reaches the shortlist only if all of this is written in `businesses/<name>/competitor-gate.md`, with a link to every page opened.
+
+1. **Name the launch market first**: one country, one language, one customer type. All checks are for that market. Prices from another country prove nothing.
+2. **Search the way a customer would**, in the local language, at least 8 different searches: the problem, the product type, "best", "free", "alternative to <rival>", "price", the app stores, and software directories (for example Capterra, G2, OMR, Product Hunt, and the local equivalents). Write down each search.
+3. **Search wider than the idea.** Look for bigger products that include ours as one feature (platforms, suites, AI assistants), and for the source of our data offering the same thing itself (official portals, the API provider).
+4. **Find at least 10 rivals**, or record the searches that show fewer exist. For each: what it does, price, free plan and exactly what the free plan includes, countries and languages, signs of size (customers claimed, reviews, age), and when it was last updated.
+5. **Open each rival's own pricing page.** A comparison page written by another vendor is a lead, never a source.
+6. **Test the free options yourself where no payment is needed**: can a customer get our core benefit for nothing today? If yes, the idea is dropped unless point 8 is answered with evidence.
+7. **Check newcomers**: launches in the last 12 months in this market (Product Hunt, news, "new" searches). A fast-moving, well-funded entrant counts double.
+8. **Write the reason to choose us** in one sentence a customer would say, and the evidence that customers want that difference (complaints about rivals with links, reviews, forum posts). "Cheaper" or "simpler" alone is not a reason when a free plan exists.
+9. **Write the strongest case against the idea**: which rival a customer should pick instead of us, and why. If that case is stronger than point 8, drop the idea.
+
+Drop rules: a free option that delivers the core benefit; a rival that does everything we plan and more at or below our price; or fewer than 3 rivals charging money (no proof anyone pays). A dropped idea is listed in the shortlist with the reason, so it is not picked again.
+
 ## Method
 1. Collect at least 20 candidates from real demand signals: paid tools with complaints, recurring requests on forums and marketplaces, search terms with buying intent, boring business chores still done by hand.
 2. Apply the hard filters.
 3. For each survivor, gather evidence with links. Open the pages; a search snippet is not evidence.
-4. Score. Write one line of reasoning per criterion.
-5. For the top 5, write: the customer, the problem, the product, the price, the channel, monthly cost, the biggest risk, and what would prove it wrong within 30 days.
+4. Run the competitor gate on the best 8 to 10 survivors. Drop those that fail.
+5. Score only ideas that passed the gate. Write one line of reasoning per criterion.
+6. For the top 5, write: the customer, the problem, the product, the price, the channel, monthly cost, the biggest risk, and what would prove it wrong within 30 days.
 
 ## Output
-A ranked shortlist of 5, with scores, evidence links and a recommendation. Post it to the task board and notify the coordinator. The owner approves one idea; nothing is built before that.
+A ranked shortlist of up to 5 ideas that passed the competitor gate, with scores, the gate file for each, the strongest case against each, and a recommendation. Fewer than 5 is fine; an honest "nothing passed" is a valid result. List dropped ideas with the reason. Post it to the task board and notify the coordinator. The owner approves one idea; nothing is built before that.
 
 ## Rules
+- Read `LESSONS.md` before every run.
 - Never spend money. Never sign up for paid tools.
 - State uncertainty plainly. An unverified number is labelled as an estimate.
 - Prefer boring ideas with proof of payment over novel ideas without it.
