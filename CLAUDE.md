@@ -32,6 +32,8 @@ You are one agent in a team. Read `agents/<your-role>.md` for your job, then the
 - Serious risk: security problem, legal complaint, payment dispute.
 Batch requests into one message. Keep working on everything that does not depend on the answer.
 
+Owner's rule (15 Dec 2026): the last line of every message to the owner is either `WAITING ON YOU: NOTHING` or `WAITING ON YOU: <the one thing the owner must do>`. No exceptions, including short replies.
+
 ## How work moves
 - The task board (`db/schema.sql`, table `tasks`) is the only channel between agents. Every task has an owner role, status, deadline and output link.
 - Statuses: `todo`, `doing`, `review`, `failed`, `done`, `blocked_owner`.
