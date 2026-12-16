@@ -40,7 +40,18 @@ What worked: the whole night completes in English too, no page errors, no sidewa
 
 9. **The game can start without the killer, and then nobody can win. This is the most serious problem found so far.** The app lets guests pick optional characters while core characters are still free, and the host can press "Begin experience" as soon as everyone has any character. In the test the killer was not at the table, the accusation screen listed only the characters being played, so the right answer could not be chosen, and the results said "0/6 of you named the killer". A paying group would get an unsolvable mystery. Fix: offer optional characters only once all core characters are taken (or have the app assign characters), and refuse to start while a core character is free.
 
-Still not tested in the browser: 7 and 8 players, Omerta and The Midnight Count, the party page, the calendar file, and the designer's full review.
+## Third round of browser play-throughs (added 16 Dec, 02:00 UTC)
+Three more full nights on phone size, each guest taking the first character offered:
+
+| Game | Language | Players | Result |
+|---|---|---|---|
+| Death at Blackwood Manor | Spanish | 8 (all characters) | Completed, 8 accusations sealed |
+| Omerta | English | 6 | Completed, 6 accusations sealed |
+| The Midnight Count | Spanish | 7 | Completed, 7 accusations sealed |
+
+No page errors and no sideways scrolling in any of them. In every game the host is not offered the guilty character, so the host can play blind. The host dashboard server error (problem 4) appeared in every run. No new problems; problems 1 to 9 stand.
+
+Still not tested: the party page, the calendar file, what guests see when the story text is read closely (a human or designer read of all three scripts), the designer's full review, and real people.
 
 ## Database
 Tables created in the engine's Supabase project in a separate schema `many_murders` (not reachable through the public API). No game data loaded yet: the seed script needs a direct database connection, which the cloud session does not have.
