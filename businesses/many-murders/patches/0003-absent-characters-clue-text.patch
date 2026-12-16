@@ -1,0 +1,175 @@
+From ce5ade34180866772091e399a19176efda6d3fe8 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 16 Dec 2026 04:55:31 +0000
+Subject: [PATCH] Give optional characters' essential clues a version written
+ for someone else
+
+When nobody plays an optional character, the stand-in now receives the clue
+as a note or message from that character instead of text addressed to 'you'.
+Adds absentBody to the 7 affected clues in both languages and a test that
+every critical clue of an optional character has one.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01SbWzpeTSvGXWPVu4DYNWed
+---
+ src/content/blackwood-manor.ts |  8 ++++++++
+ src/content/midnight-count.ts  |  8 ++++++++
+ src/content/omerta.ts          | 12 ++++++++++++
+ src/lib/engine/types.ts        |  6 ++++++
+ src/lib/game-service.ts        |  8 ++++++--
+ tests/stand-in.test.ts         | 10 ++++++++++
+ 6 files changed, 50 insertions(+), 2 deletions(-)
+
+diff --git a/src/content/blackwood-manor.ts b/src/content/blackwood-manor.ts
+index 7668929..cdce8c0 100644
+--- a/src/content/blackwood-manor.ts
++++ b/src/content/blackwood-manor.ts
+@@ -1021,6 +1021,10 @@ const def: GameDefinition = {
+         en: "It is time to unburden yourself: last Sunday, in the garden, Edmund asked you — hypothetically, he insisted — whether it would be a sin to set a trap for a physician who had killed and might kill again. He said he would act 'after Sunday'. He did not live that long.",
+         es: "Es hora de aliviar tu conciencia: el domingo pasado, en el jardín, Edmund te preguntó — hipotéticamente, insistió — si sería pecado tender una trampa a un médico que hubiera matado y pudiera volver a matar. Dijo que actuaría «después del domingo». No vivió tanto.",
+       },
++      absentBody: {
++        en: "A note from Father Finch, sent up from the vicarage: 'I cannot be with you tonight, and I cannot keep this to myself. Last Sunday, in the garden, Edmund asked me — hypothetically, he insisted — whether it would be a sin to set a trap for a physician who had killed and might kill again. He said he would act \"after Sunday\". He did not live that long.' Read it to the table.",
++        es: "Una nota del padre Finch, enviada desde la vicaría: «No puedo estar con vosotros esta noche, y no puedo callarme esto. El domingo pasado, en el jardín, Edmund me preguntó — hipotéticamente, insistió — si sería pecado tender una trampa a un médico que hubiera matado y pudiera volver a matar. Dijo que actuaría \"después del domingo\". No vivió tanto». Léela ante la mesa.",
++      },
+     },
+     {
+       id: "poppy-chemist",
+@@ -1034,6 +1038,10 @@ const def: GameDefinition = {
+         en: "Time to spend what you saw: on Thursday afternoon you watched Dr. Marlowe leave the village chemist's — and the chemist's boy told you, for a shilling, that it was her second visit that week. 'Heart drops for his lordship,' she said. Twice. In one week. Say it sweetly, and watch her face.",
+         es: "Hora de gastar lo que viste: el jueves por la tarde viste a la doctora Marlowe salir de la farmacia del pueblo — y el chico de la botica te contó, por un chelín, que era su segunda visita esa semana. «Gotas para el corazón de su señoría», dijo ella. Dos veces. En una semana. Dilo con dulzura, y mírale la cara.",
+       },
++      absentBody: {
++        en: "A note in Miss Poppy Deverell's looping hand, left for you with the butler: 'Something you ought to know, darling. On Thursday afternoon I watched Dr. Marlowe leave the village chemist's — and the chemist's boy told me, for a shilling, that it was her second visit that week. \"Heart drops for his lordship,\" she said. Twice. In one week.' Say it sweetly at the table, and watch the doctor's face.",
++        es: "Una nota con la letra redonda de la señorita Poppy Deverell, que el mayordomo guardaba para ti: «Algo que deberías saber, querida. El jueves por la tarde vi a la doctora Marlowe salir de la farmacia del pueblo — y el chico de la botica me contó, por un chelín, que era su segunda visita esa semana. \"Gotas para el corazón de su señoría\", dijo ella. Dos veces. En una semana». Dilo con dulzura ante la mesa, y mírale la cara a la doctora.",
++      },
+     },
+   ],
+ 
+diff --git a/src/content/midnight-count.ts b/src/content/midnight-count.ts
+index 0ae8242..8632f56 100644
+--- a/src/content/midnight-count.ts
++++ b/src/content/midnight-count.ts
+@@ -965,6 +965,10 @@ const def: GameDefinition = {
+         en: "The counting brain won't let go: the count-room door opens at 11:45 sharp every night — you pass it heading to the stage and you'd bet your life on the schedule. Tonight it opened at 11:37, before the early count was even called. Whoever planned this arranged the door FIRST and the paperwork after. That's not opportunity. That's choreography — by someone who sets the schedules.",
+         es: "El cerebro contador no lo suelta: la puerta de la sala de recuento se abre a las 23:45 en punto cada noche — pasas por delante camino del escenario y apostarías la vida por ese horario. Esta noche se abrió a las 23:37, antes incluso de que se ordenara el recuento anticipado. Quien planeó esto arregló la puerta PRIMERO y el papeleo después. Eso no es oportunismo. Es coreografía — de alguien que fija los horarios.",
+       },
++      absentBody: {
++        en: "A note scribbled on the back of a set list, sent over from the stage by 'Lucky' Eddie Malone: 'The count-room door opens at 11:45 sharp every night — I pass it heading to the stage and I'd bet my life on the schedule. Tonight it opened at 11:37, before the early count was even called. Whoever planned this arranged the door FIRST and the paperwork after. That's not opportunity. That's choreography — by someone who sets the schedules.' Tell the room.",
++        es: "Una nota garabateada en el reverso de un repertorio, enviada desde el escenario por «Lucky» Eddie Malone: «La puerta de la sala de recuento se abre a las 23:45 en punto cada noche — paso por delante camino del escenario y apostaría la vida por ese horario. Esta noche se abrió a las 23:37, antes incluso de que se ordenara el recuento anticipado. Quien planeó esto arregló la puerta PRIMERO y el papeleo después. Eso no es oportunismo. Es coreografía — de alguien que fija los horarios». Cuéntaselo a la sala.",
++      },
+     },
+     {
+       id: "bunny-corridor",
+@@ -978,6 +982,10 @@ const def: GameDefinition = {
+         en: "What you saw, precisely: at 11:58, the sweet cocktail waitress pushing a laundry cart toward the staff exit — moving like someone late for a train, and stopping dead when she saw you. She said 'towels for the cabanas'. The pool closed at ten. This is worth something to almost everyone in the room. Sell high.",
+         es: "Lo que viste, con precisión: a las 23:58, la dulce camarera de cócteles empujando un carro de lavandería hacia la salida del personal — moviéndose como quien pierde un tren, y parándose en seco al verte. Dijo «toallas para las cabañas». La piscina cerró a las diez. Esto vale algo para casi todos en la sala. Vende caro.",
+       },
++      absentBody: {
++        en: "A message from Bunny LaRue, passed to you folded inside a cocktail napkin: 'At 11:58 I saw the sweet cocktail waitress pushing a laundry cart toward the staff exit — moving like someone late for a train, and stopping dead when she saw me. She said \"towels for the cabanas\". The pool closed at ten.' This is worth something to almost everyone in the room. Use it well.",
++        es: "Un mensaje de Bunny LaRue, que te llega doblado dentro de una servilleta de cóctel: «A las 23:58 vi a la dulce camarera de cócteles empujando un carro de lavandería hacia la salida del personal — moviéndose como quien pierde un tren, y parándose en seco al verme. Dijo \"toallas para las cabañas\". La piscina cerró a las diez». Esto vale algo para casi todos en la sala. Úsalo bien.",
++      },
+     },
+     {
+       id: "cy-insurance",
+diff --git a/src/content/omerta.ts b/src/content/omerta.ts
+index f8b5caa..bf17fd7 100644
+--- a/src/content/omerta.ts
++++ b/src/content/omerta.ts
+@@ -926,6 +926,10 @@ const def: GameDefinition = {
+         en: "Deliver it sweetly, like a gift with a pin inside: the Bello family's own friends in the Bureau confirm it — the source is real, is at this table tonight, and has been paid in freedom, not money. Papa sends his respects and his sympathy. Mostly his sympathy.",
+         es: "Entrégalo con dulzura, como un regalo con alfiler dentro: los amigos de los Bello dentro del FBI lo confirman — la fuente es real, está en esta mesa esta noche, y ha cobrado en libertad, no en dinero. Papá envía sus respetos y su compasión. Sobre todo su compasión.",
+       },
++      absentBody: {
++        en: "A card delivered by hand from Franca Bello, with her father's compliments: 'The Bello family's own friends in the Bureau confirm it — the source is real, is at your table tonight, and has been paid in freedom, not money. Papa sends his respects and his sympathy. Mostly his sympathy.' Read it aloud.",
++        es: "Una tarjeta entregada en mano de parte de Franca Bello, con los saludos de su padre: «Los amigos de los Bello dentro del FBI lo confirman — la fuente es real, está en vuestra mesa esta noche, y ha cobrado en libertad, no en dinero. Papá envía sus respetos y su compasión. Sobre todo su compasión». Léela en voz alta.",
++      },
+     },
+     {
+       id: "lucia-photos",
+@@ -967,6 +971,10 @@ const def: GameDefinition = {
+         en: "You can't stop seeing it: round two, Rocco's hand on your shoulder — 'stay and be seen' — and at midnight, outside Aunt Tessie's Diner, the man in the grey federal suit paying his check inside. You told yourself it was nothing. The word 'GOLDEN BOY' is making it very hard to keep telling yourself that. Decide who deserves to hear it first.",
+         es: "No puedes dejar de verlo: segundo asalto, la mano de Rocco en tu hombro — «quédate y que te vean» — y a medianoche, frente al diner de la tía Tessie, el hombre del traje gris federal pagando su cuenta dentro. Te dijiste que no era nada. La palabra «GOLDEN BOY» está haciendo muy difícil seguir diciéndotelo. Decide quién merece oírlo primero.",
+       },
++      absentBody: {
++        en: "Joey got word to you, and he sounds like a man who has not slept: 'I can't stop seeing it. Round two, Rocco's hand on my shoulder — \"stay and be seen\" — and at midnight, outside Aunt Tessie's Diner, the man in the grey federal suit paying his check inside. I told myself it was nothing.' With the words 'GOLDEN BOY' going round the table, it is hard to call it nothing. Decide who deserves to hear it first.",
++        es: "Joey te ha hecho llegar un recado, y suena a hombre que no ha dormido: «No puedo dejar de verlo. Segundo asalto, la mano de Rocco en mi hombro — \"quédate y que te vean\" — y a medianoche, frente al diner de la tía Tessie, el hombre del traje gris federal pagando su cuenta dentro. Me dije que no era nada». Con las palabras «GOLDEN BOY» dando vueltas por la mesa, cuesta decir que no era nada. Decide quién merece oírlo primero.",
++      },
+     },
+     {
+       id: "rocco-misdirect",
+@@ -1020,6 +1028,10 @@ const def: GameDefinition = {
+         en: "Time to show the pin in the gift: if this family has not named its rat by dawn, papa withdraws the Bello handshake and takes the docks 'for everyone's safety'. Say it gently. Watch who looks relieved at the idea of the hunt ending without a name.",
+         es: "Hora de enseñar el alfiler del regalo: si esta familia no ha nombrado a su rata antes del alba, papá retira el apretón de manos de los Bello y se queda los muelles «por la seguridad de todos». Dilo con suavidad. Observa a quién le alivia la idea de que la caza termine sin nombre.",
+       },
++      absentBody: {
++        en: "A second card from Franca Bello, less polite than the first: 'If your family has not named its rat by dawn, papa withdraws the Bello handshake and takes the docks \"for everyone's safety\".' Tell the table. Watch who looks relieved at the idea of the hunt ending without a name.",
++        es: "Una segunda tarjeta de Franca Bello, menos amable que la primera: «Si vuestra familia no ha nombrado a su rata antes del alba, papá retira el apretón de manos de los Bello y se queda los muelles \"por la seguridad de todos\"». Cuéntalo a la mesa. Observa a quién le alivia la idea de que la caza termine sin nombre.",
++      },
+     },
+   ],
+ 
+diff --git a/src/lib/engine/types.ts b/src/lib/engine/types.ts
+index d19690e..0d60607 100644
+--- a/src/lib/engine/types.ts
++++ b/src/lib/engine/types.ts
+@@ -114,6 +114,12 @@ export interface InfoDef {
+   characterId: string;
+   title: L10n;
+   body: L10n;
++  /**
++   * The same clue rewritten for someone else's hands, as a note or message
++   * from the owner. Used when nobody plays the owner (optional characters at
++   * smaller tables). Every critical clue of an optional character needs one.
++   */
++  absentBody?: L10n;
+   /** Delivered when this phase opens (plus any `requires` are satisfied). */
+   phaseId: string;
+   /**
+diff --git a/src/lib/game-service.ts b/src/lib/game-service.ts
+index f383f7a..9e90983 100644
+--- a/src/lib/game-service.ts
++++ b/src/lib/game-service.ts
+@@ -67,7 +67,11 @@ async function applyOutput(event: EventRow, output: EngineOutput): Promise<void>
+       const to = standInFor(def, draft.characterId, [...byCharacter.keys()], draft.refId ?? undefined);
+       participant = to ? byCharacter.get(to) : undefined;
+       if (!participant) continue;
+-      const framing = standInFraming(def, draft.characterId, leftMidGame.has(draft.characterId));
++      const left = leftMidGame.has(draft.characterId);
++      const framing = standInFraming(def, draft.characterId, left);
++      // A character who was never at the table speaks through a note written
++      // for the purpose; a guest who left mid-game keeps the confided framing.
++      const absentBody = left ? undefined : def.info.find((i) => i.id === draft.refId)?.absentBody;
+       await db.delivery.create({
+         data: {
+           eventId: event.id,
+@@ -76,7 +80,7 @@ async function applyOutput(event: EventRow, output: EngineOutput): Promise<void>
+           refId: draft.refId,
+           payload: {
+             title: payload.title,
+-            body: {
++            body: absentBody ?? {
+               en: `${framing.en}\n\n${payload.body.en}`,
+               es: `${framing.es}\n\n${payload.body.es}`,
+             },
+diff --git a/tests/stand-in.test.ts b/tests/stand-in.test.ts
+index d3a3cc4..79d121f 100644
+--- a/tests/stand-in.test.ts
++++ b/tests/stand-in.test.ts
+@@ -52,3 +52,13 @@ for (const def of [blackwoodManor, omerta, midnightCount]) {
+     assert.equal(standInFor(def, core[0], [core[0]]), null);
+   });
+ }
++
++for (const def of [blackwoodManor, omerta, midnightCount]) {
++  test(`${def.slug}: every critical clue of an optional character has a version for someone else's hands`, () => {
++    const optional = def.characters.filter((c) => !c.core).map((c) => c.id);
++    for (const info of def.info.filter((i) => i.critical && optional.includes(i.characterId))) {
++      assert.ok(info.absentBody?.en?.trim() && info.absentBody?.es?.trim(), `${info.id} has no absentBody`);
++      assert.notEqual(info.absentBody?.en, info.absentBody?.es);
++    }
++  });
++}
+-- 
+2.43.0
+
