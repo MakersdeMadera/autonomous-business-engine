@@ -67,3 +67,24 @@ Fixed after the review (16 Dec, app pull request 10):
 - The Spanish heading is "Tienes una invitación" and the group door asks "¿Quién eres?". Neither assumes the guest's gender.
 - The link preview picture comes in the event's language.
 - The bar at the bottom of the host dashboard is pinned only when the game can begin or has begun. Before that it sits at the end of the page.
+
+## Design review of the rumours, dress code and result messages (16 Dec)
+
+Reviewed in English and Spanish for all three games (app pull request 12).
+
+Changed after the review (app pull request 13):
+- The Spanish result message used singular verbs for two culprits. It now agrees ("Fueron", "Se salen").
+- Awards took one line each. Now one line per winner.
+
+Passed:
+- No rumour names a culprit or uses a fact that is not on the game's public page. A test guards this.
+- The new Spanish texts avoid "vosotros", so they read correctly in Spain and Latin America.
+- No message carries a private link. The dress code uses the safe group link.
+- Longest rumour is 194 characters, short enough to read at a glance.
+
+Not passed, still open:
+- The rumour buttons are labelled "Rumour 1, 2, 3". The host sees the text only inside WhatsApp, and the dashboard does not remember which ones were sent.
+- The result is text. A picture would be shared more.
+- The highest scorer is often the culprit, because escaping gives 100 points. The line "Top of the table" can then repeat the culprit's name.
+- Three more buttons sit above the guest list on the host dashboard. On a small phone the list starts lower.
+- Nobody outside the team has read the Spanish texts.
