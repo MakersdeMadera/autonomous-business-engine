@@ -20,7 +20,7 @@ WhatsApp Cloud API. App pull request 6. Off until six settings exist.
 - A guest taps "Get my clues on WhatsApp" and sends a ready-made message with their seat key.
 - Each new note: sealed prompt, Open button, then the text. Opening marks it read on the page too.
 - Important notes ask "Have you told them?" and the answer feeds the game's own "shared with the table" logic.
-- When the game proposes moving on, the host is asked once: move on, or five more minutes. Only the host's number can move the game on.
+- When the game proposes moving on, the host is asked: move on, or five more minutes. After "five more minutes" the host is asked once more when the time is up (app pull request 11). Only the host's number can move the game on.
 - Webhooks need a valid signature. A note opens only from the number connected to that seat. Numbers and message texts are not logged.
 
 Tested end to end against a stand-in for the API (6 players, arrival to accusation, 46 messages). **Not yet tested against the real WhatsApp API.**
@@ -44,7 +44,6 @@ From four Spanish provider pages that agree; Meta's own rate file could not be o
 
 ## Known gaps
 - Timed story beats fire only when someone opens a page or taps in WhatsApp. A scheduled heartbeat is needed for a table that lives in WhatsApp.
-- "Five more minutes" does not ask again.
 - Reminders days before the night need texts approved by Meta; none submitted yet.
 - App functions run in a US region while the database is in Ireland.
 - A game-created WhatsApp group was rejected: Meta requires the verified badge and allows 8 people at most (https://developers.facebook.com/documentation/business-messaging/whatsapp/groups/).
