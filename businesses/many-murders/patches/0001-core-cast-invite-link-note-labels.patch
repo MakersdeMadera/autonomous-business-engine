@@ -1,0 +1,324 @@
+From 0cf7b8c925758ba7c897a3e8dcf30106b6c3f78e Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 16 Dec 2026 02:56:03 +0000
+Subject: [PATCH] Cast core characters first, fix invite link server error,
+ translate note labels
+
+- Guests are offered optional characters only once every core character is
+  taken, one host-eligible core character is kept for the host, and the game
+  cannot begin while a core character is unplayed (the killer could be missing).
+- The WhatsApp invite link no longer reads window during server render.
+- Sealed note labels (note, letter, telegram...) are translated.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01SbWzpeTSvGXWPVu4DYNWed
+---
+ src/app/actions.ts                | 15 +++++++++++
+ src/app/host/[hostToken]/page.tsx | 11 ++++++--
+ src/app/j/[token]/page.tsx        |  9 +++++++
+ src/components/invite-share.tsx   |  4 +--
+ src/components/sealed-note.tsx    |  7 +++--
+ src/lib/casting.ts                | 39 +++++++++++++++++++++++++++
+ src/lib/i18n.ts                   |  4 +++
+ tests/casting.test.ts             | 44 +++++++++++++++++++++++++++++++
+ 8 files changed, 127 insertions(+), 6 deletions(-)
+ create mode 100644 src/lib/casting.ts
+ create mode 100644 tests/casting.test.ts
+
+diff --git a/src/app/actions.ts b/src/app/actions.ts
+index 78a618e..58928dc 100644
+--- a/src/app/actions.ts
++++ b/src/app/actions.ts
+@@ -4,6 +4,7 @@ import { randomBytes } from "crypto";
+ import { revalidatePath } from "next/cache";
+ import { cookies } from "next/headers";
+ import { redirect } from "next/navigation";
++import { choosableCharacters } from "@/lib/casting";
+ import { db } from "@/lib/db";
+ import { publish } from "@/lib/events";
+ import {
+@@ -166,6 +167,20 @@ export async function chooseCharacter(formData: FormData): Promise<void> {
+   if (!character) return;
+   // The host must stay solution-blind: block solution-bearing characters.
+   if (participant.role === "host" && !character.hostEligible) return;
++  // Core characters are cast first so the mystery stays solvable.
++  const others = event.participants.filter((p) => p.id !== participant.id);
++  const allowed = choosableCharacters(
++    def,
++    new Set(others.map((p) => p.characterId)),
++    {
++      isHost: participant.role === "host",
++      hostHasCharacter: others.some((p) => p.role === "host" && p.characterId),
++    },
++  );
++  if (!allowed.some((c) => c.id === characterId)) {
++    revalidatePath(`/j/${inviteToken}`);
++    return;
++  }
+ 
+   try {
+     // The DB unique constraint on (eventId, characterId) is the real lock —
+diff --git a/src/app/host/[hostToken]/page.tsx b/src/app/host/[hostToken]/page.tsx
+index 6ce5bad..b0871e7 100644
+--- a/src/app/host/[hostToken]/page.tsx
++++ b/src/app/host/[hostToken]/page.tsx
+@@ -4,6 +4,7 @@ import { addGuest, begin, removeGuest } from "@/app/actions";
+ import { InviteAllShare } from "@/components/invite-all-share";
+ import { InviteShare } from "@/components/invite-share";
+ import { LiveRefresher } from "@/components/live-refresher";
++import { missingCore } from "@/lib/casting";
+ import { db } from "@/lib/db";
+ import { loadDefinition } from "@/lib/game-service";
+ import { normalizeLocale, pick, t } from "@/lib/i18n";
+@@ -36,10 +37,12 @@ export default async function HostDashboard({
+   const seatsFilled = accepted.length + waiting.length;
+   const seatsTarget = Math.max(event.expectedPlayers, seatsFilled);
+   const seatsLeft = seatsTarget - seatsFilled;
++  const coreMissing = missingCore(def, takenIds).length;
+   const canBegin =
+     event.status !== "live" &&
+     accepted.length >= def.minPlayers &&
+-    withCharacter.length === accepted.length;
++    withCharacter.length === accepted.length &&
++    coreMissing === 0;
+ 
+   const when = new Intl.DateTimeFormat(locale === "es" ? "es" : "en-GB", {
+     weekday: "long",
+@@ -210,7 +213,11 @@ export default async function HostDashboard({
+           <form action={begin}>
+             <input type="hidden" name="hostToken" value={hostToken} />
+             <button className="btn btn-primary w-full" disabled={!canBegin}>
+-              {canBegin ? dict.event.begin : dict.event.beginLocked}
++              {canBegin
++                ? dict.event.begin
++                : withCharacter.length === accepted.length && coreMissing > 0
++                  ? dict.event.beginLockedCore.replace("{n}", String(coreMissing))
++                  : dict.event.beginLocked}
+             </button>
+           </form>
+         )}
+diff --git a/src/app/j/[token]/page.tsx b/src/app/j/[token]/page.tsx
+index 99dc07c..047e9ba 100644
+--- a/src/app/j/[token]/page.tsx
++++ b/src/app/j/[token]/page.tsx
+@@ -2,6 +2,7 @@ import Link from "next/link";
+ import { notFound } from "next/navigation";
+ import { chooseCharacter, respondToInvite, setContribution } from "@/app/actions";
+ import { LiveRefresher } from "@/components/live-refresher";
++import { choosableCharacters } from "@/lib/casting";
+ import { db } from "@/lib/db";
+ import { loadDefinition } from "@/lib/game-service";
+ import { normalizeLocale, pick, t } from "@/lib/i18n";
+@@ -109,6 +110,12 @@ export default async function JoinFlow({
+       event.participants.filter((p) => p.characterId).map((p) => p.characterId),
+     );
+     const isHost = participant.role === "host";
++    const hostHasCharacter = event.participants.some(
++      (p) => p.role === "host" && p.characterId,
++    );
++    const choosable = new Set(
++      choosableCharacters(def, takenIds, { isHost, hostHasCharacter }).map((c) => c.id),
++    );
+     return (
+       <main className="flex flex-col gap-6 py-4">
+         <LiveRefresher eventId={event.id} pollMs={15000} />
+@@ -119,6 +126,8 @@ export default async function JoinFlow({
+         <ul className="flex flex-col gap-4">
+           {def.characters
+             .filter((c) => (isHost ? c.hostEligible : true))
++            // Core characters are cast first: see lib/casting.
++            .filter((c) => choosable.has(c.id) || takenIds.has(c.id))
+             .map((character) => {
+               const taken = takenIds.has(character.id);
+               return (
+diff --git a/src/components/invite-share.tsx b/src/components/invite-share.tsx
+index 906d49c..4952fc5 100644
+--- a/src/components/invite-share.tsx
++++ b/src/components/invite-share.tsx
+@@ -25,11 +25,11 @@ export function InviteShare({
+   return (
+     <div className="flex items-center gap-2">
+       <a
+-        href={`https://wa.me/?text=${text()}`}
++        href="https://wa.me/"
+         target="_blank"
+         rel="noopener noreferrer"
+         onClick={(e) => {
+-          // href computed lazily so SSR doesn't need the origin
++          // The real link is built on tap: the server render has no origin.
+           e.currentTarget.href = `https://wa.me/?text=${text()}`;
+         }}
+         className="btn btn-ghost min-h-9 flex-1 px-3 text-xs"
+diff --git a/src/components/sealed-note.tsx b/src/components/sealed-note.tsx
+index 9cb0a7d..7ad9d21 100644
+--- a/src/components/sealed-note.tsx
++++ b/src/components/sealed-note.tsx
+@@ -32,6 +32,7 @@ export function SealedNote({
+   initiallyOpen: boolean;
+   labels: {
+     openSealed: string;
++    artifacts: Record<string, string>;
+     putAwayPhone: string;
+     confirmShared: string;
+     conceal: string;
+@@ -46,6 +47,8 @@ export function SealedNote({
+ 
+   if (dismissed) return null;
+ 
++  const artifactLabel = labels.artifacts[artifact ?? "note"] ?? labels.artifacts.note;
++
+   const dispositionLabel =
+     disposition === "conceal"
+       ? labels.conceal
+@@ -75,7 +78,7 @@ export function SealedNote({
+         </span>
+         <span className="min-w-0">
+           <span className="typewriter block text-[11px] uppercase tracking-widest text-parchment-faint">
+-            {artifact ?? "note"} · {labels.openSealed}
++            {artifactLabel} · {labels.openSealed}
+           </span>
+           <span className="display block truncate text-lg text-parchment-ink">{title}</span>
+         </span>
+@@ -86,7 +89,7 @@ export function SealedNote({
+   return (
+     <article className="artifact unfold p-5">
+       <p className="typewriter text-[11px] uppercase tracking-widest text-parchment-faint">
+-        {artifact ?? "note"}
++        {artifactLabel}
+       </p>
+       <h3 className="display mt-1 text-xl text-parchment-ink">{title}</h3>
+       <p className="typewriter mt-3 whitespace-pre-line text-[15px] text-parchment-ink">
+diff --git a/src/lib/casting.ts b/src/lib/casting.ts
+new file mode 100644
+index 0000000..2c8102c
+--- /dev/null
++++ b/src/lib/casting.ts
+@@ -0,0 +1,39 @@
++import type { CharacterDef, GameDefinition } from "@/lib/engine/types";
++
++/**
++ * Casting rules. A mystery is only solvable when every core character is at
++ * the table, so core characters are cast before optional ones, and one
++ * host-eligible core character is held back for the host until they choose.
++ */
++
++/** Core characters nobody has taken yet. */
++export function missingCore(
++  def: Pick<GameDefinition, "characters">,
++  takenIds: ReadonlySet<string | null>,
++): CharacterDef[] {
++  return def.characters.filter((c) => c.core && !takenIds.has(c.id));
++}
++
++/** Characters this participant may choose right now. */
++export function choosableCharacters(
++  def: Pick<GameDefinition, "characters">,
++  takenIds: ReadonlySet<string | null>,
++  who: { isHost: boolean; hostHasCharacter: boolean },
++): CharacterDef[] {
++  const free = def.characters.filter((c) => !takenIds.has(c.id));
++  const freeCore = free.filter((c) => c.core);
++  const freeOptional = free.filter((c) => !c.core);
++
++  if (who.isHost) {
++    const core = freeCore.filter((c) => c.hostEligible);
++    return core.length > 0 ? core : freeOptional.filter((c) => c.hostEligible);
++  }
++
++  let core = freeCore;
++  if (!who.hostHasCharacter) {
++    const forHost = freeCore.filter((c) => c.hostEligible);
++    // Keep the last seat the host is allowed to take free for the host.
++    if (forHost.length === 1) core = freeCore.filter((c) => c.id !== forHost[0].id);
++  }
++  return core.length > 0 ? core : freeOptional;
++}
+diff --git a/src/lib/i18n.ts b/src/lib/i18n.ts
+index 76c8d09..172269e 100644
+--- a/src/lib/i18n.ts
++++ b/src/lib/i18n.ts
+@@ -79,6 +79,7 @@ const dictionaries = {
+       prep: "Party plan",
+       begin: "Begin experience",
+       beginLocked: "Everyone needs a character first",
++      beginLockedCore: "{n} main characters still need a player",
+       notReady: "not ready",
+       remove: "Remove",
+       removeConfirm: "Remove this guest and hand their essential clues to others?",
+@@ -122,6 +123,7 @@ const dictionaries = {
+       act: "Act",
+       newForYou: "New for you",
+       openSealed: "Break the seal",
++      artifacts: { letter: "letter", telegram: "telegram", note: "note", photograph: "photograph", document: "document", object: "object" },
+       putAwayPhone: "Got it — back to the room",
+       confirmShared: "I've told the table",
+       conceal: "Keep concealed",
+@@ -233,6 +235,7 @@ const dictionaries = {
+       prep: "Plan de fiesta",
+       begin: "Comenzar la experiencia",
+       beginLocked: "Todos necesitan un personaje primero",
++      beginLockedCore: "Faltan {n} personajes principales por repartir",
+       notReady: "sin confirmar",
+       remove: "Quitar",
+       removeConfirm: "¿Quitar a este invitado y repartir sus pistas esenciales?",
+@@ -276,6 +279,7 @@ const dictionaries = {
+       act: "Acto",
+       newForYou: "Nuevo para ti",
+       openSealed: "Rompe el sello",
++      artifacts: { letter: "carta", telegram: "telegrama", note: "nota", photograph: "fotografía", document: "documento", object: "objeto" },
+       putAwayPhone: "Entendido — vuelvo a la sala",
+       confirmShared: "Ya lo he contado",
+       conceal: "Mantener oculto",
+diff --git a/tests/casting.test.ts b/tests/casting.test.ts
+new file mode 100644
+index 0000000..768882b
+--- /dev/null
++++ b/tests/casting.test.ts
+@@ -0,0 +1,44 @@
++import { test } from "node:test";
++import assert from "node:assert/strict";
++import { choosableCharacters, missingCore } from "../src/lib/casting";
++import blackwoodManor from "../src/content/blackwood-manor";
++import omerta from "../src/content/omerta";
++import midnightCount from "../src/content/midnight-count";
++
++const games = { blackwoodManor, omerta, midnightCount };
++
++for (const [name, def] of Object.entries(games)) {
++  test(`${name}: optional characters are not offered while core ones are free`, () => {
++    const offered = choosableCharacters(def, new Set(), { isHost: false, hostHasCharacter: true });
++    assert.ok(offered.length > 0);
++    assert.ok(offered.every((c) => c.core));
++  });
++
++  test(`${name}: the host is never offered a character they may not play`, () => {
++    const offered = choosableCharacters(def, new Set(), { isHost: true, hostHasCharacter: false });
++    assert.ok(offered.length > 0);
++    assert.ok(offered.every((c) => c.hostEligible && c.core));
++  });
++
++  // Every order in which guests and host can pick must end with all core
++  // characters played. Guests pick greedily in each possible position.
++  test(`${name}: any picking order fills every core character`, () => {
++    const coreCount = def.characters.filter((c) => c.core).length;
++    for (let players = coreCount; players <= def.characters.length; players++) {
++      for (let hostTurn = 0; hostTurn < players; hostTurn++) {
++        for (const pickLast of [false, true]) {
++          const taken = new Set<string>();
++          let hostHasCharacter = false;
++          for (let turn = 0; turn < players; turn++) {
++            const isHost = turn === hostTurn;
++            const offered = choosableCharacters(def, taken, { isHost, hostHasCharacter });
++            assert.ok(offered.length > 0, `nobody to pick at turn ${turn}`);
++            taken.add((pickLast ? offered[offered.length - 1] : offered[0]).id);
++            if (isHost) hostHasCharacter = true;
++          }
++          assert.deepEqual(missingCore(def, taken), [], `players=${players} hostTurn=${hostTurn}`);
++        }
++      }
++    }
++  });
++}
+-- 
+2.43.0
+

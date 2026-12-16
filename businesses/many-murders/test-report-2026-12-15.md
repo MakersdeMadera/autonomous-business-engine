@@ -58,3 +58,6 @@ Tables created in the engine's Supabase project in a separate schema `many_murde
 
 ## Next
 Tasks 27 to 33 on the task board.
+
+## Fixes written (16 Dec, 03:00 UTC)
+Problems 9, 4 and 5 are fixed and tested on a local copy of the app. The change waits in `patches/` until agents can write to the app's repository. Problems 1, 2, 3, 6, 7 and 8 are still open.
