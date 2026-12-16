@@ -83,8 +83,10 @@ Passed:
 - Longest rumour is 194 characters, short enough to read at a glance.
 
 Not passed, still open:
-- The rumour buttons are labelled "Rumour 1, 2, 3". The host sees the text only inside WhatsApp, and the dashboard does not remember which ones were sent.
-- The result is text. A picture would be shared more.
-- The highest scorer is often the culprit, because escaping gives 100 points. The line "Top of the table" can then repeat the culprit's name.
-- Three more buttons sit above the guest list on the host dashboard. On a small phone the list starts lower.
+- The dashboard does not remember which rumours were sent.
+- The result is text. A picture would be shared more (board task 45).
 - Nobody outside the team has read the Spanish texts.
+
+Fixed after the review (16 Dec, app pull request 14):
+- The host dashboard shows each rumour's text and the dress code text in a folded section, each with its own send button, so the guest list is no longer pushed down.
+- The result message names the best detective among the innocent players, so it no longer repeats the culprit. When nobody guessed right it says so.
