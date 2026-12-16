@@ -65,3 +65,5 @@ Problems 9, 4 and 5 are fixed and tested on a local copy of the app. The change 
 Update 04:00 UTC: problems 1 and 2 are also fixed and tested (patch 0002), and problem 3 turned out to be handled already in the part that matters (the killer stays on the accusation list). Still open: 6, 7, 8, and a read of the 7 passed-on clues listed in `patches/README.md`.
 
 Update 06:00 UTC: problems 6 and 8 fixed (patch 0004), problem 7 closed as intended behaviour, lint clean. All 9 problems now have a tested fix or a decision; all four patches wait for write access to the app's repository.
+
+Update 16 Dec, 06:30 UTC: the owner gave write access to the app's repository and allowed agents to merge there. All fixes were merged as [pull request 1](https://github.com/MakersdeMadera/social-game-platform/pull/1) and the `patches/` folder was removed from this repository. Still owed: run the seed script against the database the app will use, a native read of the new Spanish clue texts, the designer's review, and a browser test of a guest leaving mid-game.

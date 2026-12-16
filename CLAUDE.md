@@ -56,6 +56,8 @@ Owner's rule (15 Dec 2026): the last line of every message to the owner is eithe
 ## Merging (owner's standing rule, 15 Dec 2026)
 Agents may merge their own pull requests in this repository once checks pass and, for anything customer-facing, the tester and designer have passed it. This never covers spending.
 
+Extended by the owner on 16 Dec 2026 to the Many Murders app repository, `MakersdeMadera/social-game-platform` (default branch `master`): agents merge their own tested changes there too. It covers no other repository.
+
 ## Where things live
 - Task board and product data: Supabase project "Tender Alerts" (ref `densopyucoludfozynxn`, region eu-west-1). Never touch the owner's other Supabase projects.
 - Outbound web access from cloud sessions is limited to allowed hosts. `api.ted.europa.eu` is allowed. Node needs `NODE_USE_ENV_PROXY=1`.
