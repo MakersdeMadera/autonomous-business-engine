@@ -48,3 +48,21 @@ From four Spanish provider pages that agree; Meta's own rate file could not be o
 - Reminders days before the night need texts approved by Meta; none submitted yet.
 - App functions run in a US region while the database is in Ireland.
 - A game-created WhatsApp group was rejected: Meta requires the verified badge and allows 8 people at most (https://developers.facebook.com/documentation/business-messaging/whatsapp/groups/).
+
+## Design review, 16 Dec 2026 (designer)
+Looked at on phone size in Spanish and English: host dashboard, group link page, invitation, "you're in" page with the connect card, host controls during play, and every message text.
+
+Changed (app pull request 9):
+- The group invitation was below the guest list, so a host was led to add and invite guests one by one. It now comes first.
+- Per-guest buttons wrapped onto two lines. Shortened.
+- "Send tonight's reminder" was offered weeks before the evening. Now only from a day and a half before.
+
+Passed: group link page (clear question, one action), connect card (says what happens and why), sealed-note wording, button labels within WhatsApp's 20 characters.
+
+Not passed, still open:
+- Spanish group messages use "vosotros" (tocad, decid, elegid). Right for Spain, wrong for Latin America. Needs a decision on the Spanish market before selling outside Spain.
+- "Estás invitado" is masculine. Prefer a neutral form ("Tienes una invitación").
+- The link preview picture is in English only.
+- The fixed bar at the bottom of the host dashboard covers part of the guest list on small phones while scrolling.
+- Nobody outside the team has read the Spanish texts. A native reader must do so before real customers.
+- The whole flow has only been seen in a test browser, never on a real phone with real WhatsApp.
