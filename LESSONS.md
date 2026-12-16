@@ -48,3 +48,11 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 - For software ideas, always search for web apps as well as app-store apps, and run at least one search limited to the last 12 months. See `agents/scout.md`, point 7.
 - The tester's challenge is not optional and comes before any word such as "passed" or "promising" reaches the owner. See `agents/coordinator.md`.
 
+
+## 16 Dec 2026: the scout named the main rival but did not read what it does
+
+**What happened.** The scout's Velping search named hacesfalta.org as the strongest rival in Spain, from a news article about its new app, and wrote that nothing in Spain lets volunteers rate NGOs. The tester found hacesfalta's own guide: volunteers who took part already rate NGOs from 1 to 5 there. Nothing had been built or told to the owner; the cost was one wrong claim in a file for an hour.
+
+**Why it happened.** The rival was judged from a press article. Its own site and help pages were never opened, so a feature the press did not mention was reported as missing from the whole country.
+
+**Rule.** For the strongest rival in the launch market, open the rival's own site, help or guide pages and list its features before writing that any feature "does not exist". A news article about a rival is a lead, never a feature list. See `agents/scout.md`, "Competitor gate", point 5.
