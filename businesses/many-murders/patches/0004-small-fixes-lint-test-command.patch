@@ -1,0 +1,178 @@
+From 49a8f4bc8bf4511b44fe9d0c43fefcb061d176d3 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Wed, 16 Dec 2026 05:54:52 +0000
+Subject: [PATCH] Small fixes, clean lint, and a test command
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+- Host list says 'no character yet' instead of 'not ready' / 'sin confirmar'.
+- Remove the disabled 'Keep your case history · soon' button from results.
+- Rename the server helper useAction so the hooks lint rule passes; read the
+  reduced-motion preference without setting state inside an effect.
+- npm test runs the unit tests.
+
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01SbWzpeTSvGXWPVu4DYNWed
+---
+ package.json                       |  3 ++-
+ src/app/actions.ts                 |  4 ++--
+ src/app/p/[token]/page.tsx         |  6 ------
+ src/components/reveal-sequence.tsx | 29 ++++++++++++++++++-----------
+ src/lib/game-service.ts            |  2 +-
+ src/lib/i18n.ts                    |  4 ++--
+ 6 files changed, 25 insertions(+), 23 deletions(-)
+
+diff --git a/package.json b/package.json
+index b035f49..ab8a79f 100644
+--- a/package.json
++++ b/package.json
+@@ -10,7 +10,8 @@
+     "db:migrate": "prisma migrate dev",
+     "db:seed": "tsx --env-file=.env prisma/seed.ts",
+     "db:push": "prisma db push",
+-    "postinstall": "prisma generate"
++    "postinstall": "prisma generate",
++    "test": "tsx --test tests/*.test.ts"
+   },
+   "dependencies": {
+     "@prisma/client": "^6.19.3",
+diff --git a/src/app/actions.ts b/src/app/actions.ts
+index 58928dc..6cb814f 100644
+--- a/src/app/actions.ts
++++ b/src/app/actions.ts
+@@ -15,7 +15,7 @@ import {
+   loadEvent,
+   removeParticipant,
+   submitAccusation,
+-  useAction,
++  performPlayerAction,
+ } from "@/lib/game-service";
+ import { normalizeLocale } from "@/lib/i18n";
+ 
+@@ -256,7 +256,7 @@ export async function performActionAction(formData: FormData): Promise<void> {
+   const target = String(formData.get("target") ?? "") || null;
+   const participant = await db.participant.findUnique({ where: { inviteToken } });
+   if (!participant) return;
+-  await useAction(participant.eventId, participant.id, actionId, target);
++  await performPlayerAction(participant.eventId, participant.id, actionId, target);
+   revalidatePath(`/p/${inviteToken}`);
+ }
+ 
+diff --git a/src/app/p/[token]/page.tsx b/src/app/p/[token]/page.tsx
+index 57ae638..64a3b8b 100644
+--- a/src/app/p/[token]/page.tsx
++++ b/src/app/p/[token]/page.tsx
+@@ -56,9 +56,6 @@ export default async function PlayerSurface({
+   const state = event.engineState as unknown as EngineState;
+   const phase = getPhase(def, state.currentPhaseId);
+ 
+-  const isLiveish =
+-    event.status === "live" || event.status === "accusations" || event.status === "revealed";
+-
+   // ------------------------------------------------------------ pre-game
+   if (event.status !== "live" && event.status !== "accusations" && event.status !== "revealed" && event.status !== "completed") {
+     return (
+@@ -193,9 +190,6 @@ export default async function PlayerSurface({
+               />
+             </div>
+           )}
+-          <button className="btn btn-quiet mt-2 w-full text-xs" disabled>
+-            {dict.play.claimHistory} · soon
+-          </button>
+         </section>
+       </main>
+     );
+diff --git a/src/components/reveal-sequence.tsx b/src/components/reveal-sequence.tsx
+index da3cde1..b2124fb 100644
+--- a/src/components/reveal-sequence.tsx
++++ b/src/components/reveal-sequence.tsx
+@@ -1,32 +1,39 @@
+ "use client";
+ 
+-import { useEffect, useState } from "react";
++import { useEffect, useState, useSyncExternalStore } from "react";
++
++const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
++function subscribeReducedMotion(onChange: () => void): () => void {
++  const mq = window.matchMedia(REDUCED_MOTION);
++  mq.addEventListener("change", onChange);
++  return () => mq.removeEventListener("change", onChange);
++}
+ 
+ /**
+  * The cinematic reveal: paragraphs surface one by one out of the dark,
+  * paced for reading aloud around one phone or a speaker.
+  */
+ export function RevealSequence({ title, paragraphs }: { title: string; paragraphs: string[] }) {
+-  const [visible, setVisible] = useState(0);
+-  const [reduced, setReduced] = useState(false);
++  const [shown, setShown] = useState(0);
++  // People who ask their device for less motion get the whole text at once.
++  const reduced = useSyncExternalStore(
++    subscribeReducedMotion,
++    () => window.matchMedia(REDUCED_MOTION).matches,
++    () => false,
++  );
++  const visible = reduced ? paragraphs.length : shown;
+ 
+   useEffect(() => {
+-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+-    if (mq.matches) {
+-      setReduced(true);
+-      setVisible(paragraphs.length);
+-      return;
+-    }
+     if (visible >= paragraphs.length) return;
+     const delay = visible === 0 ? 1400 : 2600 + Math.min(paragraphs[visible - 1]?.length ?? 0, 400) * 14;
+-    const timer = setTimeout(() => setVisible((v) => v + 1), delay);
++    const timer = setTimeout(() => setShown((v) => v + 1), delay);
+     return () => clearTimeout(timer);
+   }, [visible, paragraphs]);
+ 
+   return (
+     <section
+       className="flex min-h-[70dvh] flex-col justify-center gap-6 py-8"
+-      onClick={() => visible < paragraphs.length && setVisible((v) => v + 1)}
++      onClick={() => visible < paragraphs.length && setShown((v) => v + 1)}
+     >
+       <h1
+         className="display text-center text-3xl text-brass-bright"
+diff --git a/src/lib/game-service.ts b/src/lib/game-service.ts
+index 9e90983..4456d6c 100644
+--- a/src/lib/game-service.ts
++++ b/src/lib/game-service.ts
+@@ -191,7 +191,7 @@ export async function confirmShared(eventId: string, deliveryId: string): Promis
+   await applyOutput(event, output);
+ }
+ 
+-export async function useAction(
++export async function performPlayerAction(
+   eventId: string,
+   participantId: string,
+   actionId: string,
+diff --git a/src/lib/i18n.ts b/src/lib/i18n.ts
+index 172269e..adc7615 100644
+--- a/src/lib/i18n.ts
++++ b/src/lib/i18n.ts
+@@ -80,7 +80,7 @@ const dictionaries = {
+       begin: "Begin experience",
+       beginLocked: "Everyone needs a character first",
+       beginLockedCore: "{n} main characters still need a player",
+-      notReady: "not ready",
++      notReady: "no character yet",
+       remove: "Remove",
+       removeConfirm: "Remove this guest and hand their essential clues to others?",
+       youAreHost: "You're hosting — and playing. The platform keeps the solution from you.",
+@@ -236,7 +236,7 @@ const dictionaries = {
+       begin: "Comenzar la experiencia",
+       beginLocked: "Todos necesitan un personaje primero",
+       beginLockedCore: "Faltan {n} personajes principales por repartir",
+-      notReady: "sin confirmar",
++      notReady: "aún sin personaje",
+       remove: "Quitar",
+       removeConfirm: "¿Quitar a este invitado y repartir sus pistas esenciales?",
+       youAreHost: "Eres anfitrión — y jugador. La plataforma te oculta la solución.",
+-- 
+2.43.0
+

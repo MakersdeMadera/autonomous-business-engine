@@ -63,3 +63,5 @@ Tasks 27 to 33 on the task board.
 Problems 9, 4 and 5 are fixed and tested on a local copy of the app. The change waits in `patches/` until agents can write to the app's repository. Problems 1, 2, 3, 6, 7 and 8 are still open.
 
 Update 04:00 UTC: problems 1 and 2 are also fixed and tested (patch 0002), and problem 3 turned out to be handled already in the part that matters (the killer stays on the accusation list). Still open: 6, 7, 8, and a read of the 7 passed-on clues listed in `patches/README.md`.
+
+Update 06:00 UTC: problems 6 and 8 fixed (patch 0004), problem 7 closed as intended behaviour, lint clean. All 9 problems now have a tested fix or a decision; all four patches wait for write access to the app's repository.
