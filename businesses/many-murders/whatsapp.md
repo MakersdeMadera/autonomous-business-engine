@@ -84,8 +84,10 @@ Passed:
 
 Not passed, still open:
 - The dashboard does not remember which rumours were sent.
-- The result is text. A picture would be shared more (board task 45).
 - Nobody outside the team has read the Spanish texts.
+
+Fixed after the review (16 Dec, app pull request 15):
+- The result message ends with a link whose preview in WhatsApp is a result picture: who did it, how many saw it coming, the best detective. The link needs the group key and works only once the game is over. Not yet seen in real WhatsApp on a phone.
 
 Fixed after the review (16 Dec, app pull request 14):
 - The host dashboard shows each rumour's text and the dress code text in a folded section, each with its own send button, so the guest list is no longer pushed down.
