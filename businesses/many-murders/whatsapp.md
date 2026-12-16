@@ -61,8 +61,10 @@ Passed: group link page (clear question, one action), connect card (says what ha
 
 Not passed, still open:
 - Spanish group messages use "vosotros" (tocad, decid, elegid). Right for Spain, wrong for Latin America. Needs a decision on the Spanish market before selling outside Spain.
-- "Estás invitado" is masculine. Prefer a neutral form ("Tienes una invitación").
-- The link preview picture is in English only.
-- The fixed bar at the bottom of the host dashboard covers part of the guest list on small phones while scrolling.
 - Nobody outside the team has read the Spanish texts. A native reader must do so before real customers.
 - The whole flow has only been seen in a test browser, never on a real phone with real WhatsApp.
+
+Fixed after the review (16 Dec, app pull request 10):
+- The Spanish heading is "Tienes una invitación" and the group door asks "¿Quién eres?". Neither assumes the guest's gender.
+- The link preview picture comes in the event's language.
+- The bar at the bottom of the host dashboard is pinned only when the game can begin or has begun. Before that it sits at the end of the page.
