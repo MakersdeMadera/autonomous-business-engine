@@ -33,10 +33,17 @@ Problems found:
 7. **The name a guest types replaces the name the host entered** for them, without telling the host.
 8. **A disabled "Guarda tu historial de casos · soon" button** on the results screen: an unfinished feature shown to players, with an English word.
 
-Still not tested in the browser: English, 7 and 8 players and the optional characters (including whether a game can start when nobody picked the culprit), Omerta and The Midnight Count, the party page, the calendar file, and the designer's full review.
+## Second browser play-through (added 16 Dec, 01:00 UTC)
+Same game in English, 6 players, but this time two guests chose the optional characters (Father Finch and Miss Poppy), so two core characters, including the killer Dr Helena, were left unplayed.
+
+What worked: the whole night completes in English too, no page errors, no sideways scrolling. The host dashboard server error (problem 4) appeared again.
+
+9. **The game can start without the killer, and then nobody can win. This is the most serious problem found so far.** The app lets guests pick optional characters while core characters are still free, and the host can press "Begin experience" as soon as everyone has any character. In the test the killer was not at the table, the accusation screen listed only the characters being played, so the right answer could not be chosen, and the results said "0/6 of you named the killer". A paying group would get an unsolvable mystery. Fix: offer optional characters only once all core characters are taken (or have the app assign characters), and refuse to start while a core character is free.
+
+Still not tested in the browser: 7 and 8 players, Omerta and The Midnight Count, the party page, the calendar file, and the designer's full review.
 
 ## Database
 Tables created in the engine's Supabase project in a separate schema `many_murders` (not reachable through the public API). No game data loaded yet: the seed script needs a direct database connection, which the cloud session does not have.
 
 ## Next
-Tasks 27 to 32 on the task board.
+Tasks 27 to 33 on the task board.
