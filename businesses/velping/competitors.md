@@ -88,3 +88,13 @@ No live product found where volunteering builds a lasting town or world. Checked
 - Whether Civiclub still runs.
 - Pricing pages of company volunteering platforms.
 - Local search once a launch city is chosen.
+
+## Does hacesfalta's owner sell to companies? (scout, 16 Dec 2026, after the owner asked)
+
+Yes. Fundación Hazloposible, which runs hacesfalta.org, also runs company volunteering programmes for a fee. Three pages were read; the two news articles were read partly word for word and partly from a summary of the page, so the quotes marked (summary) need checking before they are repeated outside this file.
+
+- [Article of 17 Jan 2025](https://www.corresponsables.com/actualidad/fundacion-hazloposible-dia-alianza-primer-programa-voluntariado-corporativo/): Hazloposible runs the supermarket chain Dia's first company volunteering programme. Subtitle, word for word: "La gestión del programa va acompañada del desarrollo de una herramienta digital que permite una gestión 360º del voluntariado corporativo". No price. The article does not say the tool reports hours to the company.
+- [Article on its 2023 figures](https://www.corresponsables.com/actualidad/las-cifras-que-definen-sostenibilidad-fundacion-hazloposible-2023/) (March 2024): "hemos gestionado más de 50 empresas con nuestros servicios de Oficina Técnica de Voluntariado Corporativo" and "más de 4 mil actividades de voluntariado, que ocuparon más de 45 mil horas" (both summary). For hacesfalta: "Más de 16.000 ONG registradas" (summary; the December 2026 article says more than 10,000, so the two figures disagree and neither is confirmed).
+- [Course leaflet, about 2015](https://hazrevista.org/wp-content/uploads/voluntariado-corporativo-Hazloposible.pdf): "Trabajamos con más de 22 empresas sumando más de 250.000 empleados." A two-day course for company volunteering managers cost 500 euros.
+
+What it means for Velping: in Spain one organisation already holds the volunteers, the NGOs, the ratings and paying company clients, and it has a digital tool for company volunteering. Velping's revenue 2 (company data) would be sold to buyers who may already be its clients. What was not found there: any ranking of companies against each other, and any data built from volunteers naming their employer. Its prices are not public.
