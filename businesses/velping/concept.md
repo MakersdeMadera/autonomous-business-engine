@@ -76,3 +76,16 @@ Open: the window size and minimum count.
 - A full competitor search (only three searches so far, see `first-look.md`).
 - Any check of prices or demand for revenue streams 2 and 3.
 - A review of the owner's earlier work on the idea; the agents have only seen the database structure. The "gap" column is based on a structure-only look on 15 Dec and may miss things the owner already designed.
+
+## City mechanic, as the owner defined it (21 Dec 2026)
+This replaces any earlier description of the city as something that grows from logged hours.
+- **Currency.** Every 15 minutes of confirmed volunteering gives the volunteer one city token. The name is open; working name "Lumen" (reads the same in Spanish, English and Portuguese).
+- **No hour logging.** Tokens arrive from the volunteer work itself. Opening the map shows the credit available to spend.
+- **Restoring.** Every building starts dilapidated. One token lights one light, and each light restores that part of the building so it looks new. When a building is fully lit, the volunteer may pick the next building to restore.
+- **Flourishing.** A fully lit building never fades and keeps flourishing over time: more visitors, gatherings on its rooftop or in its garden (depending on the building), more flowers and plants.
+- **Loss.** A building that is not fully lit slowly loses light, about a couple of lights a month. This is the engine that keeps people volunteering.
+- **Meaning.** Volunteering brings life back to the city; the impact lasts long after the work is finished; if people stop volunteering, the world suffers loss.
+- **Languages.** Interface in Spanish, English and Portuguese.
+- **Order of work.** The city is built before any advertising or launch. The owner is comparing two prototype cities made from one prompt before the build is planned.
+
+Open points for the build plan: the currency name; how volunteer time is confirmed without work for the NGO (the token supply depends on it); whether lights can be lost from a building the volunteer has not chosen yet.
