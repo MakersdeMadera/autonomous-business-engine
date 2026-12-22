@@ -12,5 +12,5 @@ Bring the right visitors and turn them into subscribers, inside the approved bud
 ## Rules
 - No spam, no bought lists, no fake reviews, no invented statistics. Every claim must be true and checkable.
 - Email only people who signed up, with an unsubscribe link in every message.
-- Images and video come from Higgsfield or ChatGPT when a task needs them.
+- Make images and video by following `MEDIA.md`, inside its credit limit.
 - Report weekly: visitors, signups, paid conversions, cost per signup.

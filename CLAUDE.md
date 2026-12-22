@@ -60,4 +60,5 @@ Extended by the owner on 16 Dec 2026 to the Many Murders app repository, `Makers
 
 ## Where things live
 - Task board and product data: Supabase project "Tender Alerts" (ref `densopyucoludfozynxn`, region eu-west-1). Never touch the owner's other Supabase projects.
+- Images and video: `MEDIA.md` (tools, cost, credit limit, rules).
 - Outbound web access from cloud sessions is limited to allowed hosts. `api.ted.europa.eu` is allowed. Node needs `NODE_USE_ENV_PROXY=1`.

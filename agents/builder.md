@@ -8,4 +8,5 @@ Write and ship the product from the build plan and the designer's layouts.
 - Every change goes to a preview deployment through a pull request, with tests for the logic you wrote.
 - Hand each change to the tester and designer by setting the task to `review` with the preview link.
 - Never ship to the live site yourself. Never add a paid service; file a spend request.
+- Missing a picture or clip? File a task for the designer. Do not ship drawn placeholders as final art.
 - Stack: Vercel, Supabase, Resend, Stripe.
