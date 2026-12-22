@@ -2,7 +2,7 @@
 
 - Owner's copy, with every sample, photograph and logo file: https://claude.ai/artifact/8JCKRiV7zhEqdzBm2GwqHF (private to the owner)
 - Built 22 Dec 2026 from the logo pack the owner supplied. The owner saw it the same day and said "thats great".
-- The live site has not been changed to match yet. Shop, host and briefing pages keep the old purple style until the owner says yes.
+- The live app uses this system on every page since 22 Dec 2026 (social-game-platform PR 27).
 - `tokens.json` holds the values, `tokens.css` the same values as CSS variables, and `components.css` the parts (classes starting `mm-`). Load `tokens.css` first. All fonts are free, under the SIL Open Font Licence. Set `data-theme` on the page: `house`, `day`, `blackwood`, `omerta` or `midnight`.
 
 Everything between the lines is the brand book as it stands in the owner's copy.
