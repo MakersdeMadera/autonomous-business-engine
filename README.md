@@ -7,6 +7,7 @@ A team of cloud agents that finds a digital business idea, builds it, and runs i
 - `config/models.yaml`: which model each agent uses. Edited by the coordinator.
 - `MEDIA.md`: how agents make images and video, what it costs, and the limits.
 - `db/schema.sql`: the shared task board.
+- `businesses/<name>/design-system/`: the look and voice of each business.
 - `businesses/`: one folder per business, with its plan, settings and code.
 
 First business: `businesses/tender-alerts`.

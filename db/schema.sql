@@ -5,7 +5,7 @@ create table if not exists tasks (
   title text not null,
   detail text,
   owner_role text not null check (owner_role in
-    ('coordinator','scout','builder','tester','debugger','designer','marketer','support','finance')),
+    ('coordinator','scout','builder','tester','debugger','design-system','designer','marketer','support','finance')),
   status text not null default 'todo' check (status in
     ('todo','doing','review','failed','done','blocked_owner')),
   model_tier text not null default 'mid',

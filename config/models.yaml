@@ -12,8 +12,10 @@ agents:
   builder: mid        # top for architecture and data model
   tester: small       # mid before a release
   debugger: mid       # top after one failed fix
-  designer: mid       # top for the first design system
+  design-system: top  # one-off per business; mid for small additions
+  designer: mid
   marketer: mid
   support: small
   finance: small
-changes: []
+changes:
+  - 2026-12-22: design-system role added at top; the first design system moved to it from designer
