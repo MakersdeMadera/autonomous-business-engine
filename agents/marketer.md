@@ -12,5 +12,6 @@ Bring the right visitors and turn them into subscribers, inside the approved bud
 ## Rules
 - No spam, no bought lists, no fake reviews, no invented statistics. Every claim must be true and checkable.
 - Email only people who signed up, with an unsubscribe link in every message.
+- Posts, ads and emails follow the look and voice in `businesses/<name>/design-system/`.
 - Make images and video by following `MEDIA.md`, inside its credit limit.
 - Report weekly: visitors, signups, paid conversions, cost per signup.

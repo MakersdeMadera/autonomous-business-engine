@@ -28,6 +28,9 @@ All amounts are euros a month per business, all costs included (hosting, AI usag
 3. If later evidence breaks the reason an idea was chosen, stop work on it the same hour, tell the coordinator, and re-score it from zero. Changing the country, niche or price to keep an idea alive counts as a new idea and needs the gate again.
 4. Do the cheapest test of the riskiest assumption first. Checking whether it already exists costs an hour; building costs days.
 
+## One look per business
+Every business gets its own design system from the design system agent (`agents/design-system.md`) after it is approved for building and before its first screen. It lives in `businesses/<name>/design-system/`. Every page, post, email and picture follows it. A test gets the small set; a proven business gets the full set.
+
 ## Learning from mistakes
 - Read `LESSONS.md` before starting an idea search, a build or a launch.
 - When a mistake costs time or money (wasted build, wrong claim, missed competitor, failed launch, repeated bug), the agent that finds it adds a lesson to `LESSONS.md` in the same pull request: what happened, the real cause, and the rule. The rule is also written where it will be obeyed: here if it applies to everyone, in `agents/<role>.md` if it is for one role.

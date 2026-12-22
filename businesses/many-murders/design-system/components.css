@@ -1,0 +1,147 @@
+/* Many Murders components. Class names start with mm-. Colours, spacing and
+   corners come from the tokens. data-theme on any element changes its look:
+   house (default), day, blackwood, omerta, midnight. */
+:root, [data-theme="house"], [data-theme="day"] { --mm-head: var(--font-poster); --mm-case: uppercase; --mm-corner: var(--radius-cut); --mm-body: var(--font-text); }
+[data-theme="blackwood"], [data-theme="omerta"], [data-theme="midnight"] { --mm-head: var(--font-world); --mm-case: none; --mm-corner: var(--radius-card); }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 16px/1.55 var(--font-text); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+[data-theme] { color: var(--ink); }
+:where(a, button, input, select, textarea):focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+/* Headings: capitals and League Gothic for the company, Caslon inside a game */
+.mm-h1, .mm-h2, .mm-h3 { margin: 0; font-family: var(--mm-head); font-weight: 400; text-transform: var(--mm-case); text-wrap: balance; }
+.mm-h1 { font-size: 72px; line-height: 1; }
+.mm-h2 { font-size: 44px; line-height: 1.04; }
+.mm-h3 { font-size: 30px; line-height: 1.1; }
+[data-theme="blackwood"] .mm-h1, [data-theme="omerta"] .mm-h1, [data-theme="midnight"] .mm-h1 { font-size: 48px; line-height: 1.04; }
+[data-theme="blackwood"] .mm-h2, [data-theme="omerta"] .mm-h2, [data-theme="midnight"] .mm-h2 { font-size: 32px; line-height: 1.1; }
+[data-theme="blackwood"] .mm-h3, [data-theme="omerta"] .mm-h3, [data-theme="midnight"] .mm-h3 { font-size: 24px; line-height: 1.2; }
+.mm-poster { margin: 0; font: 400 112px/.98 var(--font-poster); text-transform: uppercase; }
+.mm-game { margin: 0; font-family: var(--font-world); font-weight: 400; text-transform: none; letter-spacing: -.005em; line-height: 1.08; text-wrap: balance; }
+.mm-line { margin: 0; font: italic 400 21px/1.35 var(--font-world-text); color: var(--accent); }
+.mm-dim { color: var(--ink-dim); }
+.mm-small { font-size: 14px; line-height: 1.5; }
+.mm-caption { font-size: 13px; line-height: 1.4; color: var(--ink-faint); }
+
+/* Button */
+.mm-btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2); min-height: var(--tap); padding: var(--space-2) var(--space-6); border: 1px solid transparent; border-radius: var(--mm-corner); background: transparent; color: var(--ink); font: 650 16px/1.25 var(--font-text); text-align: center; text-decoration: none; cursor: pointer; touch-action: manipulation; transition: background-color .15s ease, color .15s ease, border-color .15s ease; }
+.mm-btn-main { background: var(--action); color: var(--on-action); }
+.mm-btn-main:hover { background: var(--ink); color: var(--ground); }
+.mm-btn-line { border-color: var(--line-strong); }
+.mm-btn-line:hover { border-color: var(--ink); }
+.mm-btn-quiet { color: var(--ink-dim); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.mm-btn-quiet:hover { color: var(--ink); }
+.mm-btn-alert { border-color: var(--alert); color: var(--alert); }
+.mm-btn-alert:hover { background: var(--alert); color: var(--ground); }
+.mm-btn:disabled { background: var(--surface); border-color: transparent; color: var(--ink-faint); cursor: default; }
+.mm-btn-wide { width: 100%; }
+
+/* Field */
+.mm-field { display: flex; flex-direction: column; gap: var(--space-1); min-width: 0; }
+.mm-field > label { font-size: 14px; line-height: 1.5; color: var(--ink-dim); }
+.mm-input { width: 100%; min-height: var(--tap); padding: 10px var(--space-4); border: 1px solid var(--line-strong); border-radius: var(--mm-corner); background: var(--surface); color: var(--ink); font: 400 16px/1.55 var(--font-text); }
+.mm-input::placeholder { color: var(--ink-faint); opacity: 1; }
+.mm-input:focus { outline: 2px solid var(--focus); outline-offset: 0; }
+[data-theme="blackwood"] .mm-input, [data-theme="omerta"] .mm-input, [data-theme="midnight"] .mm-input { padding-inline: 0; border-width: 0 0 1px; background: transparent; font: 400 20px/1.4 var(--font-world-text); }
+.mm-hint { font-size: 13px; line-height: 1.4; color: var(--ink-faint); }
+.mm-error { font-size: 14px; line-height: 1.4; color: var(--alert); }
+.mm-field-bad .mm-input { border-color: var(--alert); }
+
+/* Choice */
+.mm-choice { display: flex; align-items: center; gap: var(--space-3); min-height: var(--tap); padding: 10px var(--space-4); border: 1px solid var(--line-strong); border-radius: var(--mm-corner); cursor: pointer; font-size: 16px; line-height: 1.4; }
+.mm-choice + .mm-choice { margin-top: var(--space-2); }
+.mm-choice input { flex: none; appearance: none; width: 20px; height: 20px; margin: 0; border: 2px solid var(--line-strong); border-radius: var(--radius-round); }
+.mm-choice input:checked { border: 6px solid var(--accent); }
+.mm-choice:has(input:checked) { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.mm-choice:has(input:focus-visible) { outline: 2px solid var(--focus); outline-offset: 2px; }
+.mm-choice input:focus-visible { outline: none; }
+.mm-choice:has(input:disabled) { color: var(--ink-faint); border-color: var(--line); cursor: default; }
+.mm-choice small { margin-left: auto; font-size: 14px; color: var(--ink-faint); }
+
+/* Status: a word and a shape, never a colour alone */
+.mm-status { display: inline-flex; align-items: center; gap: var(--space-2); font-size: 14px; line-height: 1.4; color: var(--ink); white-space: nowrap; }
+.mm-status::before { content: ""; flex: none; width: 12px; height: 12px; border: 2px solid currentColor; }
+.mm-status-in::before { background: var(--accent); border-color: var(--accent); }
+.mm-status-wait { color: var(--ink-dim); }
+.mm-status-out { color: var(--ink-faint); }
+.mm-status-out::before { height: 0; border-width: 0 0 2px; }
+
+/* Dagger rule */
+.mm-rule { display: flex; align-items: center; gap: var(--space-4); margin: 0; border: 0; color: var(--accent); }
+.mm-rule::before, .mm-rule::after { content: ""; flex: 1; height: 1px; background: var(--line-strong); }
+.mm-dagger { display: inline-block; flex: none; width: 12px; height: 35.5px; background: currentColor; -webkit-mask: var(--mm-dagger) center / contain no-repeat; mask: var(--mm-dagger) center / contain no-repeat; }
+:root { --mm-dagger: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='149 10 69 204'%3E%3Cpath d='M174 10H193Q200.5 10 200.5 17Q200.5 23 193.5 25V60H218V76H199.5C197.5 123 191 177 183.5 214C176 177 169.5 123 167.5 76H149V60H173.5V25Q166.5 23 166.5 17Q166.5 10 174 10Z'/%3E%3C/svg%3E"); }
+
+/* The cut edge: the top of the logo's M, repeated (flat 70, cut 83 wide by 65 deep) */
+.mm-cut { --cut: 54px; padding-top: calc(var(--cut) * .425 + var(--space-6)); background: var(--yellow); color: var(--black);
+  -webkit-mask: var(--mm-cut) center top / var(--cut) calc(var(--cut) * .425) repeat-x, linear-gradient(#000 0 0) 0 calc(var(--cut) * .425 - 1px) / 100% 100% no-repeat;
+  mask: var(--mm-cut) center top / var(--cut) calc(var(--cut) * .425) repeat-x, linear-gradient(#000 0 0) 0 calc(var(--cut) * .425 - 1px) / 100% 100% no-repeat; }
+:root { --mm-cut: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 153 65' preserveAspectRatio='none'%3E%3Cpath d='M0 0H35L76.5 65L118 0H153V65H0Z'/%3E%3C/svg%3E"); }
+
+/* Top bar */
+.mm-bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-4); min-height: 64px; padding: var(--space-2) var(--space-4); background: var(--ground); }
+.mm-bar img { width: 56px; height: auto; }
+.mm-lang { display: flex; gap: var(--space-1); }
+.mm-lang a { display: grid; place-items: center; min-width: 44px; min-height: 44px; color: var(--ink-dim); font-size: 14px; text-decoration: none; }
+.mm-lang a[aria-current] { color: var(--ink); font-weight: 650; box-shadow: inset 0 -2px var(--accent); }
+
+/* Line-up: a row of suspects from one game, head to shoes */
+.mm-lineup { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0; }
+.mm-lineup img { width: 100%; aspect-ratio: 2 / 3; object-fit: contain; }
+
+/* Game card */
+.mm-gamecard { display: flex; flex-direction: column; color: var(--ink); text-decoration: none; background: var(--surface); }
+.mm-gamecard > img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.mm-gamecard-body { flex: 1; display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-4) var(--space-4) var(--space-6); }
+.mm-gamecard .mm-game { font-size: 30px; }
+.mm-gamecard p { margin: 0; }
+.mm-gamecard .mm-price { margin-top: auto; }
+.mm-price { font: 400 30px/1.1 var(--font-poster); color: var(--accent); }
+.mm-gamecard:hover .mm-game { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+
+/* Character card */
+.mm-character { margin: 0; min-width: 0; }
+.mm-character > img { width: 100%; aspect-ratio: 2 / 3; object-fit: contain; background: var(--surface); border-radius: var(--mm-corner); }
+.mm-character figcaption { padding-top: var(--space-2); font: 400 18px/1.3 var(--font-world-text); }
+.mm-character figcaption small { display: block; margin-top: var(--space-1); font: 400 14px/1.45 var(--font-text); color: var(--ink-dim); }
+.mm-character-taken > img { filter: grayscale(1) brightness(.5); }
+.mm-character-taken figcaption { color: var(--ink-faint); }
+.mm-character-chosen > img { outline: 3px solid var(--accent); outline-offset: 0; }
+
+/* Guest row */
+.mm-guest { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-1) var(--space-4); min-height: 64px; padding: var(--space-3) var(--space-4); background: var(--surface); }
+.mm-guest + .mm-guest { border-top: 1px solid var(--line); }
+.mm-guest b { display: block; font-weight: 650; overflow-wrap: anywhere; }
+.mm-guest span:not(.mm-status) { font-size: 14px; color: var(--ink-dim); }
+
+/* Sealed note */
+.mm-note { position: relative; width: 100%; padding: var(--space-6); border: 0; border-radius: var(--radius-card); background: var(--paper); color: var(--paper-ink); box-shadow: var(--shadow-paper); text-align: left; font: 400 16px/1.55 var(--font-clue); }
+.mm-note h3 { margin: 0; font: 400 24px/1.2 var(--font-world); }
+.mm-note p { margin: var(--space-3) 0 0; }
+.mm-note-kind { font: 700 13px/1.4 var(--font-clue); color: var(--paper-faint); }
+.mm-note-shut { display: flex; align-items: center; gap: var(--space-4); padding: var(--space-4); cursor: pointer; }
+.mm-note-shut > span:last-child { min-width: 0; }
+.mm-note-shut b { display: block; font: 400 21px/1.25 var(--font-world); }
+.mm-seal { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: var(--radius-round); background: var(--seal); color: var(--on-seal); }
+.mm-seal .mm-dagger { width: 11px; height: 32.5px; }
+.mm-note .mm-btn { margin-top: var(--space-3); width: 100%; border-color: var(--paper-faint); border-radius: var(--radius-card); color: var(--paper-ink); }
+.mm-note .mm-btn-tell { background: var(--seal); border-color: var(--seal); color: var(--on-seal); }
+.mm-note p + .mm-btn { margin-top: var(--space-6); }
+.mm-note :focus-visible, button.mm-note:focus-visible { outline-color: var(--seal); }
+button.mm-note:focus-visible { outline-color: var(--focus); }
+
+/* Buy bar */
+.mm-buybar { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3) var(--space-4); background: var(--raised); border-top: 1px solid var(--line); }
+.mm-buybar .mm-btn-main { flex: 1; }
+
+/* Notice */
+.mm-notice { padding: var(--space-4); border: 1px solid var(--line-strong); border-radius: var(--mm-corner); background: var(--surface); }
+.mm-notice b { display: block; font-weight: 650; }
+.mm-notice p { margin: var(--space-1) 0 0; font-size: 14px; line-height: 1.5; color: var(--ink-dim); }
+.mm-notice-alert { border-color: var(--alert); }
+.mm-notice-alert b { color: var(--alert); }
+
+@keyframes mm-rise { from { opacity: 0; transform: translateY(12px); } }
+.mm-rise { animation: mm-rise .4s cubic-bezier(.2, .7, .2, 1); }
+@media (prefers-reduced-motion: reduce) { .mm-rise { animation: none; } .mm-btn { transition: none; } }

@@ -16,7 +16,7 @@ Prices are quotes read on 22 Dec 2026. Quote again before a batch, because they 
 A credit costs about 0.06 EUR when bought as the 500 pack (30 EUR). So a final image is about 0.12 EUR and a 5-second video 2 to 5 EUR.
 
 ## Steps
-1. Write the brief: where it will be used, size, style, and what the page says around it. The designer owns style, so a set of images shares one style paragraph.
+1. Write the brief: where it will be used, size, style, and what the page says around it. The business's design system sets the picture style, so a set of images shares one style paragraph.
 2. Check `balance`, then quote with `estimate_image_cost` or `estimate_video_cost`.
 3. Make one image first and look at it. Make the rest of the set only when that one is right. For video, make a draft first, or animate an approved image.
 4. Wait with `jobs_wait`, download the file, and look at it at full size. Reject wrong hands, garbled text and faces that drift between images.
