@@ -24,7 +24,7 @@ A credit costs about 0.06 EUR when bought as the 500 pack (30 EUR). So a final i
 6. Add a line to `businesses/<name>/media-log.md`: date, file, model, prompt, credits.
 7. The designer passes it before it goes live, like any other page change.
 
-Downloads come from `d8j0ntlcm91z4.cloudfront.net`. If a cloud session refuses that address, the owner has to allow it once in the environment's network settings; ask with the `update_environment` card.
+Downloads come from `d8j0ntlcm91z4.cloudfront.net`. The owner allowed that address for cloud sessions on 22 Dec 2026.
 
 ## Limits
 - Use only credits already in the account. Never buy credits, turn on auto-refill or change the plan: that is a spend request (`CLAUDE.md`, rule 3).
