@@ -28,7 +28,7 @@ An idea reaches the shortlist only if all of this is written in `businesses/<nam
 
 1. **Name the launch market first**: one country, one language, one customer type. All checks are for that market. Prices from another country prove nothing.
 2. **Search the way a customer would**, in the local language, at least 8 different searches: the problem, the product type, "best", "free", "alternative to <rival>", "price", the app stores, and software directories (for example Capterra, G2, OMR, Product Hunt, and the local equivalents). Write down each search.
-3. **Search wider than the idea.** Look for bigger products that include ours as one feature (platforms, suites, AI assistants), and for the source of our data offering the same thing itself (official portals, the API provider).
+3. **Search wider than the idea.** Look for bigger products that include ours as one feature (platforms, suites, AI assistants), and for the source of our data offering the same thing itself (official portals, the API provider). Also write the customer's job in one sentence without naming the product, and search for everything that does that job, free material first. A different format is not a gap.
 4. **List every rival the searches turn up.** There is no target number: the test is whether the search was thorough, not how many were found. Some good ideas have two rivals or none. Keep searching until three different searches in a row turn up nothing new, and those three must be of different kinds (the product category, the benefit in the customer's words, and a place such as app stores or directories), and write down every search so the tester can see what was tried. For each rival: what it does, price, free plan and exactly what the free plan includes, countries and languages, signs of size (customers claimed, reviews, age), and when it was last updated.
 5. **Open each rival's own pricing page.** A comparison page written by another vendor is a lead, never a source. The same goes for features: before writing that a feature "does not exist" in the market, open the strongest rival's own site and its help or guide pages and list what it does. A news article about a rival is a lead, never a feature list.
 6. **Test the free options yourself where no payment is needed**: can a customer get our core benefit for nothing today? If yes, the idea is dropped unless point 8 is answered with evidence.
@@ -42,6 +42,7 @@ Few or no rivals is not a reason to drop, and not proof of an opening either. It
 A dropped idea is listed in the shortlist with the reason, so it is not picked again.
 
 ## Method
+0. Read `scout/` first so no dropped idea is scored again. Ask of each candidate: could someone else make this with AI in a week and give it away? If yes, it needs something they cannot copy, or it is dropped.
 1. Collect at least 20 candidates from real demand signals: paid tools with complaints, recurring requests on forums and marketplaces, search terms with buying intent, boring business chores still done by hand.
 2. Apply the hard filters.
 3. For each survivor, gather evidence with links. Open the pages; a search snippet is not evidence.
