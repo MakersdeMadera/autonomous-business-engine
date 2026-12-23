@@ -56,3 +56,11 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 **Why it happened.** The rival was judged from a press article. Its own site and help pages were never opened, so a feature the press did not mention was reported as missing from the whole country.
 
 **Rule.** For the strongest rival in the launch market, open the rival's own site, help or guide pages and list its features before writing that any feature "does not exist". A news article about a rival is a lead, never a feature list. See `agents/scout.md`, "Competitor gate", point 5.
+
+## 23 Dec 2026: free rivals were missed because they use another word
+
+**What happened.** The scout searched for a Spanish "periódico" (newspaper) for care homes and found no rival. The tester found free weekly material doing the same job, and a 9.95 EUR centre licence. The rivals call it "fichas" and "imprimibles". The scout had seen two of the free sites and set them aside because the format differed. Nothing was built or told to the owner; the cost was under an hour.
+
+**Why it happened.** The scout compared formats and not the job. The buyer needs a group session ready for tomorrow, and does not mind whether it is a newspaper or a worksheet.
+
+**Rule.** Write the customer's job in one sentence without naming the product, then search for everything that does that job, free material first. A different format is not a gap. See `agents/scout.md`, "Competitor gate", point 3.
