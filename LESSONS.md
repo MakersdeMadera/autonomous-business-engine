@@ -80,3 +80,11 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 **Why it happened.** All three were jobs where AI turns one file into another. Anyone can build that, and many did in 2026. The scout saw human sellers charging well and took the price difference for a gap, before searching for the AI version of the same promise.
 
 **Rule.** When the product is "send a file, get a better file back", search for the AI version of the promise first, and open the cheapest one. Keep the idea only if we hold something a rival cannot build in a week: content that already exists, a working product, a permission, or a person's checking. See `agents/scout.md`, "Method", step 0.
+
+## 23 Dec 2026: a preview changed the live game
+
+**What happened.** Building a preview of the Many Murders big night wrote four reworded lines into the live Blackwood game before the owner had approved the change. No game was running and the new lines are harmless, but a half-finished text would have reached guests the same way.
+
+**Why it happened.** Every build loads the game texts into the database, and previews use the live database. The builder knew both facts and checked only after the build.
+
+**Rule.** A preview never writes to live data. Before the first push of a branch, check what the build itself writes and where. The build script of the app now skips previews. See `agents/builder.md`.
