@@ -32,7 +32,7 @@
 
 ## Number 1: newspaper for Spanish care homes
 
-Why it looked good: Daily Chat charges UK homes 39.99 GBP a month (https://www.dailychat.org/pricing/). CULTUREàVIE charges French homes 286 EUR a year and says it serves over 4,700 establishments, some paid for by their department (https://culture-a-vie.com). Spain has 4,596 homes for older people (https://www.eldebate.com/sociedad/20260924/espana-cuenta-total-4596-residencias-mayores-casi-66-privadas-faltan-plazas_462294.html). No dated Spanish newspaper of this kind turned up.
+Why it looked good: Daily Chat charges UK homes 39.99 GBP a month (https://www.dailychat.org/pricing/). CULTUREàVIE charges French homes 286 EUR a year and says it serves over 4,700 establishments, some paid for by their department (https://culture-a-vie.com/pdf-gratuits/PDF-t%C3%A9l%C3%A9chargement-2026.pdf). Spain has 4,596 homes for older people (https://www.eldebate.com/sociedad/20260924/espana-cuenta-total-4596-residencias-mayores-casi-66-privadas-faltan-plazas_462294.html). No dated Spanish newspaper of this kind turned up.
 
 Why it was dropped, on the tester's 30 searches:
 - MenteBrillante gives reminiscence sheets, conversation cards and new sheets every Monday, free for care homes (https://mentebrillanteapp.com/imprimibles/).
