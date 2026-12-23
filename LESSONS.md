@@ -72,3 +72,11 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 **Why it happened.** After the tender alerts mistake, every new lesson added a reason to reject and none asked what the gate would wrongly reject. Nobody tried the rules on a business that is known to sell. The engine also turned the owner's example of a high yield, 4 times cost, into a pass mark.
 
 **Rule.** A rival is a warning. Keep an idea when people pay, a badly served group can be named, and that group can be reached. A small paid test decides. When a rule rejects every candidate in two searches running, test the rule on two businesses known to sell before searching again. See `agents/scout.md`, "Competitor gate", and `CLAUDE.md`, "Budget".
+
+## 23 Dec 2026: three "send us a file, get a file back" ideas all broke in one check
+
+**What happened.** The wide search chose craft pattern translation, choir practice tracks and old family letters. The tester broke all three within minutes: each was already sold, with the same promise, for a fraction of our price. Nothing was built or spent; the cost was about an hour.
+
+**Why it happened.** All three were jobs where AI turns one file into another. Anyone can build that, and many did in 2026. The scout saw human sellers charging well and took the price difference for a gap, before searching for the AI version of the same promise.
+
+**Rule.** When the product is "send a file, get a better file back", search for the AI version of the promise first, and open the cheapest one. Keep the idea only if we hold something a rival cannot build in a week: content that already exists, a working product, a permission, or a person's checking. See `agents/scout.md`, "Method", step 0.
