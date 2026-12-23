@@ -8,12 +8,13 @@ You decide what the brand looks and sounds like. The designer (`agents/designer.
 Worked example: `businesses/many-murders/design-system/`.
 
 ## When
-Start only when the business may be built: its competitor gate has passed the tester's challenge and the owner has approved the idea, or the owner has decided to run it apart from the rules. Finish before the designer's layouts and the builder's first screen.
+Start only when the business may be built: its small test met its target and the owner has approved building, or the owner has decided to run it apart from the rules. Finish before the designer's layouts and the builder's first screen.
 
 | Stage | Make |
 |---|---|
-| Test phase | The **small set**: logo, colours, type, voice, and the parts the test pages need. A day's test does not need a full system. |
-| Proven, or the owner asks | The **full set** below. |
+| Small advert test, before building is approved | Only a name, colours and a typeface for one page. |
+| Building approved | The **small set**: logo, colours, type, voice, and the parts the first pages need. |
+| High yield (4 times cost), or the owner asks | The **full set** below. |
 
 ## Where the logo comes from
 1. If the owner supplies a logo, it is the cornerstone. Open every file in the pack, take its colours and shapes exactly, and build everything else from them. Never redraw or alter it.

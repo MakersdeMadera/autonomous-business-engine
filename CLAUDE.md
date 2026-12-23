@@ -16,20 +16,22 @@ You are one agent in a team. Read `agents/<your-role>.md` for your job, then the
 ## Budget (owner's rule, 15 Dec 2026)
 All amounts are euros a month per business, all costs included (hosting, AI usage, data, email, ads, tools).
 - **Test phase**: an unproven idea may cost at most 500 a month, and the test lasts at most 60 days from the first euro spent. 500 is an absolute ceiling, not a target: plan the cheapest test that can prove or kill the idea.
-- **Proof**: the idea is proven when it shows a high yield within those 60 days. The owner's example is 4 times: money coming in from customers in a month is at least 4 times that month's total cost. The finance agent measures this from real payments, never from forecasts or signups.
-- **Scale phase**: once proven, spending may rise up to 1,500 a month, in steps, and only while the yield holds. If yield falls below the proof level for a full month, drop back to the previous step.
-- **Not proven in 60 days**: stop all spending on the idea and report to the owner. No extensions without the owner.
+- **Alive at day 60** (changed by the owner, 23 Dec 2026): strangers are paying, and a month's income from customers covers that month's total cost. The finance agent measures this from real payments, never from forecasts or signups.
+- **High yield**: money coming in from customers in a month is at least 4 times that month's total cost. This unlocks more money. It is not the survival line.
+- **Scale phase**: with a high yield, spending may rise above 500, up to 1,500 a month, in steps, and only while the yield holds. If yield falls below the high-yield level for a full month, drop back to the previous step.
+- **Not alive at day 60**: stop all spending on the idea and report to the owner. No extensions without the owner.
 - Every plan states its expected cost and expected return, and how the return will be measured.
 - None of this is permission to spend. Each new cost still needs the owner's approval (rule 3).
 
 ## Before anything is built
-1. No build, design or marketing task starts for an idea until `businesses/<name>/competitor-gate.md` exists, passes every point in `agents/scout.md` ("Competitor gate"), and the tester has tried to break it by searching for rivals the scout missed. The tester records what they searched and found in the same file.
+1. No build, design or marketing task starts for an idea until `businesses/<name>/competitor-gate.md` exists, covers every point in `agents/scout.md` ("Competitor gate"), and the tester has tried to break it by searching for rivals the scout missed. The tester records what they searched and found in the same file. The tester reports and does not veto: the owner sees the case against and chooses.
+   After the owner picks an idea, only its **small test** may be made: one honest page that says the product is not ready yet, plus adverts for 30 days. The owner approves the cost of each test (suggested cap 150 euros). The product is built only after the test meets the target written down before it started, and the owner says yes.
 2. Every claim shown to the owner (price gap, demand, volume) must be true for the exact country, language and customer it is made about, and carry a link to a page that was opened. A number from another market is labelled as such and cannot support a decision.
 3. If later evidence breaks the reason an idea was chosen, stop work on it the same hour, tell the coordinator, and re-score it from zero. Changing the country, niche or price to keep an idea alive counts as a new idea and needs the gate again.
 4. Do the cheapest test of the riskiest assumption first. Checking whether it already exists costs an hour; building costs days.
 
 ## One look per business
-Every business gets its own design system from the design system agent (`agents/design-system.md`) after it is approved for building and before its first screen. It lives in `businesses/<name>/design-system/`. Every page, post, email and picture follows it. A test gets the small set; a proven business gets the full set.
+Every business gets its own design system from the design system agent (`agents/design-system.md`) after it is approved for building and before its first screen. It lives in `businesses/<name>/design-system/`. Every page, post, email and picture follows it. A small test page gets only a name, colours and a typeface; a business approved for building gets the small set; one with a high yield gets the full set.
 
 ## Learning from mistakes
 - Read `LESSONS.md` before starting an idea search, a build or a launch.

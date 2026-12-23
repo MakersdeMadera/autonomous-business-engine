@@ -64,3 +64,11 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 **Why it happened.** The scout compared formats and not the job. The buyer needs a group session ready for tomorrow, and does not mind whether it is a newspaper or a worksheet.
 
 **Rule.** Write the customer's job in one sentence without naming the product, then search for everything that does that job, free material first. A different format is not a gap. See `agents/scout.md`, "Competitor gate", point 3.
+
+## 23 Dec 2026: the gate rejected everything, including businesses that sell
+
+**What happened.** Three idea searches listed 46 ideas and passed none. The owner said that could not be right. The review found that 37 were rejected because a rival or a free option existed, and that several were never checked at all.
+
+**Why it happened.** After the tender alerts mistake, every new lesson added a reason to reject and none asked what the gate would wrongly reject. Nobody tried the rules on a business that is known to sell. The engine also turned the owner's example of a high yield, 4 times cost, into a pass mark.
+
+**Rule.** A rival is a warning. Keep an idea when people pay, a badly served group can be named, and that group can be reached. A small paid test decides. When a rule rejects every candidate in two searches running, test the rule on two businesses known to sell before searching again. See `agents/scout.md`, "Competitor gate", and `CLAUDE.md`, "Budget".

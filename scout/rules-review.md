@@ -1,6 +1,6 @@
 # Review of the rules for new ideas
 
-23 December 2026. Asked for by the owner: "It's inconceivable that there aren't any." **These are proposals. No rule changes until the owner approves.**
+23 December 2026. Asked for by the owner: "It's inconceivable that there aren't any." **The owner approved all three changes on 23 December 2026.** They are now in `CLAUDE.md` and `agents/scout.md`.
 
 ## What stopped the ideas
 
