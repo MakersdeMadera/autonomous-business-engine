@@ -1,6 +1,6 @@
 # Mystery nights for venues: competitor gate
 
-23 December 2026. **Verdict: weakened, NOT passed.** Nothing may be built or marketed unless the owner makes an exception for a small demand test.
+23 December 2026. **Verdict: weakened, NOT passed.** Under the rules changed by the owner the same evening, it may get a small test if the owner picks it.
 
 ## The idea
 Market: Spain, in Spanish, with English for tourists. Customer: restaurants, small hotels and rural houses. Product: a complete mystery evening the venue runs itself. No actors: guests play on their own phones, and the venue gets a booking page, posters and a timetable for staff. Price to test: 99 EUR a night. It would run on the Many Murders game, which is already live.
@@ -25,6 +25,7 @@ These prove that diners and companies pay. **They do not prove that a venue pays
 | Asesinato Misterioso, https://asesinatomisterioso.wixsite.com/juego/misterios | Spanish PDF games; venue licence, price not found | 19.90 to 34.90 EUR |
 | My Mystery Dinner, https://mymysterydinner.com/es/ | Spanish, on phones, sold for homes | 19.90 EUR |
 | Night of Mystery | Pitched at restaurants, three Spanish titles | From 35 USD plus licence |
+| Misterio sobre la Mesa, https://misteriosobrelamesa.es/restaurantes/ | Cantabria. Runs the whole night for the restaurant, bookings included (added 23 December, evening) | Not shown |
 | LetsPlay, https://letsplay.es/ | Phone games for Spanish bars, no mystery | 35 EUR a month |
 
 No product was found that is Spanish, runs on phones and is sold to venues.
@@ -41,7 +42,7 @@ The León example (20 places at 32 EUR, dinner included) takes 640 EUR in total,
 - Whether 100 EUR of adverts can reach five paying venues is unknown. That is what the test would show.
 
 ## Cheapest test, only if the owner allows it
-One page offering a night at 99 EUR with a request form, and adverts capped at 100 EUR, for 30 days. Kill it unless three venues agree to pay 99 EUR. Nothing new is built before that.
+One page offering a night at 99 EUR with a request form, and adverts capped at 100 EUR, for 30 days (the cap in the new rules is 150 EUR). Kill it unless three venues agree to pay 99 EUR. Nothing new is built before that.
 
 ## Tester
 29 searches, 23 December 2026. Result: weakened. The tester's condition for changing the verdict is three to five Spanish venues agreeing to pay 99 EUR or more before anything is built. Not checked: whether cenaconasesinato.com licenses venues (its home page shows no licence), and Night of Mystery's licence price.
