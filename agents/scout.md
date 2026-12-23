@@ -47,7 +47,7 @@ Few or no rivals is not a reason to drop, and not proof of an opening either. It
 A dropped idea is listed in the shortlist with the reason, so it is not picked again.
 
 ## Method
-0. Read `scout/` first so no dropped idea is scored again. Ask of each candidate: could someone else make this with AI in a week and give it away? If yes, it needs something they cannot copy, or it is dropped.
+0. Read `scout/` first so no dropped idea is scored again. Ask of each candidate: could someone else make this with AI in a week and give it away? If yes, it needs something they cannot copy, or it is dropped. For any "send a file, get a better file back" product, search for the AI version of the same promise first and open the cheapest one before writing a gate file.
 1. Collect at least 20 candidates from real demand signals: paid tools with complaints, recurring requests on forums and marketplaces, search terms with buying intent, boring business chores still done by hand.
    Also look for trends in every search (owner's rule, 23 Dec 2026): what keeps coming up on social media (TikTok, Instagram, Pinterest, YouTube, Reddit), in Google's trend reports, and in newspapers, radio and television. Note each trend with a number, country, date and link. A trend counts when it appears in at least two different kinds of source, and it is only a lead: people must also be paying.
 2. Apply the hard filters.
