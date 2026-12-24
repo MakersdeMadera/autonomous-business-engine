@@ -64,6 +64,25 @@ Status: the scout's search and the tester's challenge were done by the same sess
 
 **Is Cornwall Hideaways weak?** Its [website](https://www.cornwallhideaways.co.uk/) looks dated, but looks alone are not an opening. It has search by date, guests and dogs, live chat, and lists owners on [Airbnb, Booking.com and Vrbo](https://www.cornwallhideaways.co.uk/holiday-cottage-owners) too. Verified guests on [Feefo](https://www.feefo.com/en-GB/reviews/cornwall-hideaways) give the service 4.9 of 5 (878 reviews) and some praise how easy the site is. [Trustpilot](https://uk.trustpilot.com/review/cornwallhideaways.co.uk) shows 2.6 of 5, but from 23 reviews, mostly about cleanliness and how complaints were handled, not the website. Its owner contract is not published, so its rules on other channels, prices and notice are unknown.
 
+## Does Cornwall Hideaways charge both sides? (checked 24 Dec 2026, reading only)
+**Yes, but the guest's part is inside the price, and full weeks cost about the same on both sites.** Its [booking conditions](https://www.cornwallhideaways.co.uk/terms-and-conditions.pdf) say the rental fee includes its own booking fee, and its owner pages take commission on what is left after a "Base Fee". Neither gives the amount. The contact's three cottages, same dates on both sites, GBP:
+
+| Arrival (2027), cottage | 3 nights: direct / agent | 5 nights | 7 nights |
+| --- | --- | --- | --- |
+| 11 Jan, A | 366 / 490 | 549 / 555 | 650 / 653 |
+| 8 Feb, A | 366 / 490 | 560 / 555 | 680 / 673 |
+| 8 Mar, A | 366 / 490 | 549 / 555 | 650 / 653 |
+| 11 Jan, B | 450 / 617 | 690 / 700 | 820 / 823 |
+| 22 Feb, B | 450 / 617 | not compared | 820 / 823 |
+| 10 May, B | 504 / 696 | 811 / 789 | 1,032 / 1,000 |
+| 1 Feb, C | 393 / 524 | 583 / 593 | 695 / 698 |
+
+- Three-night breaks are 124 to 192 GBP (33 to 38%) dearer through the agent. This may be a mistake in the contact's own calendar and not an agent fee: the contact's own web page lists three-night breaks at prices 2 to 3 GBP below the agent's.
+- Agent's income from the owner: 131 to 150 GBP on a 653 GBP week, 98 to 113 GBP on a 490 GBP short break, at 20 to 23%. The hidden guest fee comes on top. Each 10 GBP of it adds about 8 GBP, because commission is not charged on it.
+- Not checked: the agent's final booking page. Opening it might put a hold on the dates. April prices for the agent did not load.
+
+**What it changes.** Our fee stays at 20% and the test stays at 5 nights or more. A guest fee of our own would make us dearer than the agent for the same week. At 20% on the direct price the owner keeps about 520 GBP of a 650 GBP week, and at most 503 to 522 GBP through the agent, so we are not clearly cheaper for owners either: the offer has to be extra bookings. On a 366 GBP short break the owner would keep about 293 GBP with us and up to 377 to 392 GBP with the agent, one more reason to leave short breaks out.
+
 ## 2. Software for independent owners
 - [HostSorted](https://hostsorted.co.uk/): free for one property, 5.99 GBP a month up to 5, 14.99 up to 30. Safety reminders, calendars, guidebook, bookkeeping, a booking website with no commission.
 - [ReceptionGO](https://receptiongo.com/): 11.99 to 16.99 EUR a month. AI replies on WhatsApp, Airbnb and Booking.com, and a booking engine.
@@ -106,7 +125,7 @@ An owner who wants cheap should pick Select Cornwall today. An owner who wants b
 | 7 nights, January, family cottage | 820 | 67 |
 | 7 nights, April, family cottage | 925 | 87 |
 
-Most of February and much of March is free. Before the test: the agency contract must allow it, one out-of-date price on the site must be corrected, and the contact must confirm that bookings show up in Analytics. The site is better than many owners will have, so a good result here may not repeat for others.
+Most of February and much of March is free. Before the test: the agency contract must allow it, the three-night price, which differs between the calendar and the page text, must be settled, and the contact must confirm that bookings show up in Analytics. The site is better than many owners will have, so a good result here may not repeat for others.
 
 **If yes,** the next question is owners: can we sign 10 who are free to use us? Only then is anything built.
 
