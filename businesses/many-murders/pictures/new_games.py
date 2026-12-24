@@ -36,7 +36,7 @@ SCENES = {
 
 # (pose, outfit)
 OUTFITS = {
-    ("sirens-share", "marisol"): ("one boot on a sea chest, hand resting on the hilt of a sheathed cutlass, a commanding half-smile", "long fitted oxblood-red captain's coat with gold braid and brass buttons worn open, ivory linen shirt with lace cuffs, black corseted waistcoat, wide leather belt with a sheathed cutlass, black breeches, tall black leather boots, a red silk scarf at the neck, black tricorn hat with a dark plume, gold hoop earrings"),
+    ("sirens-share", "marisol"): ("one boot on a sea chest, hand resting on the hilt of a sheathed cutlass, a commanding half-smile, unmistakably feminine and glamorous", "long fitted oxblood-red captain's coat with gold braid and brass buttons worn open, ivory linen shirt with lace cuffs, black corseted waistcoat, wide leather belt with a sheathed cutlass, black breeches, tall black leather boots, a red silk scarf at the neck, black tricorn hat with a dark plume, gold hoop earrings"),
     ("sirens-share", "tomas"): ("arms folded, weighing up the viewer", "midnight-blue sleeveless waistcoat over a loose white linen shirt with rolled sleeves, a red sash at the waist, a ring of brass keys and a leather ledger under one arm, brown breeches, brown knee boots, a knotted red scarf at the neck"),
     ("sirens-share", "quill"): ("wiping a small brass spyglass lens with a cloth, an amused sidelong look", "fitted bottle-green long coat, cream waistcoat and white cravat slightly undone, small round spectacles, black breeches, white stockings, black buckled shoes, a worn leather surgeon's roll tucked under one arm"),
     ("sirens-share", "belle"): ("one hand on her hip, the other raising a pewter tankard, laughing", "emerald green off-the-shoulder gown of 1718 with a laced black bodice and full skirt looped up at one side, white ruffled chemise sleeves, coral necklace, gold rings on several fingers, black heeled buckled shoes"),
@@ -58,7 +58,7 @@ OUTFITS = {
     ("butler", "theo"): ("hands in his pockets, watchful, a polite smile that does not reach his eyes", "perfectly cut pale grey suit over a plain white T-shirt, spotless white trainers, a slim black smart ring, thin black-rimmed glasses, a black phone in one hand"),
     ("butler", "bruno"): ("one hand checking his watch, a broad conqueror's smile", "fitted cream linen suit with an open-collared black shirt, a burnt-orange silk pocket square, tan leather loafers, a gold watch, dark sunglasses hooked in the shirt"),
     ("butler", "indigo"): ("shoulders back, chin over one shoulder, a stage star caught between two songs", "floor-length indigo-blue sequinned gown with one long sleeve and a slit to the knee, silver ankle-strap heels, long silver earrings, indigo nail varnish, natural nude lips without red lipstick"),
-    ("butler", "bibi"): ("one hand on her hip, phone lifted as if about to film the viewer", "sculpted rose-gold satin midi dress with a draped neckline, a cream faux-fur jacket slipping off one shoulder, oversized gold earrings, nude pointed stilettos, a phone in a sparkling rhinestone case, glossy cherry-red lipstick"),
+    ("butler", "bibi"): ("one hand on her hip, phone lifted as if about to film the viewer", "sculpted rose-gold satin midi dress with a draped neckline, a cream faux-fur jacket slipping off one shoulder, oversized gold earrings, nude pointed stilettos, a phone in a sparkling rhinestone case without any logo, glossy cherry-red lipstick"),
     ("butler", "margot"): ("a slim black folder held against her side, a look that ends conversations", "razor-sharp white tuxedo suit with a deep but tasteful lapel, black silk camisole, slim white trousers, a gold pen in the breast pocket, black patent stilettos, red lipstick"),
     ("butler", "casimir"): ("one hand on his lapel, an aristocrat's lazy smile", "black dinner jacket with a scarlet sash worn across a white dress shirt, an invented gold star-shaped order on the chest, black bow tie, a signet ring, black velvet slippers with gold embroidery"),
     ("butler", "juniper"): ("weight on one leg, palms lightly together, serene with a hint of mischief", "flowing sage-green linen jumpsuit with a wrapped waist, layers of crystal and wooden bead necklaces, a long cream linen kaftan coat, a bare face without make-up, gold sandals, stacked thin bracelets"),
@@ -136,8 +136,19 @@ COVER_EXTRA = {
     "double-agent": "The roulette table with stacks of plain chips, eight champagne coupes, an open black briefcase with sealed envelopes and one chair pushed back.",
 }
 
-NEW_EN = {k: (PEOPLE[k[1]][0], None, *v) for k, v in OUTFITS.items()}
-NEW_ES = {k: (PEOPLE[k[1]][1], PEOPLE[k[1]][2], *v) for k, v in OUTFITS.items()}
+WOMEN = set(
+    "marisol belle nell zephyrine lola cass josie adelaide indigo bibi margot juniper"
+    " contessa ines odette isolde constance natalia camille paloma".split()
+)
+
+
+def person(name, column):
+    """Says first whether it is a man or a woman: "a pirate captain" alone came out as a man."""
+    return f"{'A woman' if name in WOMEN else 'A man'}: {PEOPLE[name][column]}"
+
+
+NEW_EN = {k: (person(k[1], 0), None, *v) for k, v in OUTFITS.items()}
+NEW_ES = {k: (person(k[1], 1), PEOPLE[k[1]][2], *v) for k, v in OUTFITS.items()}
 
 
 def cover_requests():
