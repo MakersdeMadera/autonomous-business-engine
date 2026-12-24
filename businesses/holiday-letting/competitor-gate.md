@@ -45,13 +45,24 @@ Status: the scout's search and the tester's challenge were done by the same sess
 - Agencies pay referring sites 2.5 to 5% a booking ([Awin](https://ui.awin.com/merchant-profile/5796)), so cheaper channels exist but need an audience.
 
 - At a 20% fee the same booking earns 160 GBP. After about 84 GBP of adverts and 12 GBP of card charges, about 64 GBP is left. So 20% may work where 10% does not. All of this rests on the US click price.
-- At 20%, a booking must be worth more than about 450 GBP to cover those adverts. Winter short breaks may fall below that; no winter price was found.
+- The contact charges about 110 GBP a night (24 Dec 2026, a general figure; winter may be lower). At a 20% fee, after 84 GBP of adverts and card charges:
+
+| Stay | Booking | Our fee | Left |
+| --- | --- | --- | --- |
+| 3 nights | 330 | 66 | -23 |
+| 4 nights | 440 | 88 | -3 |
+| 5 nights | 550 | 110 | 18 |
+| 7 nights | 770 | 154 | 58 |
+
+  So adverts only pay for stays of about 5 nights or more. Winter short breaks lose money unless a guest costs under about 60 GBP to win.
 
 **Are agency contracts exclusive?** Sykes' is: the owner may not appoint another agent or list on any website (1.1), can take direct bookings only within an agreed allowance, and never below Sykes' own price (8.2 to 8.5.3). Select Cornwall allows other channels. The contact's 40% organic bookings show their agent allows some, but the contract must be read before any test.
 
-**"Winter weeks only, pay only when booked".** Easy for the owner to accept and useful as a way in. For us it is the hardest place to start: guests are scarcest and bookings probably smallest. [Seabreeze](https://seabreezelettings.com/winter-let-management) already sells winter lets in Dorset, seen in search results only. Use winter to win the owner's trust, and include spring weeks so the sums have a chance.
+**"Winter weeks only, pay only when booked".** Easy for the owner to accept and useful as a way in. For us it is the hardest place to start: guests are scarcest and bookings probably smallest. [Seabreeze](https://seabreezelettings.com/winter-let-management) already sells winter lets in Dorset, seen in search results only. So do not sell winter short breaks through adverts. In winter try longer stays, up to 28 nights, where one advert cost is spread over more nights. That is an untested idea, and Cornwall Hideaways already has a page for 28-night stays.
 
 **ChatGPT's break-even rests on 30,000 GBP of bookings per property.** Its model, at 10% and 5%, does give 85 properties. [Sykes](https://www.sykescottages.co.uk/blog/wp-content/uploads/2026/04/PR-26-02-HolidayOutlookReportV5-2.pdf) reports 24,600 GBP as the Cornwall average for its own owners. With only that changed, break-even is about 141 properties. Its marketing figure of 450 GBP a property for 18,000 GBP of direct bookings means about 20 GBP to win each booking.
+
+**Is Cornwall Hideaways weak?** Its [website](https://www.cornwallhideaways.co.uk/) looks dated, but looks alone are not an opening. It has search by date, guests and dogs, live chat, and lists owners on [Airbnb, Booking.com and Vrbo](https://www.cornwallhideaways.co.uk/holiday-cottage-owners) too. Verified guests on [Feefo](https://www.feefo.com/en-GB/reviews/cornwall-hideaways) give the service 4.9 of 5 (878 reviews) and some praise how easy the site is. [Trustpilot](https://uk.trustpilot.com/review/cornwallhideaways.co.uk) shows 2.6 of 5, but from 23 reviews, mostly about cleanliness and how complaints were handled, not the website. Its owner contract is not published, so its rules on other channels, prices and notice are unknown.
 
 ## 2. Software for independent owners
 - [HostSorted](https://hostsorted.co.uk/): free for one property, 5.99 GBP a month up to 5, 14.99 up to 30. Safety reminders, calendars, guidebook, bookkeeping, a booking website with no commission.
@@ -78,10 +89,11 @@ An owner who wants cheap should pick Select Cornwall today. An owner who wants b
 ## Cheapest test
 **Step 1, free.** From the contact: the agent's name and the contract's rules on other channels and prices, the website address, and which winter and spring weeks are empty at what price. Stop if the contract forbids advertising direct bookings.
 
-**Step 2, at most 150 EUR, once the contact agrees and the owner approves the money.** 30 days of search adverts, sending guests to the contact's own website for empty winter and spring weeks. January is a good month: Sykes says its January 2026 bookings were up 9%. The contact takes the booking and the money, so we hold no guest funds and are not their agent. It tests the riskiest assumption: what a guest costs to win.
-- **Yes:** at least 2 paid bookings (about 65 GBP each).
-- **No:** no paid booking and fewer than 5 dated booking requests.
-- **In between:** unclear; no more money without a new decision.
+**Step 2, at most 150 EUR, once the contact agrees and the owner approves the money.** 30 days of search adverts, sending guests to the contact's own website. January is a good month: Sykes says its January 2026 bookings were up 9%. The contact takes the booking and the money, so we hold no guest funds and are not their agent. It tests the riskiest assumption: what a guest costs to win.
+- Advertise stays of 5 nights or more: spring weeks and longer winter stays.
+- **Yes:** at least 1,400 GBP of paid bookings (about two weeks), so adverts take no more than half of a 20% fee.
+- **No:** under 700 GBP, where the fee does not cover the adverts.
+- **In between:** unclear; no more money without a new decision. At the estimates above this is the likeliest result.
 - 150 EUR buys roughly 80 clicks at the estimated price, and 1.9% of those is one or two bookings. The result shows a direction, not proof.
 
 **If yes,** the next question is owners: can we sign 10 who are free to use us? Only then is anything built.
