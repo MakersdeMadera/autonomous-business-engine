@@ -67,6 +67,7 @@ Set the theme once with `data-theme` on the page and every component follows. Th
 - Never crop a character, tint them, cut them out, or lay words over them. Guests use these pictures to choose a costume.
 - Rooms are shown empty, lit by lamps and candles, waiting for people. Words may sit on the dark lower part of a room.
 - No blood, no bodies, no weapons beyond the dagger in the logo. The fun is in who, not how.
+- Shop cards and game pages show square pictures that can be swiped: the room with the whole cast, the characters two by two, then the menu. In a group picture nobody may stand out as guilty: no brooding, no weapon, no meaningful prop.
 - The people in our photos are invented. Never present them as customers.
 
 ## Voice

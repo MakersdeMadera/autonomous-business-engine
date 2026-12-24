@@ -14,5 +14,7 @@
 | 24 Dec 2026 | Five new games: 40 characters, English cast, plus one redo of Marisol (the brief did not say she is a woman) | gpt_image_2_6, high, 2k | 82 | `pictures/cast.py new-en` |
 | 24 Dec 2026 | Five new games: 40 characters, Spanish cast | gpt_image_2_6, high, 2k | 80 | `pictures/cast.py new-es` |
 | 24 Dec 2026 | Five new games: covers (4:5); the link previews were built from them at no cost | gpt_image_2_6, high, 2k | 10 | `pictures/cast.py covers` |
+| 24 Dec 2026 | Eight games: square room pictures with the whole cast, English and Spanish, plus one redo of The Midnight Count (the first singled out the culprit) | gpt_image_2_6, high, 2k, 1:1 | 34 | made from the character pictures as references; redo 5e9396bc |
+| 24 Dec 2026 | Eight games: square picture of the suggested menu | gpt_image_2_6, high, 2k, 1:1 | 16 | live as `shop/menu.webp` in the app |
 
-Total for December 2026: 358.5 credits. The owner approved up to 300 credits for the 24 December pictures on top of the 150 monthly limit; 220 of the 300 were used. Balance afterwards: 340.2, which is under the 500 stop level in `MEDIA.md`, so make nothing more without asking the owner.
+Total for December 2026: 408.5 credits. The owner approved up to 300 credits for the 24 December pictures on top of the 150 monthly limit; 270 of the 300 were used. Balance afterwards: 290.2, which is under the 500 stop level in `MEDIA.md`, so make nothing more without asking the owner.
