@@ -20,3 +20,10 @@ Waiting on the owner:
 - Stripe account for real payments. Checkout is still a test checkout.
 
 Still to do by agents: rename from "Nightshade", link preview picture, designer review, native read of new Spanish texts, a full game on real phones once the number exists.
+
+## Five new games, 24 Dec 2026
+
+- The owner asked for more games, not only murders. Live in the app (pull request 35): The Siren's Share (pirates), Last Call at Perdition (Wild West), The Butler Posted It (billionaires, all invented), The Last Heartbeat (vampires), The Double Agent (1965 spies). Eight games in total, English and Spanish, 6 to 8 players, 18+ for the new ones.
+- Checks: simulated nights with silent guests and lost clues, ten nights played in a browser, and one fresh reader per story with three clues missing. Each reader found the right answers.
+- The readers found faults the simulations could not: two culprits obvious by act two, clues that contradicted each other, two billionaires too close to real people. All were fixed. The changed stories have not had a second reader, and nobody has played a full night with real people.
+- For every new story: give it to a fresh reader with **all** clues of each act as well as with clues missing. Missing clues show whether it can be solved; all clues show whether it is solved too soon. The rule is in `agents/tester.md`.
