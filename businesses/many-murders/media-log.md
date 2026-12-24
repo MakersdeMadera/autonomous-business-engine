@@ -10,5 +10,9 @@
 | 22 Dec 2026 | 24 full-body character photographs (2:3) and 3 room photographs (4:5), live in `public/games` of the app | gpt_image_2_6, high, 2k | 54 | batch of 27, 19:02 UTC |
 | 22 Dec 2026 | Cy Marchetti made again: the first one looked like a known actor | gpt_image_2_6, high, 2k | 2 | c9ea58f6-e068-4110-a6d5-9d5d7728aec1 |
 | 22 Dec 2026 | 18 characters photographed again as more glamorous people, on the owner's request, plus one redo of Evelyn (the first looked like a known actor) | gpt_image_2_6, high, 2k | 38 | 19 pictures, last one 4e584085-23cc-49ed-a6f3-1152f89bbe3e |
+| 24 Dec 2026 | Spanish cast: the 24 live characters as people from Spain, same costumes, live in `characters/es/` of the app | gpt_image_2_6, high, 2k | 48 | prompts in `pictures/cast.py spanish` |
+| 24 Dec 2026 | Five new games: 40 characters, English cast, plus one redo of Marisol (the brief did not say she is a woman) | gpt_image_2_6, high, 2k | 82 | `pictures/cast.py new-en` |
+| 24 Dec 2026 | Five new games: 40 characters, Spanish cast | gpt_image_2_6, high, 2k | 80 | `pictures/cast.py new-es` |
+| 24 Dec 2026 | Five new games: covers (4:5); the link previews were built from them at no cost | gpt_image_2_6, high, 2k | 10 | `pictures/cast.py covers` |
 
-Total for December 2026: 138.5 credits of the 150 monthly limit.
+Total for December 2026: 358.5 credits. The owner approved up to 300 credits for the 24 December pictures on top of the 150 monthly limit; 220 of the 300 were used. Balance afterwards: 340.2, which is under the 500 stop level in `MEDIA.md`, so make nothing more without asking the owner.
