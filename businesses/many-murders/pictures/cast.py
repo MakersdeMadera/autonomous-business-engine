@@ -1,10 +1,12 @@
 """Picture briefs for the Many Murders cast.
 
-python3 cast.py <set> [name ...] > requests.json   (at most 12 per batch)
+python3 cast.py <spanish|new-en|new-es|covers> [name ...] > requests.json   (at most 12 per batch)
 The JSON is what Higgsfield's generate_image_batch takes.
 """
 import json
 import sys
+
+import new_games
 
 END = (
     " Shot like a glamorous fashion editorial of the period: cinematic light, confident, charismatic, alluring"
@@ -70,6 +72,8 @@ SPANISH = {
     ("midnight-count", "bunny"): ("a headline singer of forty, a star, friendly and giving nothing away, broad cheekbones, dark flashing eyes, full brows, warm olive skin, beauty mark, glossy black 1960s bouffant", "Jerez in Andalusia", "one gloved hand on her hip, the other open to an adoring audience", "floor-length emerald green sequinned gown, long matching green gloves, crystal drop earrings, green satin shoes at the hem"),
 }
 
+SCENES.update(new_games.SCENES)
+
 
 def prompt(game, person, region, pose, outfit):
     where, behind, film = SCENES[game]
@@ -92,7 +96,8 @@ def requests(cast, names):
     ]
 
 
-CASTS = {"spanish": SPANISH}
+CASTS = {"spanish": SPANISH, "new-en": new_games.NEW_EN, "new-es": new_games.NEW_ES}
 
 if __name__ == "__main__":
-    print(json.dumps({"requests": requests(CASTS[sys.argv[1]], sys.argv[2:])}, ensure_ascii=False, indent=1))
+    chosen = new_games.cover_requests() if sys.argv[1] == "covers" else requests(CASTS[sys.argv[1]], sys.argv[2:])
+    print(json.dumps({"requests": chosen}, ensure_ascii=False, indent=1))
