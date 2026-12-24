@@ -78,10 +78,10 @@ Status: the scout's search and the tester's challenge were done by the same sess
 | 1 Feb, C | 393 / 524 | 583 / 593 | 695 / 698 |
 
 - Three-night breaks are 124 to 192 GBP (33 to 38%) dearer through the agent. This may be a mistake in the contact's own calendar and not an agent fee: the contact's own web page lists three-night breaks at prices 2 to 3 GBP below the agent's.
-- Agent's income from the owner: 131 to 150 GBP on a 653 GBP week, 98 to 113 GBP on a 490 GBP short break, at 20 to 23%. The hidden guest fee comes on top. Each 10 GBP of it adds about 8 GBP, because commission is not charged on it.
+- A payment statement from the contact (December 2026) shows the agent's real terms: a small fixed base fee per booking, then 18% plus VAT (21.6%) of the rest. That is 23% overall and almost 25% on 3 and 4-night stays. The short stay was credited at more than the contact's own direct price, so the agent does not keep the whole gap. The statement does not show what the guest paid, so an extra guest fee is still possible and its size unknown.
 - Not checked: the agent's final booking page. Opening it might put a hold on the dates. April prices for the agent did not load.
 
-**What it changes.** Our fee stays at 20% and the test stays at 5 nights or more. A guest fee of our own would make us dearer than the agent for the same week. At 20% on the direct price the owner keeps about 520 GBP of a 650 GBP week, and at most 503 to 522 GBP through the agent, so we are not clearly cheaper for owners either: the offer has to be extra bookings. On a 366 GBP short break the owner would keep about 293 GBP with us and up to 377 to 392 GBP with the agent, one more reason to leave short breaks out.
+**What it changes.** Our fee stays at 20% and the test stays at 5 nights or more. A guest fee of our own would make us dearer than the agent for the same week. At 20% on the direct price the owner keeps about 520 GBP of a 650 GBP week, and at most about 500 GBP through the agent, so we are not clearly cheaper for owners either: the offer has to be extra bookings. On a 366 GBP short break the owner would keep about 293 GBP with us and up to about 370 GBP with the agent, one more reason to leave short breaks out.
 
 ## 2. Software for independent owners
 - [HostSorted](https://hostsorted.co.uk/): free for one property, 5.99 GBP a month up to 5, 14.99 up to 30. Safety reminders, calendars, guidebook, bookkeeping, a booking website with no commission.
