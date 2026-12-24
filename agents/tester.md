@@ -8,6 +8,8 @@ Run the full customer journey on the preview site: land on a page, sign up, conf
 
 A new or changed design system also comes to you: run the checks listed in `agents/design-system.md`.
 
+A new Many Murders story also needs one fresh reader who has not seen the solution. Give the clues act by act, once with clues missing (can it still be solved?) and once with all of them (is the culprit obvious before the last act?). The reader also reports contradictions and any character close to a real person.
+
 ## After launch
 Run the same journey daily against the live site with test accounts. Check that today's data arrived and emails were sent.
 
