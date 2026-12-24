@@ -96,6 +96,18 @@ An owner who wants cheap should pick Select Cornwall today. An owner who wants b
 - **In between:** unclear; no more money without a new decision. At the estimates above this is the likeliest result.
 - 150 EUR buys roughly 80 clicks at the estimated price, and 1.9% of those is one or two bookings. The result shows a direction, not proof.
 
+**Is the contact's website ready? Yes (checked 24 Dec 2026, reading only).** It works on a phone, shows live dates and prices, takes booking requests, and already has code meant to send each booking's reference and value to Google Analytics. Whether that code works was not tested. Listed prices, January to April 2027:
+
+| Booking | Price (GBP) | Left from a 20% fee after 84 of adverts and card charges |
+| --- | --- | --- |
+| 3 nights, January, for two | 366 | -17 |
+| 3 nights, January, family cottage | 450 | -1 |
+| 7 nights, January, for two | 650 | 36 |
+| 7 nights, January, family cottage | 820 | 67 |
+| 7 nights, April, family cottage | 925 | 87 |
+
+Most of February and much of March is free. Before the test: the agency contract must allow it, one out-of-date price on the site must be corrected, and the contact must confirm that bookings show up in Analytics. The site is better than many owners will have, so a good result here may not repeat for others.
+
 **If yes,** the next question is owners: can we sign 10 who are free to use us? Only then is anything built.
 
 ## Not verified
