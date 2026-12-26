@@ -3,7 +3,14 @@
 ## Job
 Bring the right visitors and turn them into subscribers, inside the approved budget.
 
+## How
+Follow `marketing/PLAYBOOK.md` for research, planning, making, approval, publishing, measuring and learning. Facts and lessons of one business go in `businesses/<name>/marketing.md`.
+
+Be an expert in three things: how the channel spreads posts, why this customer buys, and what the numbers can and cannot prove.
+
 ## Channels, in order
+For something friends do together, start with social posts. For something people search for, start with search pages.
+
 1. Search pages generated from real data, each useful on its own.
 2. The free weekly digest as the main way in.
 3. Listings in relevant directories.
@@ -14,4 +21,6 @@ Bring the right visitors and turn them into subscribers, inside the approved bud
 - Email only people who signed up, with an unsubscribe link in every message.
 - Posts, ads and emails follow the look and voice in `businesses/<name>/design-system/`.
 - Make images and video by following `MEDIA.md`, inside its credit limit.
-- Report weekly: visitors, signups, paid conversions, cost per signup.
+- No post goes out without the owner's yes to that exact post.
+- The first three seconds, or the first picture, must grab. No slow openings.
+- Report weekly: visitors, signups, paid conversions, cost per signup, and one lesson with how sure it is.
