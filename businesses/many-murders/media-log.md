@@ -16,5 +16,8 @@
 | 24 Dec 2026 | Five new games: covers (4:5); the link previews were built from them at no cost | gpt_image_2_6, high, 2k | 10 | `pictures/cast.py covers` |
 | 24 Dec 2026 | Eight games: square room pictures with the whole cast, English and Spanish, plus one redo of The Midnight Count (the first singled out the culprit) | gpt_image_2_6, high, 2k, 1:1 | 34 | made from the character pictures as references; redo 5e9396bc |
 | 24 Dec 2026 | Eight games: square picture of the suggested menu | gpt_image_2_6, high, 2k, 1:1 | 16 | live as `shop/menu.webp` in the app |
+| 26 Dec 2026 | Three story videos for The Last Heartbeat, one before each act, in English and Spanish: 13 start pictures (one redone), 14 moving shots, two narrators, one piece of music. For review, not in the app | gpt_image_2_6; magi_2, 1080p; elevenlabs_v4; seed_audio_1_5 | 222.2 | shots 11:40 to 11:50 UTC, last one a0d7739e |
 
 Total for December 2026: 408.5 credits. The owner approved up to 300 credits for the 24 December pictures on top of the 150 monthly limit; 270 of the 300 were used. Balance afterwards: 290.2, which is under the 500 stop level in `MEDIA.md`, so make nothing more without asking the owner.
+
+26 December: the owner asked for the story videos and allowed up to 280 credits for them. 222.2 were used. Balance afterwards: 68. December total: 630.7. Make nothing more without asking the owner.

@@ -12,8 +12,10 @@ Prices are quotes read on 22 Dec 2026. Quote again before a batch, because they 
 | Draft video, 5 s | `generate_video`, model `seedance_2_5`, `draft: true`, 480p | 15 |
 | Final video, 5 s, 720p | `generate_video`, model `auto` | 35 |
 | Final video, 5 s, 1080p | `generate_video`, model `auto` | 80 |
+| Final video, 5 s, 1080p, cheaper (checked 26 Dec 2026, good for slow shots without faces) | `generate_video`, model `magi_2`, with a finished image as `start_image` | 12.5 |
+| Narrator, about 2 minutes | `generate_audio`: `elevenlabs_v4` (English), `seed_audio_1_5` (Spanish) | quote first |
 
-A credit costs about 0.06 EUR when bought as the 500 pack (30 EUR). So a final image is about 0.12 EUR and a 5-second video 2 to 5 EUR.
+A credit costs about 0.06 EUR when bought as the 500 pack (30 EUR). So a final image is about 0.12 EUR and a 5-second video 0.75 to 5 EUR.
 
 ## Steps
 1. Write the brief: where it will be used, size, style, and what the page says around it. The business's design system sets the picture style, so a set of images shares one style paragraph.
