@@ -29,6 +29,7 @@ Write down how many reviews or adverts were read. Twenty reviews are a hint, not
 - **About two thirds follow what works, one third tries something new.**
 - Change few things between two posts you want to compare.
 - No more than one post in five is about price.
+- **Core points come back all the time.** Owner's rule, 26 Dec 2026: write the three to five reasons the product is easier or better than the usual way, check each is true today, and say them in the profile, in a pinned post, and in every caption. A newcomer sees one post, not the whole month.
 
 ### Why people buy
 - **An occasion decides, not the product.** Sell Saturday, the birthday, the present.

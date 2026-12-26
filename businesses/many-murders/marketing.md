@@ -2,12 +2,21 @@
 
 Follows `marketing/PLAYBOOK.md`. Code: app repository, `src/lib/marketing/`.
 
-- **Posts:** about three a week, 19:00 Madrid, Spanish and English in one caption. January 2027 has 14 (first on 29 Dec).
+- **Posts:** about three a week, 19:00 Madrid, Spanish and English in one caption. January 2027 has 15 (first on 27 Dec).
 - **Approval page:** `/studio/<key>`. The key is only in the database, setting `marketing_studio_key`.
 - **Switch:** setting `marketing_posts`: `on` publishes approved posts, anything else does not. Works at once.
 - **Lessons:** setting `marketing_brief`, rewritten daily: best and worst posts, lessons, the suggested mix for the next 13 posts, and which rights Instagram gave us.
 - **Profile link:** `/ig` shows the published posts, each leading to its story.
 - **Making pictures:** `npx tsx scripts/marketing/render.ts <month> [name]` in the app repository.
+
+## Core points, in the profile and every caption
+From the owner, 26 Dec 2026. Each was checked against the app and the terms.
+1. **All on the guests' phones:** characters, secrets, clues, ending. No app, nothing to print.
+2. **Nothing to deliver:** no box, no courier.
+3. **No waiting:** it opens as soon as it is paid.
+4. **The host is in control:** chooses guests and night, changes the date freely until pressing start, decides when the story moves on. Never say it can be played again: one purchase, one evening.
+
+A test in the app repository checks this for every post from February 2027. Food, costumes and at least six people are still needed, so never say "nothing else needed".
 
 ## What the research said (26 Dec 2026)
 - Meta Ad Library, Spain, "cena misterio asesinato": 26 active adverts. The strongest theme was a mystery night as a Christmas or Reyes present, from 30 euros (El Bosque de Bruba, La Cena Criminal). There are Spanish rivals: never say there are none.
