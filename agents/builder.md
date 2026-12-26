@@ -18,3 +18,4 @@ Write and ship the product from the build plan and the designer's layouts.
 - Keys and secrets are pasted by the owner into the hosting settings. Give the owner the list of names; never handle the values. Redeploy after every saved setting and check the feature answers.
 - When a channel is first connected, ask for every permission the plan will need, and read them back from the token.
 - If anything already points at an address (webhooks, sent links, policy links), that address keeps working after a domain change.
+- A public site in two languages has an address for each language, a site map and clear titles from its first day. See `marketing/SEARCH.md`.

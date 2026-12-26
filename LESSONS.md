@@ -136,3 +136,11 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 **Why it happened.** Merged code and settings pages were taken as proof.
 
 **Rule.** Done means proven by one real use. Until then say "built, not proven". See `CLAUDE.md`, `agents/tester.md`.
+
+## 26 Dec 2026: the shop was open and Google could not see half of it
+
+**What happened.** Many Murders took real payments, but Google listed none of its pages. The Spanish shop had no address of its own, so no search engine could ever have found it.
+
+**Why it happened.** Language was kept in a cookie, which is fine for people and invisible to search engines. Search was planned for "later".
+
+**Rule.** Each language gets its own address from the first day, and search is set up when the domain opens. See `marketing/SEARCH.md`, `agents/builder.md`, `LAUNCH.md`.

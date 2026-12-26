@@ -152,6 +152,8 @@ Judge adverts by our own count. The platforms see only visitors who accept cooki
 ### 11. Marketing (marketer)
 Follow `marketing/PLAYBOOK.md`. It needs stages 4, 8 and 10 first. No advert without the owner's yes to an amount.
 
+Being found by Google and AI assistants starts earlier, on the day stage 5 is done: `marketing/SEARCH.md`.
+
 ### 12. Runs by itself (coordinator, tester, finance, support)
 The business is "running by itself" only when all of these are scheduled and have each run once with a real result. **None of these existed for Many Murders on 26 Dec 2026**; build them there first, then record the working version here.
 
