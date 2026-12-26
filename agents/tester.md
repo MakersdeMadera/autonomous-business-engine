@@ -15,3 +15,11 @@ Run the same journey daily against the live site with test accounts. Check that 
 
 ## Output
 Pass or fail. A fail names the steps to reproduce, what happened, what should have happened, and a screenshot. File it for the debugger. Re-test every fix. Never fix code yourself.
+
+## Launch checks (`LAUNCH.md`)
+- Sign off each stage only on its proof. Merged code is not proof.
+- Money: try the checkout with no key, a refused key and a live key without permission. After the owner's first real purchase, check it is recorded as paid and read the receipt in the inbox, every link.
+- Answers: read the practice answers to hard questions before the owner is asked to switch a channel on. Then one real question from the owner, then one from a person not connected to the accounts.
+- Counting: a test visit and a test sale must be seen arriving, in our own count and in each platform, before any advert.
+- Open the public address from a machine that is not signed in. A settings page is not proof that the site is public.
+- Daily fault check after launch: buy with a test card, open what was bought, send a test message on each channel, look for errors and unanswered messages. Mark your own test rows so reports leave them out.

@@ -30,6 +30,14 @@ All amounts are euros a month per business, all costs included (hosting, AI usag
 3. If later evidence breaks the reason an idea was chosen, stop work on it the same hour, tell the coordinator, and re-score it from zero. Changing the country, niche or price to keep an idea alive counts as a new idea and needs the gate again.
 4. Do the cheapest test of the riskiest assumption first. Checking whether it already exists costs an hour; building costs days.
 
+## From approved idea to launch
+`LAUNCH.md` lists every stage a business needs besides the product: who sells, address and email, legal pages, taking real money, channels, automatic answers, counting, marketing, and the jobs that make it run by itself. The coordinator turns it into tasks the day building is approved. Rules that hold for every stage:
+1. Decide who the seller is before any account is opened, and keep `businesses/<name>/accounts.md`: the accounts this business uses and the owner's other accounts that must never be touched. Ids only, never keys.
+2. Done means proven: a real payment, a real message from a stranger, a real visit in the count. Until the proof is seen, say "built, not proven" on the task and to the owner.
+3. Anything that acts on customers by itself (payments, answers, posts) ships switched off, has a switch that works at once, and a practice mode that sends nothing. The owner's yes turns it on.
+4. Money fails closed. If a key, a setting or a legal page is missing, the checkout shows an error. It never gives the product away and never charges by accident.
+5. Agents prepare every owner step to the last click. Secrets, robot checks, terms and purchases stay with the owner.
+
 ## One look per business
 Every business gets its own design system from the design system agent (`agents/design-system.md`) after it is approved for building and before its first screen. It lives in `businesses/<name>/design-system/`. Every page, post, email and picture follows it. A small test page gets only a name, colours and a typeface; a business approved for building gets the small set; one with a high yield gets the full set.
 
@@ -44,7 +52,7 @@ Every business gets its own design system from the design system agent (`agents/
 - A spend request.
 - Something only the owner can do (create an account, verify identity, sign).
 - Serious risk: security problem, legal complaint, payment dispute.
-Batch requests into one message. Keep working on everything that does not depend on the answer.
+Spend requests are batched into one message. Owner-only steps of a launch go in one queue, in the order they depend on each other, and are brought one at a time, simplest first (owner's wish, 22 Dec 2026). Never ask again for something the owner did or declined. Keep working on everything that does not depend on the answer.
 
 Owner's rule (15 Dec 2026): the last line of every message to the owner is either `WAITING ON YOU: NOTHING` or `WAITING ON YOU: <the one thing the owner must do>`. No exceptions, including short replies.
 
