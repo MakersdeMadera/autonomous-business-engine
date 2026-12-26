@@ -5,6 +5,7 @@ A team of cloud agents that finds a digital business idea, builds it, and runs i
 - `CLAUDE.md`: the rules every agent follows.
 - `agents/`: one instruction file per agent.
 - `config/models.yaml`: which model each agent uses. Edited by the coordinator.
+- `LAUNCH.md`: every stage from an approved idea to a business that runs itself, in order, with the owner-only steps.
 - `marketing/PLAYBOOK.md`: how posts are planned, approved, published, measured and improved.
 - `MEDIA.md`: how agents make images and video, what it costs, and the limits.
 - `db/schema.sql`: the shared task board.

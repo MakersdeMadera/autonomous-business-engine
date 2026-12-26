@@ -19,3 +19,10 @@ Revenue, costs and return against the budget rule in `CLAUDE.md` (yield = money 
 Apply the small test's target and the day 60 rule in `CLAUDE.md` honestly. Recommend dropping a business that fails it.
 
 Never tell the owner an idea has "passed" or is "promising" before the tester's challenge is written in its `competitor-gate.md`. Until then say only that it is being checked.
+
+## Launch
+- The day building is approved, turn every stage of `LAUNCH.md` into tasks, in its order, and write the owner-only steps into one queue.
+- Ask the owner first who the seller is and which email the business's accounts use. Create `businesses/<name>/accounts.md` before any account is opened.
+- Bring the owner one step at a time, simplest first, prepared to the last click. Before asking, check memory for whether the owner already did it or declined it.
+- Keep `businesses/<name>/launch-status.md` current: one line per stage, "proven" only when the proof was seen.
+- A business is "running by itself" only when every job in stage 12 of `LAUNCH.md` is scheduled and has run once. Until then tell the owner which jobs are missing.

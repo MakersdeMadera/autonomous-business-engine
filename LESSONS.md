@@ -96,3 +96,43 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 **Why it happened.** The price came from an automatic quote, not from the page where the owner pays. Nobody checked whose account and whose details the bill carries.
 
 **Rule.** Before a spend request, open the real payment page up to the last step and read the smallest amount, the total with tax, and the name on the bill. Put all three in the request. See `agents/finance.md`.
+
+## 26 Dec 2026: the launch was discovered one step at a time
+
+**What happened.** Many Murders needed a domain, a business email, legal pages, seller details, receipts, a live payment account, four channels, automatic answers, counting and a marketing engine. None of it was in the engine's rules, so each part was found when the one before it was finished, and the owner was asked for something new many times a day for five days.
+
+**Why it happened.** The process described choosing, building, testing and designing a product, and stopped there. Nobody had written down what a business needs besides its product, or which steps only the owner can do.
+
+**Rule.** `LAUNCH.md` lists the stages, their order, the owner-only steps and the proof for each. The coordinator plans all of it on the day building is approved. See `CLAUDE.md`, "From approved idea to launch".
+
+## 26 Dec 2026: accounts landed with the wrong owner
+
+**What happened.** The owner runs Many Murders personally, but the domain was bought in a company account, the AI credit went on a company bill, and the Instagram account was created from inside a company login, so it had no password of its own and agents could not sign in for half a day.
+
+**Why it happened.** Who the seller is was decided after the first accounts were opened, and accounts were opened wherever the owner happened to be signed in.
+
+**Rule.** Decide the seller first. Keep `businesses/<name>/accounts.md`. Every account is created for the business itself, with its own password. See `LAUNCH.md` stages 1 and 8, `agents/coordinator.md`, `agents/finance.md`.
+
+## 26 Dec 2026: the checkout could give the product away
+
+**What happened.** On the public site, a missing or refused payment key made the checkout fall back to the demo path, which marks a purchase as paid without payment. It was found and fixed before real sales.
+
+**Why it happened.** The demo path was built for testing and stayed the default when the key was absent.
+
+**Rule.** Money fails closed, and the tester tries the checkout with no key, a refused key and a live key without permission. See `CLAUDE.md`, `agents/builder.md`, `agents/tester.md`.
+
+## 26 Dec 2026: a channel was connected with too few permissions
+
+**What happened.** Twice a connected channel could not do its next job. The WhatsApp machine user could receive but not send until it had full access to the messaging account. The Instagram sign-in allowed answering but not publishing or reading results, so the owner had to sign in again.
+
+**Why it happened.** Each connection asked only for what the task of the day needed.
+
+**Rule.** At the first connection, ask for every permission the plan will need and read them back. Proof of a channel is a real message in and a real reply out. See `agents/builder.md`, `LAUNCH.md` stage 8.
+
+## 26 Dec 2026: "built" was reported before it was proven
+
+**What happened.** Several parts were reported as ready and then failed on first real use: replies refused by the platform, a redeploy that had not taken a saved setting, a site said to need a sign-in that was in fact public, an answer that greeted twice.
+
+**Why it happened.** Merged code and settings pages were taken as proof.
+
+**Rule.** Done means proven by one real use. Until then say "built, not proven". See `CLAUDE.md`, `agents/tester.md`.

@@ -16,6 +16,9 @@ For something friends do together, start with social posts. For something people
 3. Listings in relevant directories.
 4. Paid ads only with an approved budget.
 
+## Before the first post
+Stages 4, 8 and 10 of `LAUNCH.md` come first: the look, a connected business account with publishing and results permissions, and counting that ties a sale to a post.
+
 ## Rules
 - No spam, no bought lists, no fake reviews, no invented statistics. Every claim must be true and checkable.
 - Email only people who signed up, with an unsubscribe link in every message.
