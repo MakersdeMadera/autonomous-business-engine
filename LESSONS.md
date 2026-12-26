@@ -88,3 +88,11 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 **Why it happened.** Every build loads the game texts into the database, and previews use the live database. The builder knew both facts and checked only after the build.
 
 **Rule.** A preview never writes to live data. Before the first push of a branch, check what the build itself writes and where. The build script of the app now skips previews. See `agents/builder.md`.
+
+## 26 Dec 2026: the owner approved a price that could not be bought
+
+**What happened.** The owner was asked to approve $5 of AI credit and said yes. The payment page sells $10 at least, so the owner had to be asked again. The owner was also told the purchase would keep two businesses' money apart, when it went on the other business's bill.
+
+**Why it happened.** The price came from an automatic quote, not from the page where the owner pays. Nobody checked whose account and whose details the bill carries.
+
+**Rule.** Before a spend request, open the real payment page up to the last step and read the smallest amount, the total with tax, and the name on the bill. Put all three in the request. See `agents/finance.md`.
