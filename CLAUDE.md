@@ -32,7 +32,7 @@ All amounts are euros a month per business, all costs included (hosting, AI usag
 
 ## From approved idea to launch
 `LAUNCH.md` lists every stage a business needs besides the product: who sells, address and email, legal pages, taking real money, channels, automatic answers, counting, marketing, and the jobs that make it run by itself. The coordinator turns it into tasks the day building is approved. Rules that hold for every stage:
-1. Decide who the seller is before any account is opened, and keep `businesses/<name>/accounts.md`: the accounts this business uses and the owner's other accounts that must never be touched. Ids only, never keys.
+1. Decide who the seller is before any account is opened, and keep `businesses/<name>/accounts.md`: the accounts this business uses and the owner's other accounts that must never be touched. Ids only, never keys. While this repository is public, write there only ids already visible on the live site; the rest stay in project notes.
 2. Done means proven: a real payment, a real message from a stranger, a real visit in the count. Until the proof is seen, say "built, not proven" on the task and to the owner.
 3. Anything that acts on customers by itself (payments, answers, posts) ships switched off, has a switch that works at once, and a practice mode that sends nothing. The owner's yes turns it on.
 4. Money fails closed. If a key, a setting or a legal page is missing, the checkout shows an error. It never gives the product away and never charges by accident.

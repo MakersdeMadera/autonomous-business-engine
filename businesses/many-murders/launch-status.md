@@ -4,7 +4,7 @@ Stages are those of `LAUNCH.md`. "Proven" means the proof was seen for real.
 
 | Stage | State | What is still open |
 |---|---|---|
-| 1 Who sells | Decided late: the owner, personally | Domain is registered in a company account; AI credit is on a company bill. No `accounts.md` yet |
+| 1 Who sells | Decided late: the owner, personally | Domain is registered in a company account; AI credit is on a company bill. `accounts.md` written 27 Dec |
 | 2 Home | Proven | |
 | 3 Product | Eight games live in English and Spanish; tests, simulated nights, browser play, fresh readers | No full night with real people yet |
 | 4 Look | Proven: design system on every page, pictures, link pictures | |
