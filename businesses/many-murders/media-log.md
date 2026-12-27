@@ -17,7 +17,10 @@
 | 24 Dec 2026 | Eight games: square room pictures with the whole cast, English and Spanish, plus one redo of The Midnight Count (the first singled out the culprit) | gpt_image_2_6, high, 2k, 1:1 | 34 | made from the character pictures as references; redo 5e9396bc |
 | 24 Dec 2026 | Eight games: square picture of the suggested menu | gpt_image_2_6, high, 2k, 1:1 | 16 | live as `shop/menu.webp` in the app |
 | 26 Dec 2026 | Three story videos for The Last Heartbeat, one before each act, in English and Spanish: 13 start pictures (one redone), 14 moving shots, two narrators, one piece of music. For review, not in the app | gpt_image_2_6; magi_2, 1080p; elevenlabs_v4; seed_audio_1_5 | 222.2 | shots 11:40 to 11:50 UTC, last one a0d7739e |
+| 26 and 27 Dec 2026 | Granny's guide, comedy film of 56 seconds in Spanish and English: pictures, drafts, model tests and 1080p finish | seedance_2_5, Muse Video 2.0, Kling 4.5 and 4.0, Gemini Omni Flash, gpt_image_2_6, Topaz | about 2,300, of which about 540 were cashback | account history, 26 Dec 22:36 to 27 Dec 11:24 UTC |
 
 Total for December 2026: 408.5 credits. The owner approved up to 300 credits for the 24 December pictures on top of the 150 monthly limit; 270 of the 300 were used. Balance afterwards: 290.2, which is under the 500 stop level in `MEDIA.md`, so make nothing more without asking the owner.
 
 26 December: the owner asked for the story videos and allowed up to 280 credits for them. 222.2 were used. Balance afterwards: 68. December total: 630.7. Make nothing more without asking the owner.
+
+26 and 27 December: the owner bought 3,000 credits for the Granny film and said "finish them" after hearing the cost of finishing. Balance afterwards: 1,303, plus about 1,000 of Seedance cashback that ends on 1 January 2027. This is not a new monthly limit.

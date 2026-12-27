@@ -144,3 +144,27 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 **Why it happened.** Language was kept in a cookie, which is fine for people and invisible to search engines. Search was planned for "later".
 
 **Rule.** Each language gets its own address from the first day, and search is set up when the domain opens. See `marketing/SEARCH.md`, `agents/builder.md`, `LAUNCH.md`.
+
+## 27 Dec 2026: a wrong word in a finished-looking film
+
+**What happened.** The English version of a comedy film said "Is that his swatch?" instead of "watch". The agents said they could not hear sound, and the owner found it in the second English cut.
+
+**Why it happened.** The clip was changed from Spanish to English, and an "s" from "suyo" stayed behind. Pictures and subtitles were checked, the spoken words were not, although a free check was possible.
+
+**Rule.** Compare the words heard with the script on every cut with new speech. `marketing/hear.py` does it: tried afterwards on the same cuts, it wrote "swatch" for the faulty one and "watch" for the corrected one. See `MEDIA.md`, `agents/tester.md`.
+
+## 27 Dec 2026: the film was ready and the advert was not
+
+**What happened.** Both films were finished and the owner wanted followers "right now". Only then did we bring the owner the ad account's billing details and card and the approval tap. The link between the Instagram account and the Facebook page was still missing too.
+
+**Why it happened.** The missing card and link were found the evening before, but nobody turned them into steps to do while the film was being made.
+
+**Rule.** Prepare the ad account, billing and page connection when the storyboard is chosen. See `marketing/PLAYBOOK.md`, "Before promoting a post".
+
+## 27 Dec 2026: the price of the film kept growing
+
+**What happened.** The owner was told about 30 euros, then 42 for one language or 59 for both. In the end the film used about 2,300 credits, cashback included.
+
+**Why it happened.** The first price was by total seconds. It left out the shortest clip a model sells, separate shots for the jokes, retakes, the second language on camera and the step up to 1080p.
+
+**Rule.** Quote by shot, with retakes, every language and the final quality, before the owner is told a price. See `MEDIA.md`, "Films with acting and speech".

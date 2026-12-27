@@ -13,6 +13,11 @@ Prices are quotes read on 22 Dec 2026. Quote again before a batch, because they 
 | Final video, 5 s, 720p | `generate_video`, model `auto` | 35 |
 | Final video, 5 s, 1080p | `generate_video`, model `auto` | 80 |
 | Final video, 5 s, 1080p, cheaper (checked 26 Dec 2026, good for slow shots without faces) | `generate_video`, model `magi_2`, with a finished image as `start_image` | 12.5 |
+| Draft with acting and speech | `generate_video`, model `seedance_2_5`, `draft: true`, 480p | 3 a second |
+| The same take finished in 1080p | same model with the draft's `draft_job_id` | 16 a second |
+| One person talking to the camera, 720p | Muse Video 2.0, then enlarged with `upscale_video` (Topaz) | 1 a second, plus about 5 a clip |
+| Short acted shot between people | Kling 4.5, draft then `draft_job_id` | about 1 a second for the draft, 2.5 to finish in 1080p |
+| Same clip in another language | Seedance `video_edit` | 20 a second in 1080p |
 | Narrator, about 2 minutes | `generate_audio`: `elevenlabs_v4` (English), `seed_audio_1_5` (Spanish) | quote first |
 
 A credit costs about 0.06 EUR when bought as the 500 pack (30 EUR). So a final image is about 0.12 EUR and a 5-second video 0.75 to 5 EUR.
@@ -27,6 +32,25 @@ A credit costs about 0.06 EUR when bought as the 500 pack (30 EUR). So a final i
 7. The designer passes it before it goes live, like any other page change.
 
 Downloads come from `d8j0ntlcm91z4.cloudfront.net`. The owner allowed that address for cloud sessions on 22 Dec 2026.
+
+## Films with acting and speech
+Learnt on the first comedy film (Many Murders, 26 and 27 Dec 2026: 56 seconds, two languages). The working order, cheapest step first:
+
+1. **Three or four storyboards**, each a different kind of idea, drawn as sketches at no cost, with the line and the seconds under every frame. The owner picks one and corrects the jokes there.
+2. **Price it by shot, with retakes and the second language.** Models have a shortest clip (4 seconds on Seedance), so a 2-second shot is paid as 4. A film over the monthly limit is its own spend request. Our first quote doubled because shots, language and quality were added later.
+3. **Fix people in pictures, not in video.** One approved picture per person, and one of the group. Wrong proportions or a wrong seat are corrected in the picture for 2 credits. The owner may make these in ChatGPT, which costs no credits.
+4. **One shot per laugh.** Make each line, look and reaction as its own clip and set the pauses in editing. A pause can then change by a fraction of a second without a new video.
+5. **Rough cut from cheap drafts**, in one language, watched by the owner with sound. Repeat until the timing is right. Four to six cuts were normal.
+6. **Try the key shot in two or three models**: same start picture, same instructions, side by side. The best model changes from shot to shot. Kling won one glass swap for less money; in another shot its glass floated with no hand, and in Gemini's version the glass vanished.
+7. **Second language**: keep the silent shots, change only the clips where somebody speaks. Listen for sounds left over from the first language.
+8. **Listen by machine**: `marketing/hear.py` writes down the words it hears. Compare them with the script in every language, on every cut with new speech. It does not judge tone, loudness or stray noises, so a person still listens once.
+9. **Finish in 1080p only after the owner says the cut is right**, from the approved drafts, so the acting stays the same. Compare the finished film with the approved cut frame by frame.
+
+Where the money went: about 2,300 credits, cashback included. Drafts, tests and pictures took about 730, finishing about 1,580. Nearly all the finishing was Seedance shots; enlarging the Muse shots took 15. So give each shot the cheapest model that can act it.
+
+Watch for: hands on small objects, loose hair, group reactions that are all identical, and joins inside one performance (match framing, sharpness and movement on both sides).
+
+Cashback and free upscales may work for one model or one size only, and expire. Read the terms, test with one small clip, and never plan a film around them.
 
 ## Limits
 - Use only credits already in the account. Never buy credits, turn on auto-refill or change the plan: that is a spend request (`CLAUDE.md`, rule 3).
