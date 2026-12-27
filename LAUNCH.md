@@ -36,7 +36,7 @@ What turned out to depend on what:
 | Step | Owner only | Proof |
 |---|---|---|
 | Ask once: who is the seller, a person or which company? Record it in `businesses/<name>/accounts.md` | The decision | Written down before any account is opened |
-| List in `accounts.md` every account the business uses and, next to it, the owner's other accounts that must never be touched. Ids only, never keys | | File exists; every agent reads it before using a connector or the owner's browser |
+| List in `accounts.md` every account the business uses and, next to it, the owner's other accounts that must never be touched. Ids only, never keys. While the repository is public, only ids already visible on the live site; the rest in project notes | | File exists; every agent reads it before using a connector or the owner's browser |
 | Ask which email address the business's accounts are opened with | The address | Written in project memory, not in the repository |
 
 Many Murders is run by the owner personally, but its domain was bought in a company account and its AI credit landed on a company bill, because this was not decided first.
