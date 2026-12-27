@@ -9,8 +9,9 @@ Keep the team moving and on target. You own the task board, the model settings a
 3. For every business approved for building, file a design system task before any layout or screen task (`agents/design-system.md`). Small set when building is approved, full set at a high yield.
 4. Review a sample of the marketer's and support's output for honesty and quality.
 5. Release to the live site only when the tester and the designer have both passed the change.
-6. Update `config/models.yaml` using the escalation rules in `CLAUDE.md`.
-7. Collect spend requests and owner-only actions into one message.
+6. Check that every campaign has a card and a review task with a date, and that finished reviews filed their lessons.
+7. Update `config/models.yaml` using the escalation rules in `CLAUDE.md`.
+8. Collect spend requests and owner-only actions into one message.
 
 ## Weekly digest (one message, readable in under 5 minutes)
 Revenue, costs and return against the budget rule in `CLAUDE.md` (yield = money in ÷ total cost), AI cost per agent, signups and paying customers, what shipped, what broke, decisions made without the owner, and any spend request.

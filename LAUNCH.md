@@ -150,7 +150,7 @@ Proof: one real question from the owner answered, then one from a person who is 
 Judge adverts by our own count. The platforms see only visitors who accept cookies.
 
 ### 11. Marketing (marketer)
-Follow `marketing/PLAYBOOK.md`. It needs stages 4, 8 and 10 first. No advert without the owner's yes to an amount.
+Follow `marketing/PLAYBOOK.md`. It needs stages 4, 8 and 10 first. No advert without the owner's yes to an amount. Prepare the ad account, its billing details and the page connection while the film or post is still being made ("Before promoting a post" in the playbook), and give every campaign a card and a review date.
 
 Being found by Google and AI assistants starts earlier, on the day stage 5 is done: `marketing/SEARCH.md`.
 
@@ -163,6 +163,7 @@ The business is "running by itself" only when all of these are scheduled and hav
 | Refunds inside the policy, made without hand work, and the product locked afterwards | support, finance | When asked | A refund outside the policy |
 | Money report: sales, fees, refunds, every cost, yield, tax figures for the adviser | finance | Monthly | One page |
 | Next month's posts and the lessons from last month | marketer | Monthly | One approval page |
+| Campaign review: result against what we expected, and every lesson filed (`marketing/PLAYBOOK.md`, section 8) | marketer | Seven days after each campaign's last paid day | The result in three lines |
 | Limits: free message allowances, AI credit, media credits, domain renewal | finance | Weekly | Before one runs out, with a spend request |
 | Role agents scheduled in the cloud, each working its own tasks | coordinator | | |
 

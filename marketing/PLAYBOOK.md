@@ -9,7 +9,7 @@ For the marketer agent, for every business. It says how posts are chosen, made, 
 4. **Ask the owner once**, on one page, for the whole month.
 5. **Publish** automatically, only what was approved.
 6. **Measure** every post through to money.
-7. **Learn**: more of what sells, and always some experiments. Back to 1.
+7. **Learn**: more of what sells, and always some experiments. Every campaign ends with a short review (section 8). Back to 1.
 
 ## 1. Research (every quarter, or before a new season)
 | Question | Where | What to take |
@@ -43,6 +43,8 @@ Write down how many reviews or adverts were read. Twenty reviews are a hint, not
 ## 3. Making
 - **The first three seconds decide.** Owner's rule, 26 Dec 2026: beautiful but slow story videos are not social posts. The first frame shows a face or a bold line, and the tension. No logo opening, no slow fade, no scene setting.
 - The first picture must make sense alone, small, without the caption and with the sound off.
+- Look at the first frame of a video alone, with no sound. If it does not show something odd or tense, change the opening, not the caption.
+- Films with acting and speech follow the order in `MEDIA.md`: storyboards, cheap drafts, timing, then the expensive finish.
 - Swipe posts: the first slide asks, each next one gives a reason to go on, the last says what to do.
 - One line on a picture, large enough to read at arm's length. Leave the edges clear for the app's buttons.
 - Write each language on its own; never translate word for word.
@@ -55,6 +57,16 @@ Write down how many reviews or adverts were read. Twenty reviews are a hint, not
 - Yes to one, yes to all, or no with a note.
 - If a word or picture changes after the yes, the yes is void.
 - Never pay to promote a post without a yes to an amount.
+- The yes to a video does not cover its caption or cover. Show all three together, so the owner is asked once.
+
+### Before promoting a post
+Start these when the storyboard is chosen, not when the film is finished. They depend on the owner and on the platform.
+- The right ad account for this seller (`accounts.md`), with the billing name, tax details and card the owner wants on it. The owner enters them.
+- The social account connected to the business's page, and seen listed in the ad account.
+- The platform's rules for this kind of advert, read before the script is final. Keep a version without the riskiest joke.
+- How the post must be published to be promotable. Meta says a reel already shared from Instagram to Facebook cannot be boosted, so upload it to each place separately: https://help.instagram.com/570215404599013
+- Who to show it to, from the public records of rivals' adverts. These say who saw an advert, not who bought.
+- Counting in place, and the campaign card below filled in.
 
 ## 5. Publishing
 - Through the channel's official connection. Never share passwords, never automate a person's own account.
@@ -88,8 +100,50 @@ Compare a post at seven days old, against the other posts of the same months, so
 - No sales anywhere after two months: change the offer or the channel, not the colours.
 - Write what was learnt in the business's `marketing.md` each month.
 
+## 8. After every campaign
+A campaign is anything with its own budget or its own film: a promoted post, an advert, a launch. Its card goes in the business's `marketing.md`.
+
+**Before it starts**, write five lines:
+1. Goal, and the one number that shows it.
+2. What we expect, as a number, and why.
+3. The most it may cost, media included.
+4. What we are testing, one thing only.
+5. The review date: seven days after the last paid day. File the review as a marketer task on the board that same day, with that deadline.
+
+**On the review date**, answer five questions in ten lines or fewer:
+1. What happened? The number, next to the expected one.
+2. What did one result cost? Give adverts alone, and adverts plus media.
+3. Where did people leave: first three seconds, middle, profile, shop?
+4. What do we keep, change and stop?
+5. What did making it teach us about time, money and tools?
+
+**Then file every lesson**, or the review is not done:
+
+| Lesson about | Goes in |
+|---|---|
+| This business's customers | its `marketing.md` |
+| Any business's marketing | this file |
+| Making pictures or video | `MEDIA.md` |
+| A mistake that cost time or money | `LESSONS.md`, with its rule |
+
+**Label how sure we are:**
+- **Taste**: the owner liked it. Good reason to do it again, no evidence that it sells.
+- **Hint**: numbers from one campaign.
+- **Proven**: the same result in two campaigns with enough numbers to compare (section 7).
+
+A later result that disagrees changes the rule. Before planning a campaign, read the cards of the last three, from any business.
+
+### What we have so far on comedy films: all taste, no numbers yet
+From the owner's notes on the first film, 26 and 27 Dec 2026:
+- Every character wants something, and the eyes show it. "He thinks it is poisoned" is funny; "it smells bad" is not.
+- A reaction comes quickly after its cause. The pause belongs before the punchline.
+- Never cut before a line has ended. Give a thinking pause where a person would think.
+- In a group, everybody reacts in their own way. Exasperated is funnier than angry.
+- Say something rude politely, and end on a face.
+
 ## Calendar
 - **Daily, by itself:** publish, read the numbers.
+- **On its review date, marketer:** the campaign review (section 8).
 - **Weekly, marketer:** anything failed, visitors, sales, one lesson. Tell the owner only if something needs them.
 - **About the 20th, marketer:** read the lessons, check the season, make next month's posts, ask the owner once.
 

@@ -27,5 +27,15 @@ A test in the app repository checks this for every post from February 2027. Food
 ## What January tests
 Presents against plans with friends; one picture against several; a question against an accusation; characters against how it works; two fast videos against still posts.
 
+## Campaigns
+### Granny's guide, promoted for followers (Dec 2026)
+- **Goal and number:** followers; cost per new follower.
+- **Expected:** nothing reliable was found, so no number was set. This campaign gives us the first one.
+- **Most it may cost:** 100 EUR of adverts, approved by the owner on 27 Dec 2026 (Meta may add VAT): Spain and the UK, 10 EUR a day for 5 days each. Making the film is counted in `media-log.md`.
+- **Testing:** Spanish in Spain against English in the UK; after two days the money moves to the cheaper one. Language and country change together, so it will not say which of the two made the difference.
+- **Review:** seven days after the last paid day. Not started when this was written.
+- **Known so far, taste only:** the owner called both films perfect, and loved the opening line, the man face down in his soup from the first frame, and the grin at the end. No viewer numbers yet.
+- **Look at in the review:** how many stay past three seconds, and whether 56 seconds is too long (the plan was 45 at most).
+
 ## Owner's remarks
 - 26 Dec 2026: the story videos are great for the game evenings, not for social media, because the first three seconds do not grab.

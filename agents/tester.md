@@ -23,3 +23,4 @@ Pass or fail. A fail names the steps to reproduce, what happened, what should ha
 - Counting: a test visit and a test sale must be seen arriving, in our own count and in each platform, before any advert.
 - Open the public address from a machine that is not signed in. A settings page is not proof that the site is public.
 - Daily fault check after launch: buy with a test card, open what was bought, send a test message on each channel, look for errors and unanswered messages. Mark your own test rows so reports leave them out.
+- Before the owner is asked to approve a film with speech, run `marketing/hear.py` on it in each language and compare with the script. Say plainly that tone, loudness and stray noises were not checked.
