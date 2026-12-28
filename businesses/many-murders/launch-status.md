@@ -15,7 +15,7 @@ Stages are those of `LAUNCH.md`. "Proven" means the proof was seen for real.
 | 9 Answers | Proven on Instagram, WhatsApp and email | |
 | 10 Counting | Own count, Analytics and Meta pixel live | No real visit or sale seen in Analytics or Meta yet; Google Ads tag waits on the owner |
 | 11 Marketing | Content engine built, January approved, first post 27 Dec | Nothing learnt yet; no adverts approved |
-| 12 Runs by itself | **Not built** | Daily fault check, refunds without hand work, monthly money report, limits watch, scheduled role agents |
+| 12 Runs by itself | **Not built** | Daily fault check (read-only version runs since 28 Dec: `fault-check/`; no test purchase or test message yet), refunds without hand work, monthly money report, limits watch, scheduled role agents |
 
 ## What the engine's process did not have before this build
 Everything in stages 1 and 5 to 10 and 12 of `LAUNCH.md` was missing from the engine's rules. The rules covered choosing an idea, building, testing, design and (since 26 Dec) marketing, and nothing about addresses, legal pages, taking real money, opening channels, answering customers, counting, or the owner-only steps and their order.
