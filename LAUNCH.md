@@ -159,7 +159,7 @@ The business is "running by itself" only when all of these are scheduled and hav
 
 | Job | Role | How often | Tells the owner |
 |---|---|---|---|
-| Fault check: buy with a test card, open what was bought, send a test message on each channel, look for errors and unanswered messages | tester | Daily | Only a fault it could not fix |
+| Fault check: buy with a test card, open what was bought, send a test message on each channel, look for errors and unanswered messages. A first, read-only version runs for Many Murders since 28 Dec 2026 (`businesses/many-murders/fault-check/`): pages answer, nothing is stuck. Copy it; buying and sending are still to build | tester | Daily | Only a fault it could not fix |
 | Refunds inside the policy, made without hand work, and the product locked afterwards | support, finance | When asked | A refund outside the policy |
 | Money report: sales, fees, refunds, every cost, yield, tax figures for the adviser | finance | Monthly | One page |
 | Next month's posts and the lessons from last month | marketer | Monthly | One approval page |
