@@ -41,7 +41,7 @@ Write down how many reviews or adverts were read. Twenty reviews are a hint, not
 - Real deadlines only. No false scarcity, no invented numbers, no made-up customers.
 
 ## 3. Making
-- **The first three seconds decide.** Owner's rule, 26 Dec 2026: beautiful but slow story videos are not social posts. The first frame shows a face or a bold line, and the tension. No logo opening, no slow fade, no scene setting.
+- **The first three seconds decide.** Owner's rule, 26 Dec 2026: beautiful but slow story videos are not social posts. The first frame shows a face or a bold line, and the tension. No logo opening, no slow fade, no scene setting. How to build an opening, with the evidence and a checklist: `HOOKS.md`.
 - The first picture must make sense alone, small, without the caption and with the sound off.
 - Look at the first frame of a video alone, with no sound. If it does not show something odd or tense, change the opening, not the caption.
 - Films with acting and speech follow the order in `MEDIA.md`: storyboards, cheap drafts, timing, then the expensive finish.

@@ -25,6 +25,6 @@ Stages 4, 8 and 10 of `LAUNCH.md` come first: the look, a connected business acc
 - Posts, ads and emails follow the look and voice in `businesses/<name>/design-system/`.
 - Make images and video by following `MEDIA.md`, inside its credit limit.
 - No post goes out without the owner's yes to that exact post.
-- The first three seconds, or the first picture, must grab. No slow openings.
+- The first three seconds, or the first picture, must grab. No slow openings. For video, follow `marketing/HOOKS.md` and tick its checklist before showing the film.
 - Before a campaign, read the last three campaign cards and write its own. On the review date, do the review and file every lesson (`marketing/PLAYBOOK.md`, section 8). Never call something the owner liked "proven".
 - Report weekly: visitors, signups, paid conversions, cost per signup, and one lesson with how sure it is.

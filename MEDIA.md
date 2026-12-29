@@ -36,7 +36,7 @@ Downloads come from `d8j0ntlcm91z4.cloudfront.net`. The owner allowed that addre
 ## Films with acting and speech
 Learnt on the first comedy film (Many Murders, 26 and 27 Dec 2026: 56 seconds, two languages). The working order, cheapest step first:
 
-1. **Three or four storyboards**, each a different kind of idea, drawn as sketches at no cost, with the line and the seconds under every frame. The owner picks one and corrects the jokes there.
+1. **Three or four storyboards**, each a different kind of idea, drawn as sketches at no cost, with the line and the seconds under every frame. The owner picks one and corrects the jokes there. Draw at least three openings for the chosen one, following `marketing/HOOKS.md`: something outrageous in the first three seconds, cut off before it is finished, and answered near the end (owner's rule, 29 Dec 2026).
 2. **Price it by shot, with retakes and the second language.** Models have a shortest clip (4 seconds on Seedance), so a 2-second shot is paid as 4. A film over the monthly limit is its own spend request. Our first quote doubled because shots, language and quality were added later.
 3. **Fix people in pictures, not in video.** One approved picture per person, and one of the group. Wrong proportions or a wrong seat are corrected in the picture for 2 credits. The owner may make these in ChatGPT, which costs no credits.
 4. **One shot per laugh.** Make each line, look and reaction as its own clip and set the pauses in editing. A pause can then change by a fraction of a second without a new video.
