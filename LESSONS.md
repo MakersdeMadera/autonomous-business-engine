@@ -168,3 +168,11 @@ How to add a lesson: date, what happened, why it happened (the real cause, not t
 **Why it happened.** The first price was by total seconds. It left out the shortest clip a model sells, separate shots for the jokes, retakes, the second language on camera and the step up to 1080p.
 
 **Rule.** Quote by shot, with retakes, every language and the final quality, before the owner is told a price. See `MEDIA.md`, "Films with acting and speech".
+
+## 29 Dec 2026: a whole film was made before one shot was proven to look real
+
+**What happened.** The owner asked for a film that looks real. We filmed all 17 shots of a 59-second rough cut for 113 credits. The owner refused it: in the opening the cake moved at a different speed from the hand, and it was not clear that two games were being compared.
+
+**Why it happened.** The opening was the riskiest shot, and it was made together with all the others. The people who made the film knew it was a comparison, so nobody asked whether a stranger would see it.
+
+**Rule.** Film the hardest shot alone and show it before the rest. Label a comparison on screen, and explain one thing per film. See `MEDIA.md`, "Films that must look real".

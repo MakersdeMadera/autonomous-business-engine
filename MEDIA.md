@@ -52,6 +52,16 @@ Watch for: hands on small objects, loose hair, group reactions that are all iden
 
 Cashback and free upscales may work for one model or one size only, and expire. Read the terms, test with one small clip, and never plan a film around them.
 
+## Films that must look real
+Learnt on the realistic Many Murders films (29 Dec 2026). The first rough cut was refused because it looked AI-made.
+
+1. **Test the hardest shot first.** One clip, shown to the owner before any other shot is filmed. If it does not look real, change the idea.
+2. **Give the model a start picture only for a physical action** such as a throw. A forced end picture made the hand and the cake move at different speeds. Hand and object must move together.
+3. **Plain, flat room light, neutral colour, clutter, people who are not posing.** Golden glow and a whole room pulling faces look made. The film stock comes from grain and colour in editing.
+4. **Take the voice from another take if it is better.** Picture and sound of a line can come from two clips. When a clip only needs a new line, filming again from the same still worked where `video_edit` failed twice.
+5. **One film explains one thing**, in about 20 seconds. A comparison needs a label on screen all the time, and the logo between the two sides so the change is not missed.
+6. **On-screen text writes itself**, except in a phone shot. There the title is already standing and only one thing appears: the thing on the phone.
+
 ## Limits
 - Use only credits already in the account. Never buy credits, turn on auto-refill or change the plan: that is a spend request (`CLAUDE.md`, rule 3).
 - Default limit: 150 credits a month per business (about 9 EUR). Going over it needs the owner.
