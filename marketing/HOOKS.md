@@ -7,7 +7,7 @@ Instagram counts a "skip rate": the share of views from people who left in the f
 
 ## The rules
 1. **Start in the middle of the action.** The first frame already shows somebody doing or saying something outrageous. No arriving, no hello, no title, no logo.
-2. **Leave it unfinished.** The throw without the hit, the sentence without its last word, the hand on the door. Cut before the answer.
+2. **Leave it unfinished.** The throw without the hit, the sentence without its last word, the hand on the door. Cut before the answer. **Show where it is going**: the target must be in the picture, and we cut at the last instant before contact. A throw with nobody about to be hit has no tension (owner, 29 Dec 2026).
 3. **Pay it off, late.** The answer comes near the end and is funnier than expected. A hook the film never answers is a cheat. Do not use one.
 4. **One surprise, then many small laughs.** Surprise catches people for about a second. After that a new laugh or turn has to come every few seconds.
 5. **It must work with no sound and with no caption.** A face, a gesture and an object in flight can be read in half a second. Put the line on screen as well, in about seven words or fewer.
@@ -29,7 +29,7 @@ Instagram counts a "skip rate": the share of views from people who left in the f
 Draw at least three openings of different kinds before choosing. The rest of the film can stay the same, so two openings are also the cheapest thing to test.
 
 ## Swearing, fighting and flirting
-- **Adverts:** Meta says adverts must not contain profanity, even obscured. It allows fully blurred words and bleeped or covered sound if not excessive ([Meta, profanity](https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/)). A word cut off half-way is not mentioned, so treat it as a risk: cover the end with a noise, and keep a clean take for the advert.
+- **Adverts:** Meta says adverts must not contain profanity, even obscured. It allows fully blurred words and bleeped or covered sound if not excessive ([Meta, profanity](https://transparency.meta.com/policies/ad-standards/objectionable-content/profanity/)). A word cut off half-way is not mentioned, so treat it as a risk. Stop after the first sound ("ba-", never "bas-"), never write the word on screen, and if an advert is refused cover the sound with a bleep or the noise of the action.
 - **Being shown to strangers:** Instagram tries not to recommend videos that may depict violence, "such as people fighting", or that are sexually explicit or suggestive ([Instagram for Creators, 2023](https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators)). Food may fly; nobody is hit in anger, hurt or undressed.
 
 ## What the evidence is worth
@@ -48,5 +48,5 @@ No source tested a thrown cake. Rules 3, 5, 6 and 8 are our craft judgement, not
 - [ ] Would a stranger ask "and then?" at second three?
 - [ ] Where exactly is the answer? Write the second.
 - [ ] Is the next laugh within about four seconds of the hook?
-- [ ] Clean version ready if it will be an advert?
+- [ ] If it will be an advert: no swear word heard or written, and a noise ready to cover the cut-off one?
 - [ ] Skip rate and share of viewers still there at the pay-off noted at the review.
