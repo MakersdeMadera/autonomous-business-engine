@@ -24,6 +24,7 @@
 | 29 Dec 2026 | Films 3 and 4: photographs and rough cuts, English | gpt_image_2_6; seedance_2_5 drafts | 20, plus 150 of Seedance cashback | account history, 29 Dec 16:45 to 18:15 UTC |
 | 29 Dec 2026 | Films 2, 3 and 4 finished in 1080p, English | seedance_2_5 finishes | 480, plus 656 of Seedance cashback | account history, 29 Dec 18:20 to 18:31 UTC |
 | 29 Dec 2026 | Film 5: four photographs and four draft shots, English | gpt_image_2_6; seedance_2_5 drafts | 62 | account history, 29 Dec 18:22 to 18:32 UTC |
+| 29 Dec 2026 | Film 5 finished in 1080p, English | seedance_2_5 finishes | 128, plus 160 of Seedance cashback | account history, 29 Dec 18:45 to 18:48 UTC |
 
 Total for December 2026: 408.5 credits. The owner approved up to 300 credits for the 24 December pictures on top of the 150 monthly limit; 270 of the 300 were used. Balance afterwards: 290.2, which is under the 500 stop level in `MEDIA.md`, so make nothing more without asking the owner.
 
@@ -34,3 +35,5 @@ Total for December 2026: 408.5 credits. The owner approved up to 300 credits for
 29 December: the owner allowed up to 200 credits for the rough cuts of the realistic films. About 176 were used. Balance afterwards: 1,093, plus about 108 of Seedance cashback. Finishing in 1080p, and Spanish, each need their own yes.
 
 29 December, evening: the owner allowed about 240 credits to finish film 1, up to 510 to finish films 2 to 4 with film 5's photographs (488 used), and up to 60 for film 5's rough cut (54 used). The owner saw that this goes below the 500 stop level. Balance afterwards: 270.75, plus 60 of Seedance cashback. Other work on the same account also used credits that evening. Make nothing more without asking the owner.
+
+29 December, later: the owner allowed up to 130 credits to finish film 5; 128 were used. Balance afterwards: 138.75, plus 28 of Seedance cashback. Make nothing more without asking the owner.
