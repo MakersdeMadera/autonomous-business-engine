@@ -62,6 +62,7 @@ Cashback and free upscales may work for one model or one size only, and expire. 
 - Never put customer data, customer photos, keys or private plans in a prompt or an upload. Higgsfield's help page says content from non-Enterprise accounts can be used for training.
 - No real people, living or dead, and no lookalikes. No other company's characters, logos or artwork, and no "in the style of" a named living artist.
 - Never show a made picture as a real customer, a real place, a real result or a real photo of the product. Label AI-made content where the law or the platform asks for it.
+- **Product screens in a film are real captures** (owner's rule, 29 Dec 2026). Never let a video model invent the app. Film a phone with a blank screen and put the capture on it in editing. Names and texts may be written for the film; the pages, brand and layout are the real ones, and it shows only what the product does today. People dress like the character shown on the phone.
 - Commercial use is allowed. The help page says the user owns the outputs, that this does not depend on the plan, and that outputs are not guaranteed to be exclusive: https://higgsfield.ai/creator-hub/help-center/account/who-owns-my-generations-and-can-i-use-them-commercially (read 22 Dec 2026; it summarises the terms, which were not read in full).
 
 ## When a direct OpenAI key is needed
