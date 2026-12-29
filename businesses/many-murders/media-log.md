@@ -20,6 +20,10 @@
 | 26 and 27 Dec 2026 | Granny's guide, comedy film of 56 seconds in Spanish and English: pictures, drafts, model tests and 1080p finish | seedance_2_5, Muse Video 2.0, Kling 4.5 and 4.0, Gemini Omni Flash, gpt_image_2_6, Topaz | about 2,300, of which about 540 were cashback | account history, 26 Dec 22:36 to 27 Dec 11:24 UTC |
 | 29 Dec 2026 | Storyboard pictures for the realistic film that explains the game, including the Countess | gpt_image_2_6, high, 2k | 18 | account history, 29 Dec |
 | 29 Dec 2026 | Rough cuts: one 59-second film (dropped, it looked AI-made), then films 1 and 2 of a series of five, about 21 seconds each, English, drafts only | gpt_image_2_6; Kling 4.5; seedance_2_5 drafts | about 176, plus at least 213 of Seedance cashback | account history, 29 Dec 08:50 to 16:40 UTC |
+| 29 Dec 2026 | Film 1 of the series finished in 1080p, English | seedance_2_5 and Kling 4.5 finishes | 236.5 | account history, 29 Dec 17:00 to 17:55 UTC |
+| 29 Dec 2026 | Films 3 and 4: photographs and rough cuts, English | gpt_image_2_6; seedance_2_5 drafts | 20, plus 150 of Seedance cashback | account history, 29 Dec 16:45 to 18:15 UTC |
+| 29 Dec 2026 | Films 2, 3 and 4 finished in 1080p, English | seedance_2_5 finishes | 480, plus 656 of Seedance cashback | account history, 29 Dec 18:20 to 18:31 UTC |
+| 29 Dec 2026 | Film 5: four photographs and four draft shots, English | gpt_image_2_6; seedance_2_5 drafts | 62 | account history, 29 Dec 18:22 to 18:32 UTC |
 
 Total for December 2026: 408.5 credits. The owner approved up to 300 credits for the 24 December pictures on top of the 150 monthly limit; 270 of the 300 were used. Balance afterwards: 290.2, which is under the 500 stop level in `MEDIA.md`, so make nothing more without asking the owner.
 
@@ -28,3 +32,5 @@ Total for December 2026: 408.5 credits. The owner approved up to 300 credits for
 26 and 27 December: the owner bought 3,000 credits for the Granny film and said "finish them" after hearing the cost of finishing. Balance afterwards: 1,303, plus about 1,000 of Seedance cashback that ends on 1 January 2027. This is not a new monthly limit.
 
 29 December: the owner allowed up to 200 credits for the rough cuts of the realistic films. About 176 were used. Balance afterwards: 1,093, plus about 108 of Seedance cashback. Finishing in 1080p, and Spanish, each need their own yes.
+
+29 December, evening: the owner allowed about 240 credits to finish film 1, up to 510 to finish films 2 to 4 with film 5's photographs (488 used), and up to 60 for film 5's rough cut (54 used). The owner saw that this goes below the 500 stop level. Balance afterwards: 270.75, plus 60 of Seedance cashback. Other work on the same account also used credits that evening. Make nothing more without asking the owner.

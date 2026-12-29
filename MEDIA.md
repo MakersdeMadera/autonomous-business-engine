@@ -61,6 +61,8 @@ Learnt on the realistic Many Murders films (29 Dec 2026). The first rough cut wa
 4. **Take the voice from another take if it is better.** Picture and sound of a line can come from two clips. When a clip only needs a new line, filming again from the same still worked where `video_edit` failed twice.
 5. **One film explains one thing**, in about 20 seconds. A comparison needs a label on screen all the time, and the logo between the two sides so the change is not missed.
 6. **On-screen text writes itself**, except in a phone shot. There the title is already standing and only one thing appears: the thing on the phone.
+7. **Finish a draft from the draft itself.** For Seedance send the draft's job id, its own full prompt, the length, the shape and 1080p; without the prompt it is refused. Keep the draft's sound, because that is what the owner approved, and match the colours to the draft. Then compare the finished film with the approved cut: same length, same sound, no odd frames.
+8. **While a cashback offer runs, send jobs in small groups.** Pay one or two with credits, wait for the cashback, and let it pay for the next ones. This cut 1,136 credits of finishing to 480 on 29 Dec 2026.
 
 ## Limits
 - Use only credits already in the account. Never buy credits, turn on auto-refill or change the plan: that is a spend request (`CLAUDE.md`, rule 3).
