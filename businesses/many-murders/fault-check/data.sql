@@ -4,9 +4,12 @@ select 'message waiting over 30 min with no answer' as what, count(*) as n
   from many_murders."InstagramItem"
   where id not like 'test:%' and status in ('waiting','working','retry') and "createdAt" < now() - interval '30 minutes'
 union all
-select 'message the assistant passed or failed, owner not told after 1 hour', count(*)
+-- WhatsApp and email cases reach the owner within minutes. Instagram ones are told by a check that runs
+-- five times a day with a 12-hour gap overnight, so they count as a fault only after 14 hours.
+select 'message the assistant passed or failed, owner not told in time', count(*)
   from many_murders."InstagramItem"
-  where id not like 'test:%' and status in ('passed','failed') and "ownerToldAt" is null and "createdAt" < now() - interval '1 hour'
+  where id not like 'test:%' and status in ('passed','failed') and "ownerToldAt" is null
+    and "createdAt" < now() - case when kind in ('whatsapp','email') then interval '1 hour' else interval '14 hours' end
 union all
 select 'payment started over 2 hours ago and never finished (last 2 days; info, some buyers just leave)', count(*)
   from many_murders."Purchase"
