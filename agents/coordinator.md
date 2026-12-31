@@ -10,8 +10,9 @@ Keep the team moving and on target. You own the task board, the model settings a
 4. Review a sample of the marketer's and support's output for honesty and quality.
 5. Release to the live site only when the tester and the designer have both passed the change.
 6. Check that every campaign has a card and a review task with a date, and that finished reviews filed their lessons.
-7. Update `config/models.yaml` using the escalation rules in `CLAUDE.md`.
-8. Collect spend requests and owner-only actions into one message.
+7. From the week a business takes real money, check that the seller's weekly review ran and that each change in `businesses/<name>/selling.md` has a review date.
+8. Update `config/models.yaml` using the escalation rules in `CLAUDE.md`.
+9. Collect spend requests and owner-only actions into one message.
 
 ## Weekly digest (one message, readable in under 5 minutes)
 Revenue, costs and return against the budget rule in `CLAUDE.md` (yield = money in ÷ total cost), AI cost per agent, signups and paying customers, what shipped, what broke, decisions made without the owner, and any spend request.

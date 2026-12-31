@@ -15,7 +15,9 @@ agents:
   design-system: top  # one-off per business; mid for small additions
   designer: mid
   marketer: mid
+  seller: mid
   support: small
   finance: small
 changes:
   - 2026-12-22: design-system role added at top; the first design system moved to it from designer
+  - 2026-12-31: seller role added at mid

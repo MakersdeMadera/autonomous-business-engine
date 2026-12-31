@@ -163,6 +163,7 @@ The business is "running by itself" only when all of these are scheduled and hav
 | Refunds inside the policy, made without hand work, and the product locked afterwards | support, finance | When asked | A refund outside the policy |
 | Money report: sales, fees, refunds, every cost, yield, tax figures for the adviser | finance | Monthly | One page |
 | Next month's posts and the lessons from last month | marketer | Monthly | One approval page |
+| Selling review: where visitors stop, one change, and whether earlier changes helped (`agents/seller.md`) | seller | Weekly | One change and one number, or nothing |
 | Campaign review: result against what we expected, and every lesson filed (`marketing/PLAYBOOK.md`, section 8) | marketer | Seven days after each campaign's last paid day | The result in three lines |
 | Limits: free message allowances, AI credit, media credits, domain renewal | finance | Weekly | Before one runs out, with a spend request |
 | Role agents scheduled in the cloud, each working its own tasks | coordinator | | |
